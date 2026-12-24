@@ -1,0 +1,650 @@
+{
+  "entries": [
+    {
+      "name": "04LJ",
+      "values": [
+        {
+          "key": "Name",
+          "value": "04LJ"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 파란색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 차체 아랫부분에 흙 자국"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "294Y",
+      "values": [
+        {
+          "key": "Name",
+          "value": "294Y"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1982년식 빨간색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 차체가 극심하게 녹슬고 더러움"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "RGB6",
+      "values": [
+        {
+          "key": "Name",
+          "value": "RGB6"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1997"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1991년식 청록색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 깨끗한 외관"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "SPEED",
+      "values": [
+        {
+          "key": "Name",
+          "value": "SPEED"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1992년식 검은색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 깨끗한 외관"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 지저분한 실내"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "3J4Z",
+      "values": [
+        {
+          "key": "Name",
+          "value": "3J4Z"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1987년식 흰색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 깨끗한 외관"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 앞바퀴가 녹슮"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "FJ88",
+      "values": [
+        {
+          "key": "Name",
+          "value": "FJ88"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 빨간색 미니밴"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 왼쪽 전조등이 오른쪽보다 어두움"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "52F2",
+      "values": [
+        {
+          "key": "Name",
+          "value": "52F2"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1996"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1992년식 빨간색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 뒷유리에 금이 감"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "FLAMEZ",
+      "values": [
+        {
+          "key": "Name",
+          "value": "FLAMEZ"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1993년식 검은색 개조 경찰 험비"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 양쪽 측면에 불꽃 데칼"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "FG8S",
+      "values": [
+        {
+          "key": "Name",
+          "value": "FG8S"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1997"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1992년식 검은색 경찰 험비"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "LFF2",
+      "values": [
+        {
+          "key": "Name",
+          "value": "LFF2"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1988년식 검은색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "91GJ",
+      "values": [
+        {
+          "key": "Name",
+          "value": "91GJ"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 흰색 미니밴"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "FAMMAN",
+      "values": [
+        {
+          "key": "Name",
+          "value": "FAMMAN"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1996"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 검은색 미니밴"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 오른쪽 뒷문에 '아기가 타고 있어요' 스티커"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 미니밴 오른쪽에 큰 긁힌 자국"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "QPB6",
+      "values": [
+        {
+          "key": "Name",
+          "value": "QPB6"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1989년식 하늘색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 차 뒤쪽에 여행 관련 범퍼 스티커 여러 개"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "PL98",
+      "values": [
+        {
+          "key": "Name",
+          "value": "PL98"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1978년식 노란색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 극도로 더러움"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "UPR4",
+      "values": [
+        {
+          "key": "Name",
+          "value": "UPR4"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1998"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1992년식 초록색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "989A",
+      "values": [
+        {
+          "key": "Name",
+          "value": "989A"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1997"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 짙은 회색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "LP7S",
+      "values": [
+        {
+          "key": "Name",
+          "value": "LP7S"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1996"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1991년식 검은색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "U4X7",
+      "values": [
+        {
+          "key": "Name",
+          "value": "U4X7"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1992"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1989년식 빨간색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 앞 보닛 페인트가 벗겨짐"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 차체 아랫부분에 흙 자국"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "92K5",
+      "values": [
+        {
+          "key": "Name",
+          "value": "92K5"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1996"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 은색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 오른쪽 전조등 파손"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "KFPV",
+      "values": [
+        {
+          "key": "Name",
+          "value": "KFPV"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1997"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1993년식 검은색 스테이션왜건"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 지붕 일부가 녹슮"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "YG43",
+      "values": [
+        {
+          "key": "Name",
+          "value": "YG43"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1992년식 빨간색 미니밴"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 왼쪽 창문에 덕트 테이프"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 오른쪽 측면에 남근 모양 낙서"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "PLUMB4U",
+      "values": [
+        {
+          "key": "Name",
+          "value": "PLUMB4U"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1996"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1991년식 파란색 미니밴"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 양쪽 측면과 뒷문에 회사 광고"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 왼쪽 뒷창문에 금이 감"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "02G7",
+      "values": [
+        {
+          "key": "Name",
+          "value": "02G7"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1990년식 검은색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 하늘색 오른쪽 문"
+        },
+        {
+          "key": "DESC4",
+          "value": "- 하늘색 뒷문"
+        },
+        {
+          "key": "DESC5",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "LF97",
+      "values": [
+        {
+          "key": "Name",
+          "value": "LF97"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1989년식 빨간색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "GQP6",
+      "values": [
+        {
+          "key": "Name",
+          "value": "GQP6"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1994"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1985년식 파란색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "- 하늘색 보닛"
+        },
+        {
+          "key": "DESC4",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    },
+    {
+      "name": "ID9B",
+      "values": [
+        {
+          "key": "Name",
+          "value": "ID9B"
+        },
+        {
+          "key": "DESC1",
+          "value": "등록 만료: 1995"
+        },
+        {
+          "key": "DESC2",
+          "value": "- 1985년식 검은색 해치백"
+        },
+        {
+          "key": "DESC3",
+          "value": "정보는 매주 갱신됩니다."
+        }
+      ]
+    }
+  ]
+}

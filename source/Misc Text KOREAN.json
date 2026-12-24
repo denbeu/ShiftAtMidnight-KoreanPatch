@@ -1,0 +1,7871 @@
+{
+  "entries": [
+    {
+      "name": "EULA",
+      "values": [
+        {
+          "key": "MainBody",
+          "value": "중요: 최종 사용자 라이선스 계약 및 개인정보 처리방침.<br><br>구매 전 안내된 바와 같이, 이 게임을 플레이하려면 KWALEE의 최종 사용자 라이선스 계약 및 개인정보 처리방침에 동의해야 합니다. 해당 문서는 웹 브라우저에 다음 URL을 입력하여 확인할 수 있습니다:<br>최종 사용자 라이선스 계약: www.kwalee.com/eula-pcc/<br>개인정보 처리방침: www.kwalee.com/pp-pcc/<br>KWALEE의 최종 사용자 라이선스 계약 및 개인정보 처리방침의 조항을 주의 깊게 읽어 주십시오.<br>아래의 '동의' 버튼을 선택하면 KWALEE의 최종 사용자 라이선스 계약 및 개인정보 처리방침에 동의하고 이를 수락하는 것이며, 이는 귀하에게 법적 구속력을 가집니다.<br>이 조항에 동의하지 않으면 이 화면 이후로 진행하거나 본 소프트웨어를 사용할 수 없으므로, 게임을 종료해 주십시오."
+        },
+        {
+          "key": "EULA_Accept",
+          "value": "동의"
+        },
+        {
+          "key": "EULA_Reject",
+          "value": "거부"
+        }
+      ]
+    },
+    {
+      "name": "UI Text",
+      "values": [
+        {
+          "key": "SHIFT AT MIDNIGHT",
+          "value": "SHIFT AT MIDNIGHT"
+        },
+        {
+          "key": "PLAY",
+          "value": "플레이"
+        },
+        {
+          "key": "CREDITS",
+          "value": "제작진"
+        },
+        {
+          "key": "SETTINGS",
+          "value": "설정"
+        },
+        {
+          "key": "QUIT",
+          "value": "종료"
+        },
+        {
+          "key": "Loading...",
+          "value": "불러오는 중..."
+        },
+        {
+          "key": "Joining...",
+          "value": "참가하는 중..."
+        },
+        {
+          "key": "WISHLIST",
+          "value": "찜하기"
+        },
+        {
+          "key": "FIND PEOPLE TO PLAY WITH",
+          "value": "함께 플레이할 사람 찾기"
+        },
+        {
+          "key": "HOST LOBBY",
+          "value": "로비 만들기"
+        },
+        {
+          "key": "JOIN LOBBY",
+          "value": "로비 참가"
+        },
+        {
+          "key": "BACK TO MENU",
+          "value": "메뉴로 돌아가기"
+        },
+        {
+          "key": "BACK",
+          "value": "뒤로"
+        },
+        {
+          "key": "SINGLEPLAYER TOOLTIP",
+          "value": "혼자 하시나요? '로비 만들기'를 선택하고 준비한 뒤 시작하세요."
+        },
+        {
+          "key": "JOIN TOOLTIP",
+          "value": "Steam으로 친구를 초대하거나 친구의 게임에 참가하세요! SHIFT + TAB을 눌러 Steam 오버레이를 열고 친구 메뉴로 이동하세요. 친구 이름을 우클릭한 뒤 '게임 참가'를 클릭하세요. <br><br>공개 서버 목록이 곧 추가됩니다!"
+        },
+        {
+          "key": "JOIN TOOLTIP XBOX",
+          "value": "XBOX 가이드를 이용해 친구를 초대하거나 친구의 게임에 참가하세요!"
+        },
+        {
+          "key": "AMERICA",
+          "value": "미국 1993"
+        },
+        {
+          "key": "NIGHT",
+          "value": "<NIGHT NUMBER>일차 밤"
+        },
+        {
+          "key": "ENDLESS MODE",
+          "value": "느긋한 무한 모드"
+        },
+        {
+          "key": "HARDCORE ENDLESS",
+          "value": "하드코어 무한 모드"
+        },
+        {
+          "key": "STORY MODE",
+          "value": "스토리 모드"
+        },
+        {
+          "key": "POST-STORY MODE",
+          "value": "포스트 스토리 모드"
+        },
+        {
+          "_COMMENT_": "This is a button prompt that opens up a menu allowing players to delete save or load save",
+          "key": "OPTIONS",
+          "value": "옵션"
+        },
+        {
+          "key": "DELETE SAVE",
+          "value": "저장 삭제"
+        },
+        {
+          "key": "LOAD SAVE",
+          "value": "저장 불러오기"
+        },
+        {
+          "key": "DEMO MODE",
+          "value": "데모 모드"
+        },
+        {
+          "key": "SELECT SAVE FILE",
+          "value": "저장 파일 선택"
+        },
+        {
+          "key": "Lobby Tooltip",
+          "value": "인터넷 연결이 가장 좋은 친구가 호스트를 맡아야 합니다."
+        },
+        {
+          "key": "Invite Friends",
+          "value": "친구 초대"
+        },
+        {
+          "key": "Leave Lobby",
+          "value": "로비 나가기"
+        },
+        {
+          "key": "Leaving...",
+          "value": "나가는 중..."
+        },
+        {
+          "key": "START GAME",
+          "value": "게임 시작"
+        },
+        {
+          "key": "START GAME",
+          "value": "게임 시작"
+        },
+        {
+          "key": "SHIRT COLOR",
+          "value": "셔츠 색상"
+        },
+        {
+          "key": "Waiting for host",
+          "value": "호스트가 게임을 시작하기를 기다리는 중..."
+        },
+        {
+          "key": "CREATE NEW SAVE",
+          "value": "새 저장 만들기"
+        },
+        {
+          "key": "Audio",
+          "value": "오디오"
+        },
+        {
+          "key": "Controls",
+          "value": "조작"
+        },
+        {
+          "key": "Video",
+          "value": "비디오"
+        },
+        {
+          "key": "Sounds",
+          "value": "효과음"
+        },
+        {
+          "key": "Music / Ambience",
+          "value": "음악 / 환경음"
+        },
+        {
+          "key": "Incoming Voice Volume",
+          "value": "수신 음성 볼륨"
+        },
+        {
+          "key": "Voice Chat Microphone",
+          "value": "음성 채팅 마이크"
+        },
+        {
+          "key": "Voice Activation",
+          "value": "음성 활성화"
+        },
+        {
+          "key": "Voice Activation Tooltip",
+          "value": "게임 안에서만 변경할 수 있습니다. 기본값은 자동 음성 감지입니다."
+        },
+        {
+          "key": "Push to Talk KEY",
+          "value": "눌러서 말하기 키"
+        },
+        {
+          "key": "Mouse Sensitivity",
+          "value": "마우스 감도"
+        },
+        {
+          "key": "Invert X",
+          "value": "X축 반전"
+        },
+        {
+          "key": "Invert Y",
+          "value": "Y축 반전"
+        },
+        {
+          "key": "Move Forward",
+          "value": "앞으로 이동"
+        },
+        {
+          "key": "Move Left",
+          "value": "왼쪽으로 이동"
+        },
+        {
+          "key": "Move Backwards",
+          "value": "뒤로 이동"
+        },
+        {
+          "key": "Move Right",
+          "value": "오른쪽으로 이동"
+        },
+        {
+          "key": "Jump",
+          "value": "점프"
+        },
+        {
+          "key": "Crouch",
+          "value": "웅크리기"
+        },
+        {
+          "key": "Sprint",
+          "value": "달리기"
+        },
+        {
+          "key": "Interact",
+          "value": "상호작용"
+        },
+        {
+          "key": "Secondary Interact",
+          "value": "보조 상호작용"
+        },
+        {
+          "key": "Drop Item",
+          "value": "아이템 버리기"
+        },
+        {
+          "key": "Reload",
+          "value": "재장전"
+        },
+        {
+          "key": "Field of View",
+          "value": "시야각"
+        },
+        {
+          "key": "Brightness",
+          "value": "밝기"
+        },
+        {
+          "key": "Resolution",
+          "value": "해상도"
+        },
+        {
+          "key": "Display Mode",
+          "value": "화면 모드"
+        },
+        {
+          "key": "Frame Limit",
+          "value": "프레임 제한"
+        },
+        {
+          "key": "V Sync",
+          "value": "수직 동기화"
+        },
+        {
+          "key": "READY",
+          "value": "준비"
+        },
+        {
+          "key": "[PLAYER]'s Lobby",
+          "value": "<PLAYER NAME>의 로비"
+        },
+        {
+          "key": "Disable Flashing Lights",
+          "value": "번쩍이는 빛 끄기"
+        },
+        {
+          "key": "Arachnophobia Mode",
+          "value": "거미 공포증 모드"
+        },
+        {
+          "key": "Camera Shake",
+          "value": "카메라 흔들림"
+        },
+        {
+          "key": "Camera Bobbing",
+          "value": "카메라 출렁임"
+        },
+        {
+          "key": "Member Count Warning",
+          "value": "경고: 이 게임은 최대 3인 플레이에 맞춰 설계되었습니다.<br><br>시작하면 의도된 경험 범위를 벗어난 플레이임을 인정하는 것으로 간주됩니다."
+        },
+        {
+          "key": "SELECT MODE",
+          "value": "모드 선택"
+        },
+        {
+          "key": "N.E.T. Acronym",
+          "value": "N.E.T."
+        },
+        {
+          "key": "Look Sensitivity",
+          "value": "시점 감도"
+        },
+        {
+          "key": "Lost connection to the Host",
+          "value": "호스트와의 연결이 끊어졌습니다"
+        },
+        {
+          "key": "Move",
+          "value": "이동"
+        },
+        {
+          "key": "Camera",
+          "value": "카메라"
+        },
+        {
+          "key": "Pause",
+          "value": "일시정지"
+        },
+        {
+          "key": "Use Item",
+          "value": "아이템 사용/던지기"
+        },
+        {
+          "key": "Next Tab",
+          "value": "다음 탭"
+        },
+        {
+          "key": "Previous Tab",
+          "value": "이전 탭"
+        },
+        {
+          "key": "Cycle inventory",
+          "value": "인벤토리 순환"
+        },
+        {
+          "key": "Keyboard Controls",
+          "value": "키보드 조작"
+        },
+        {
+          "key": "Gamepad Controls",
+          "value": "게임패드 조작"
+        },
+        {
+          "key": "Controller disconnected",
+          "value": "컨트롤러 연결 끊김"
+        },
+        {
+          "key": "Please connect a controller to continue",
+          "value": "계속하려면 컨트롤러를 연결하세요"
+        }
+      ]
+    },
+    {
+      "name": "Tutorial Objective",
+      "values": [
+        {
+          "key": "1",
+          "value": "안으로 들어가기"
+        },
+        {
+          "key": "2",
+          "value": "휴게실로 가기."
+        },
+        {
+          "key": "3",
+          "value": "게시판의 안내문 읽기"
+        },
+        {
+          "key": "4",
+          "value": "게시판의 안내문 읽기"
+        },
+        {
+          "key": "5",
+          "value": "계산대의 안내문 읽기"
+        }
+      ]
+    },
+    {
+      "name": "Customizables",
+      "values": [
+        {
+          "key": "0",
+          "value": "기본 머리"
+        },
+        {
+          "key": "1",
+          "value": "교통 콘"
+        },
+        {
+          "key": "2",
+          "value": "해적 모자"
+        },
+        {
+          "key": "3",
+          "value": "비니"
+        },
+        {
+          "key": "4",
+          "value": "고양이 귀"
+        },
+        {
+          "key": "5",
+          "value": "텐구 가면"
+        },
+        {
+          "key": "6",
+          "value": "안전모"
+        },
+        {
+          "key": "7",
+          "value": "프로펠러 모자"
+        },
+        {
+          "key": "8",
+          "value": "우샨카"
+        },
+        {
+          "key": "9",
+          "value": "바나나 껍질"
+        },
+        {
+          "key": "10",
+          "value": "수염 + 머리"
+        },
+        {
+          "key": "11",
+          "value": "큰 혀"
+        },
+        {
+          "key": "12",
+          "value": "토끼 귀"
+        },
+        {
+          "key": "13",
+          "value": "머리 위 햄버거"
+        },
+        {
+          "key": "14",
+          "value": "광대 코"
+        },
+        {
+          "key": "15",
+          "value": "왕관"
+        },
+        {
+          "key": "16",
+          "value": "머리 위 오리"
+        },
+        {
+          "key": "17",
+          "value": "귀마개"
+        },
+        {
+          "key": "18",
+          "value": "농부 모자"
+        },
+        {
+          "key": "19",
+          "value": "머리에 꽂은 꽃"
+        },
+        {
+          "key": "20",
+          "value": "방독면"
+        },
+        {
+          "key": "21",
+          "value": "왕눈이 눈"
+        },
+        {
+          "key": "22",
+          "value": "머리띠"
+        },
+        {
+          "key": "23",
+          "value": "꼬마 모자"
+        },
+        {
+          "key": "24",
+          "value": "종이 봉투"
+        },
+        {
+          "key": "25",
+          "value": "돼지 머리"
+        },
+        {
+          "key": "26",
+          "value": "콧수염"
+        },
+        {
+          "key": "27",
+          "value": "선글라스"
+        },
+        {
+          "key": "28",
+          "value": "유니콘 모자"
+        },
+        {
+          "key": "29",
+          "value": "가면"
+        }
+      ]
+    },
+    {
+      "name": "Revenue Changes",
+      "values": [
+        {
+          "key": "Fuelled Car",
+          "value": "차량 주유"
+        },
+        {
+          "key": "Cheats",
+          "value": "치트"
+        },
+        {
+          "key": "Thrown Trash",
+          "value": "쓰레기 투척"
+        },
+        {
+          "key": "Thrown Rat",
+          "value": "쥐 투척"
+        },
+        {
+          "key": "Human Killed",
+          "value": "사람 살해"
+        },
+        {
+          "key": "Money Returned",
+          "value": "돈 반환"
+        },
+        {
+          "key": "Bounty Received",
+          "value": "현상금 수령"
+        },
+        {
+          "key": "Stocked Item",
+          "value": "상품 진열"
+        },
+        {
+          "key": "Mopped",
+          "value": "걸레질"
+        },
+        {
+          "key": "Roach Killing Bonus",
+          "value": "바퀴벌레 퇴치 보너스"
+        },
+        {
+          "key": "Rat Catching Bonus",
+          "value": "쥐 포획 보너스"
+        },
+        {
+          "key": "Items Returned",
+          "value": "상품 반환"
+        },
+        {
+          "key": "Breach Compensation",
+          "value": "침입 보상금"
+        },
+        {
+          "key": "Transaction",
+          "value": "거래"
+        },
+        {
+          "key": "Killed Roach",
+          "value": "바퀴벌레 처치"
+        },
+        {
+          "key": "Wheel Spin",
+          "value": "룰렛 돌리기"
+        },
+        {
+          "key": "Browsing Customer Killed",
+          "value": "구경하던 손님 살해"
+        },
+        {
+          "key": "Troublemaker Killed",
+          "value": "말썽꾼 살해"
+        }
+      ]
+    },
+    {
+      "name": "RevealText",
+      "values": [
+        {
+          "key": "Next",
+          "value": "다음"
+        },
+        {
+          "key": "Night",
+          "value": "<NIGHT NUMBER>일차 밤 완료"
+        },
+        {
+          "key": "Night Complete",
+          "value": "13일 중 <NIGHT NUMBER>일차 밤 완료"
+        },
+        {
+          "key": "SUBMIT",
+          "value": "제출"
+        },
+        {
+          "key": "Enter Game",
+          "value": "게임 입장"
+        },
+        {
+          "key": "StartText1",
+          "value": "그날, '그냥 구경만 하려고' 동물 보호소에 들렀던 기억이 난다."
+        },
+        {
+          "key": "StartText2",
+          "value": "그런데 이 녀석이 날 가만두지 않았다. 결국 내가 졌다."
+        },
+        {
+          "key": "PickPet1",
+          "value": "그런데 이 녀석이 계속 앞발로 긁고 낑낑댔다. 결국 내가 졌다."
+        },
+        {
+          "key": "PickPet2",
+          "value": "그런데 이 녀석이 계속 나랑 놀자고 했다. 결국 내가 졌다."
+        },
+        {
+          "key": "PickPet3",
+          "value": "그런데 이 녀석이 너무 귀여웠다. 결국 내가 졌다."
+        },
+        {
+          "key": "PickPet4",
+          "value": "그런데 이 녀석이 날 가만두지 않았다. 결국 내가 졌다."
+        },
+        {
+          "key": "It was called",
+          "value": "녀석의 이름은"
+        },
+        {
+          "key": "Enter name...",
+          "value": "이름 입력..."
+        },
+        {
+          "key": "StartText3",
+          "value": "그 후 한동안은 좋았다.<br>소파에서 보내는 조용한 밤들.<br>곁에서 들려오는 부드럽고 졸린 숨소리.<br>당신과 <PET NAME>, 단둘이서."
+        },
+        {
+          "key": "StartText4",
+          "value": "그 후 한동안은 좋았다.<br>소파에서 보내는 조용한 밤들.<br>곁에서 들려오는 부드럽고 졸린 숨소리.<br>당신과 <PET NAME>, 단둘이서."
+        },
+        {
+          "key": "StartText5",
+          "value": "“사람들이 도플갱어라 부르는 끔찍한 종족이-”"
+        },
+        {
+          "key": "StartText6",
+          "value": "좋은 시절이 조금만 더 길었더라면."
+        },
+        {
+          "key": "StartText7",
+          "value": "일자리를 구하는 곳은 위험한 곳뿐이었지만, 오래 있을 필요는 없다.<br><PET NAME>의 몸이 나아질 때까지만."
+        },
+        {
+          "key": "StartText8",
+          "value": "“지속적인 치료는 가능하지만, 비용이 만만치 않을 겁니다.”"
+        },
+        {
+          "key": "+1 DESPAIR POINT",
+          "value": "+1 절망 포인트"
+        },
+        {
+          "key": "Event1",
+          "value": "<PET NAME>의 3일치 약값 청구서가 우편으로 도착했다."
+        },
+        {
+          "key": "Pay Bill ($200)",
+          "value": "청구서 납부 ($250)"
+        },
+        {
+          "key": "Event1Choice1",
+          "value": "청구서 납부 ($40)"
+        },
+        {
+          "key": "Event1Choice2",
+          "value": "납부하지 않기"
+        },
+        {
+          "key": "Event1Choice1Result1",
+          "value": "청구서를 납부하자 곧 약이 도착했다."
+        },
+        {
+          "key": "Event1Choice1Result2",
+          "value": "$40을 잃었지만, <PET NAME>의 상태가 나아지는 게 보인다. <PET NAME>에게 다음 근무에 함께할 기운이 생겼다."
+        },
+        {
+          "key": "Event1Choice1Result3",
+          "value": "$40을 잃었지만, <PET NAME>의 상태가 나아지는 게 보인다"
+        },
+        {
+          "key": "Event1Choice2Result1",
+          "value": "청구서 납부를 거부하자, <PET NAME>의 상태가 눈에 띄게 나빠졌다."
+        },
+        {
+          "key": "Event1Choice2Result2",
+          "value": "약이 없으면 <PET NAME>의 목숨은 오래가지 못할 것이다."
+        },
+        {
+          "key": "Event2",
+          "value": "절망 포인트가 최대치에 도달했습니다."
+        },
+        {
+          "key": "Event2 1",
+          "value": "이를 초과하면 영원히 포기하게 됩니다."
+        },
+        {
+          "key": "Event3",
+          "value": "<PET NAME>의 2일치 약값 청구서가 우편으로 도착했다. 이것이 <PET NAME>의 마지막 기회다."
+        },
+        {
+          "key": "Event3Choice2Result1",
+          "value": "청구서 납부를 거부했다. 마지막 순간을 지켜 주려고 <PET NAME>에게 다가갔다. 그 몸은 이미 차갑게 식어 있었다."
+        },
+        {
+          "key": "Event3Choice2Result2",
+          "value": ""
+        },
+        {
+          "_COMMENT_": "instruction telling players to pick a pet at the start of the game",
+          "key": "Pick one.",
+          "value": "하나를 고르세요."
+        },
+        {
+          "key": "2Days",
+          "value": "<PET NAME>의 다음 약값 납부 기한까지 2일 남았다."
+        },
+        {
+          "key": "1Day",
+          "value": "<PET NAME>의 다음 약값 납부 기한까지 1일 남았다."
+        },
+        {
+          "key": "Mailbox",
+          "value": "우편함에 편지가 한 통 들어 있다. 내용은 이렇다:"
+        },
+        {
+          "key": "ComeTomorrowMail",
+          "value": "내일 찾아와 주세요. 극단적인 조치를 취하지 않으면 <PET NAME>의 상태는 나아지지 않을 겁니다.' <PET NAME>을(를) 치료 중인 동물병원의 서명이 적혀 있다."
+        },
+        {
+          "key": "ArriveAtDoctor1",
+          "value": "어제 안내받은 대로 동물병원에 도착했다."
+        },
+        {
+          "key": "ArriveAtDoctor2",
+          "value": "수의사가 침울한 표정으로 당신을 맞이한다."
+        },
+        {
+          "key": "ArriveAtDoctor3",
+          "value": "'안타깝게도 <PET NAME>의 병이 약에 적응하고 있습니다.<br>이제는 약만으로는 부족합니다. 다음 방법은 수술입니다.'"
+        },
+        {
+          "key": "ArriveAtDoctor4",
+          "value": "당신은 얼마가 들든 상관없다고 고집한다."
+        },
+        {
+          "key": "ArriveAtDoctor5",
+          "value": "수술비는 $250입니다.'<br><br>그는 잠시 말을 멈췄다가 덧붙인다.<br><br>'솔직히 말씀드리면, 3일 안에 수술해야 합니다.'"
+        },
+        {
+          "key": "ArriveAtDoctor6",
+          "value": "<PET NAME>의 수술비 $250 납부 기한까지 3일 남았다."
+        },
+        {
+          "key": "3DaysSurgery",
+          "value": "<PET NAME>의 수술비 $250 납부 기한까지 3일 남았다."
+        },
+        {
+          "key": "3DaysSurgery2",
+          "value": "<PET NAME>의 건강이 눈에 띄게 악화되고 있다."
+        },
+        {
+          "key": "2DaysSurgery",
+          "value": "<PET NAME>의 수술비 $250 납부 기한까지 2일 남았다."
+        },
+        {
+          "key": "2DaysSurgery2",
+          "value": "<PET NAME>의 상태가 위독해 보인다."
+        },
+        {
+          "key": "1DaysSurgery",
+          "value": "<PET NAME>의 수술비 $250 납부 기한까지 1일 남았다."
+        },
+        {
+          "key": "1DaysSurgery2",
+          "value": "<PET NAME>은(는) 간신히 목숨을 부지하고 있다."
+        },
+        {
+          "key": "Restart",
+          "value": "다시 시작"
+        },
+        {
+          "key": "PetSurgery",
+          "value": "'치과의사'와의 꿈같이 기묘한 만남에 아직도 마음이 흔들린 채 동물병원으로 향했다.<br><br>접수원이 <PET NAME>의 수술비를 내 달라고 한다."
+        },
+        {
+          "key": "Back To Menu",
+          "value": "메뉴로 돌아가기"
+        },
+        {
+          "key": "RatKillEvent",
+          "value": "현관 앞에 $20짜리 수표가 놓여 있다.<br><br><br>'쥐들을 제때 치워 줘서 고맙네 - 점장'"
+        },
+        {
+          "key": "RoachKillEvent",
+          "value": "현관 앞에 $20짜리 수표가 놓여 있다.<br><br><br>'바퀴벌레들을 제때 치워 줘서 고맙네 - 점장'"
+        },
+        {
+          "key": "BountyClaimedEvent",
+          "value": "현관 앞에 $20짜리 수표가 놓여 있다.<br><br><br> 수표 위에 '현상금'이라는 글자가 찍혀 있다."
+        },
+        {
+          "key": "Continue",
+          "value": "계속"
+        },
+        {
+          "key": "ClydeKillEvent1",
+          "value": "오늘 근무 중에 이메일 한 통을 받았다.<br><br>보안관에게 전화해 내일 가게로 오게 만들면 <PET NAME>의 수술비를 대신 내 주겠다는 내용이었다."
+        },
+        {
+          "key": "ClydeKillEvent2",
+          "value": "클라이드에게 전화하기"
+        },
+        {
+          "key": "ClydeKillEvent3",
+          "value": "클라이드에게 전화하지 않기"
+        },
+        {
+          "key": "ClydeKillEvent4",
+          "value": "클라이드에게 전화했다. 그는 내일 들르겠다고 했다."
+        },
+        {
+          "key": "ClydeKillEvent5",
+          "value": "이메일이 너무 수상하다고 판단해 클라이드에게 전화하지 않았다."
+        },
+        {
+          "key": "PetSurgeryPaidFor",
+          "value": "'치과의사'와의 꿈같이 기묘한 만남에 아직도 마음이 흔들린 채 동물병원으로 향했다.<br><br>접수원은 <PET NAME>의 수술비가 익명의 누군가에 의해 이미 지불되었다고 알려 준다."
+        },
+        {
+          "key": "Dentist Back",
+          "value": "45년 전, '치과의사'라 불리던 악명 높은 연쇄살인마가 미드나이트 타운을 배회하며 희생자들의 턱을 뜯어내 살해했다."
+        },
+        {
+          "key": "Dentist Back2",
+          "value": "정부 당국은 40년 전 사망한 바로 그 살인마의 인상착의와 일치하는, 키가 크고 앙상하게 마른 형체에 대한 새로운 목격 신고를 확인했다."
+        },
+        {
+          "key": "Dentist Back3",
+          "value": "목격자들은 축 늘어진 부서진 턱, 피 묻은 흰 붕대를 감은 손, 그리고 갈라진 피부를 묘사한다."
+        },
+        {
+          "key": "Dentist Back4",
+          "value": "살해 방식은 원조 '치과의사'와 동일하다: 희생자의 두개골에서 턱을 뜯어낸다."
+        },
+        {
+          "key": "Dentist Back5",
+          "value": "그것을 본다면 숨지 말고, 말하지 말고, 뒤돌아보지 마라. 다리가 말을 듣지 않을 때까지 달려라."
+        },
+        {
+          "key": "Dentist Back6",
+          "value": "무사히 도망쳤다면, 아직 할 수 있을 때 사랑하는 이들에게 연락하라."
+        },
+        {
+          "key": "Dentist Back7",
+          "value": "그것에게서 도망친 목격자들은 모두 일주일도 지나지 않아 시체로 발견되었다."
+        },
+        {
+          "key": "[ OFFICIAL WARNING FROM N.E.T. ]",
+          "value": "[ N.E.T. 공식 경고 ]"
+        },
+        {
+          "key": "Calendar Killer News Broadcast",
+          "value": "TV에서 뉴스 방송이 흘러나온다."
+        },
+        {
+          "key": "Calendar Killer News Broadcast2",
+          "value": "7월 이후 매달 8일마다 8명을 살해해 온 패턴에 따라, '달력 살인마'로 알려진 살인마가 내일 활동할 것으로 예상됩니다."
+        },
+        {
+          "key": "Calendar Killer News Broadcast3",
+          "value": "안전에 유의하시고, 실내에 머무르시고, 경계를 늦추지 마십시오."
+        },
+        {
+          "key": "No Calendar Killer News Broadcast2",
+          "value": "반복되는 살인 패턴과 날짜가 맞아떨어졌음에도, 달력 살인마는 6개월 만에 처음으로 범행을 저지르지 않은 것으로 보입니다."
+        },
+        {
+          "key": "No Calendar Killer News Broadcast3",
+          "value": "달력 살인마가 겁을 먹은 걸까요?"
+        },
+        {
+          "key": "TRUE ENDING",
+          "value": "트루 엔딩"
+        },
+        {
+          "key": "TrueEnding1",
+          "value": "몇 주 동안 필사적으로 돈을 긁어모은 끝에, 마침내 <PET NAME>의 목숨을 구할 수술비를 마련했다.<br><br>수술은 성공적이었다. 가슴을 짓누르던 것이 풀리는 게 느껴진다."
+        },
+        {
+          "key": "RevealText2",
+          "value": "클라이드 도슨은 여전히 가끔 싸구려 맥주와 옛날이야기를 들고 찾아온다.<br><br>당신은 주유소에서의 그 마지막 밤에 본 것을 한 번도 입에 올리지 않는다."
+        },
+        {
+          "key": "RevealText3",
+          "value": "이 저장 파일은 포스트 스토리 모드로 변경되었습니다. 계속해서 무한히 플레이할 수 있습니다.<br><br>앞으로의 모든 근무에 <PET NAME>이(가) 함께합니다."
+        },
+        {
+          "key": "BAD ENDING",
+          "value": "배드 엔딩"
+        },
+        {
+          "key": "BadEnding1",
+          "value": "더 이상 <PET NAME>의 약값을 감당할 수 없었다."
+        },
+        {
+          "key": "BadEnding2",
+          "value": "차갑게 식은 <PET NAME>의 몸을 묻은 뒤, 더 이상 살아갈 이유를 찾지 못했다."
+        },
+        {
+          "key": "BadEnding3",
+          "value": "진행 상황이 초기화되었습니다."
+        },
+        {
+          "key": "GRAVE DECISION ENDING",
+          "value": "무거운 선택 엔딩"
+        },
+        {
+          "key": "GraveDecision1",
+          "value": "결국 <PET NAME>을(를) 살려냈다.<br><br>이메일에서 약속한 대로 수술비는 전액 지불되었다."
+        },
+        {
+          "key": "GraveDecision2",
+          "value": "미드나이트 타운의 사랑받던 보안관을 위해 눈물겨운 장례식이 치러졌다.<br><br>당신이 그를 무엇과 맞바꿨는지는 오직 당신만이 알았다."
+        },
+        {
+          "key": "GraveDecision3",
+          "value": "이 저장 파일은 포스트 스토리 모드로 변경되었습니다. 계속해서 무한히 플레이할 수 있습니다.<br><br>앞으로의 모든 근무에 <PET NAME>이(가) 함께합니다."
+        },
+        {
+          "key": "EMPTY HOME ENDING",
+          "value": "텅 빈 집 엔딩"
+        },
+        {
+          "key": "EmptyHome1",
+          "value": "결국 <PET NAME>을(를) 살리지 못했다.<br><br>수술비는 당신이 가진 돈보다 많았고, 아침이 되었을 땐 더 이상 할 수 있는 일이 없었다."
+        },
+        {
+          "key": "EmptyHome2",
+          "value": "클라이드 도슨은 여전히 가끔 싸구려 맥주와 옛날이야기를 들고 찾아온다.<br><br>당신은 주유소에서의 그 마지막 밤에 본 것을 한 번도 입에 올리지 않는다."
+        },
+        {
+          "key": "EmptyHome3",
+          "value": "이 저장 파일은 포스트 스토리 모드로 변경되었습니다. 계속해서 무한히 플레이할 수 있습니다.<br><br>무한 모드가 해금되었습니다."
+        }
+      ]
+    },
+    {
+      "name": "UI Text 3",
+      "values": [
+        {
+          "key": "Players Done",
+          "value": "완료한 플레이어"
+        },
+        {
+          "key": "MOVEMENT VOLUME",
+          "value": "움직임 볼륨"
+        },
+        {
+          "key": "MIC VOLUME",
+          "value": "마이크 볼륨"
+        },
+        {
+          "key": "Deal enough damage to entities until they leave.",
+          "value": "존재에게 피해를 주거나 떠날 때까지 숨으세요."
+        },
+        {
+          "key": "Press R to Reload",
+          "value": "<RELOAD> 키를 눌러 재장전"
+        },
+        {
+          "key": "Out of Ammo",
+          "value": "탄약 없음"
+        },
+        {
+          "key": "Stand further back to pump gas",
+          "value": "주유하려면 조금 더 뒤로 물러서세요"
+        },
+        {
+          "key": "GO BACK INSIDE",
+          "value": "다시 안으로 들어가세요"
+        },
+        {
+          "key": "Get rid of the limbs in the forest using trash bags.",
+          "value": "쓰레기봉투를 이용해 숲에 있는 팔다리를 처리하세요."
+        },
+        {
+          "key": "(T) to open dialogue history",
+          "value": "(T) 대화 기록 열기"
+        },
+        {
+          "key": "DialogueHistory",
+          "value": "대화 기록"
+        },
+        {
+          "key": "ScrubText",
+          "value": "텍스트 넘기기"
+        },
+        {
+          "key": "Navigate",
+          "value": "탐색"
+        },
+        {
+          "key": "Scroll",
+          "value": "스크롤"
+        },
+        {
+          "key": "PressToScan",
+          "value": "눌러서 스캔"
+        },
+        {
+          "key": "SoloMode",
+          "value": "혼자 플레이"
+        },
+        {
+          "key": "PlayersInLobby",
+          "value": "로비의 플레이어"
+        },
+        {
+          "key": "ShowLobbyPlayers",
+          "value": "로비 플레이어 보기"
+        },
+        {
+          "key": "KeyboardControls",
+          "value": "키보드 조작"
+        },
+        {
+          "key": "GamepadControls",
+          "value": "게임패드 조작"
+        },
+        {
+          "key": "Apply",
+          "value": "적용"
+        },
+        {
+          "key": "Reset",
+          "value": "초기화"
+        },
+        {
+          "key": "Type",
+          "value": "종류"
+        },
+        {
+          "key": "InGame",
+          "value": "게임플레이"
+        },
+        {
+          "key": "Dialogue",
+          "value": "대화"
+        },
+        {
+          "key": "ShelfStacking",
+          "value": "진열대 채우기"
+        },
+        {
+          "key": "Computer",
+          "value": "컴퓨터"
+        },
+        {
+          "key": "PRODUCTS",
+          "value": "상품"
+        },
+        {
+          "key": "PRODUCTS:",
+          "value": "상품"
+        },
+        {
+          "key": "Box Empty!",
+          "value": "상자가 비었습니다!"
+        },
+        {
+          "key": "N.E.T. IDENTIFICATION",
+          "value": "N.E.T. 신원 조회"
+        },
+        {
+          "key": "NAME",
+          "value": "이름"
+        },
+        {
+          "key": "Click to Scan",
+          "value": "클릭하여 스캔"
+        },
+        {
+          "key": "DISPOSE OF RATS BEFORE THE NEXT CUSTOMER ARRIVES",
+          "value": "다음 손님이 오기 전에 쥐를 처리하세요"
+        },
+        {
+          "key": "KILL ROACHES BEFORE THE NEXT CUSTOMER ARRIVES",
+          "value": "다음 손님이 오기 전에 바퀴벌레를 걸레로 치우세요"
+        },
+        {
+          "key": "REWARD: $50",
+          "value": "보너스: $20"
+        },
+        {
+          "key": "TIME REMAINING",
+          "value": "남은 시간"
+        },
+        {
+          "key": "[ RUN INSIDE ]",
+          "value": "[ 안으로 뛰어! ]"
+        },
+        {
+          "key": "Hunt Warning 0",
+          "value": "핏빛 달이 부른다."
+        },
+        {
+          "key": "Hunt Warning 1",
+          "value": "당신은 오늘 밤 앞서 도플갱어 <NUMBER>명이 거래를 마치도록 내버려 두었다."
+        },
+        {
+          "key": "Hunt Warning 2",
+          "value": "당신은 오늘 밤 앞서 도플갱어 1명이 거래를 마치도록 내버려 두었다."
+        },
+        {
+          "key": "Hunt Warning 3",
+          "value": "당신은 그들을 자극했다."
+        },
+        {
+          "key": "SECONDS",
+          "value": "초"
+        },
+        {
+          "key": "Hunt Warning 4",
+          "value": "존재가 눈치챘다.<br>그것이 도착하기까지<br>60초"
+        },
+        {
+          "key": "60 SECONDS",
+          "value": "60초"
+        },
+        {
+          "key": "Players ready to leave...",
+          "value": "떠날 준비가 된 플레이어..."
+        },
+        {
+          "key": "COBRA COLA",
+          "value": "코브라 콜라"
+        },
+        {
+          "key": "TOKENS CAN BE FOUND SCATTERED AROUND THE STORE.",
+          "value": "토큰은 가게 곳곳에 흩어져 있습니다."
+        },
+        {
+          "key": "ENTER A CAR'S LICENSE PLATE",
+          "value": "차량 번호판을 입력하세요"
+        },
+        {
+          "key": "NO RESULTS",
+          "value": "결과 없음"
+        },
+        {
+          "key": "ENTER REGISTRATION...",
+          "value": "등록번호 입력..."
+        },
+        {
+          "key": "GET TO THE REAL BUS",
+          "value": "진짜 버스로 가라"
+        },
+        {
+          "key": "FAKE IVY",
+          "value": "가짜 아이비"
+        },
+        {
+          "key": "PROTECT YOUR STORE, PROTECT YOUR CUSTOMERS",
+          "value": "가게를 지켜라, 손님을 지켜라"
+        }
+      ]
+    },
+    {
+      "name": "UI Text 4",
+      "values": [
+        {
+          "key": "???",
+          "value": "???"
+        },
+        {
+          "key": "HOW TO PLAY",
+          "value": "플레이 방법"
+        },
+        {
+          "key": "Branding",
+          "value": "N.E.T. 안내 팸플릿<br>(c) 1990"
+        },
+        {
+          "key": "How To Play 1",
+          "value": "안녕하세요,<br>저는 그렉이에요!"
+        },
+        {
+          "key": "How To Play 2",
+          "value": "밤새 손님들이 찾아올 거예요.<br><br>그들이 도플갱어인지 아닌지 알아내야 해요."
+        },
+        {
+          "key": "How To Play 3",
+          "value": "도플갱어를 가려내려면 컴퓨터를 이용하세요.<br><br>데이터베이스는 언제나 정확하고 검증된 정보를 보여 줘요."
+        },
+        {
+          "key": "How To Play 4",
+          "value": "이 사람은 팔이 하나예요."
+        },
+        {
+          "key": "How To Play 5",
+          "value": "손님에게 질문해서 도플갱어인지 판단하세요."
+        },
+        {
+          "key": "How To Play 6",
+          "value": "아니, 사실 내 팔이 이틀 전에 다시 자라났거든."
+        },
+        {
+          "key": "How To Play 7",
+          "value": "친구들과 의논해서 손님이 도플갱어인지 판단하세요.<br>최악의 상황이 의심된다면, 계산대 아래에 있는 총을 찾아 쏘세요."
+        },
+        {
+          "key": "How To Play 8",
+          "value": "도플갱어가 가게를 떠났다는 알림을 받으면:<br>문을 판자로 막고 덫을 설치하는 게 좋을 거예요."
+        },
+        {
+          "key": "NEXT",
+          "value": "다음"
+        },
+        {
+          "key": "Greg Davis",
+          "value": "그렉 데이비스"
+        },
+        {
+          "key": "100% CORRECT!",
+          "value": "100% 정답!"
+        },
+        {
+          "key": "PREV",
+          "value": "이전"
+        },
+        {
+          "key": "BEGIN",
+          "value": "시작"
+        },
+        {
+          "key": "HOLD",
+          "value": "유지"
+        },
+        {
+          "key": "Drop",
+          "value": "버리기"
+        },
+        {
+          "key": "Throw to lure enemies into Traps.",
+          "value": "던져서 적을 덫으로 유인하세요."
+        },
+        {
+          "key": "Shoot",
+          "value": "쏘기"
+        },
+        {
+          "key": "Reload",
+          "value": "재장전"
+        },
+        {
+          "key": "Throw",
+          "value": "던지기"
+        },
+        {
+          "key": "Drink",
+          "value": "마시기"
+        },
+        {
+          "key": "Toggle",
+          "value": "켜기/끄기"
+        },
+        {
+          "key": "Clean",
+          "value": "청소"
+        },
+        {
+          "key": "Pick Up Trash",
+          "value": "쓰레기 줍기"
+        },
+        {
+          "key": "Place",
+          "value": "놓기"
+        },
+        {
+          "key": "(MM/DD/YY)",
+          "value": "(MM/DD/YYYY)"
+        },
+        {
+          "key": "Board Doors",
+          "value": "문 막기"
+        },
+        {
+          "key": "Boarding up...",
+          "value": "판자로 막는 중..."
+        },
+        {
+          "key": "Laying Trap...",
+          "value": "덫 설치 중..."
+        },
+        {
+          "key": "Squeeze",
+          "value": "짜기"
+        },
+        {
+          "key": "Return",
+          "value": "돌려주기"
+        },
+        {
+          "key": "Pump",
+          "value": "펌프질"
+        },
+        {
+          "key": "Rotate",
+          "value": "회전"
+        },
+        {
+          "key": "Resume",
+          "value": "계속하기"
+        },
+        {
+          "key": "Audio",
+          "value": "오디오"
+        },
+        {
+          "key": "Controls",
+          "value": "조작"
+        },
+        {
+          "key": "Video",
+          "value": "비디오"
+        },
+        {
+          "key": "QUIT TO MENU",
+          "value": "메뉴로 나가기"
+        },
+        {
+          "key": "QUIT TO DESKTOP",
+          "value": "바탕화면으로 나가기"
+        },
+        {
+          "key": "PAUSED",
+          "value": "일시정지됨"
+        },
+        {
+          "key": "QUIT GAME?",
+          "value": "게임을 종료할까요?"
+        },
+        {
+          "key": "If you are the host, this will end the game for everyone.",
+          "value": "호스트라면 모든 사람의 게임이 종료됩니다."
+        },
+        {
+          "key": "Quit to Menu.",
+          "value": "메뉴로 나가기."
+        },
+        {
+          "key": "Nevermind.",
+          "value": "취소."
+        },
+        {
+          "key": "[STUCK]",
+          "value": "[끼임]"
+        },
+        {
+          "key": "SPAM",
+          "value": "연타"
+        },
+        {
+          "key": "YOU HAVE ALERTED IT",
+          "value": "그것이 눈치챘다"
+        },
+        {
+          "key": "YOU ARE DOWNED",
+          "value": "당신은 쓰러졌다"
+        },
+        {
+          "key": "[SPECTATING]",
+          "value": "[관전 중]"
+        },
+        {
+          "key": "RUN!",
+          "value": "도망쳐!"
+        },
+        {
+          "key": "Being Helped...",
+          "value": "부축받는 중..."
+        },
+        {
+          "key": "DEFAULT DEATH",
+          "value": "당신은 죽었다"
+        },
+        {
+          "key": "DEMENTED DEATH",
+          "value": "디멘티드에게 붙잡혔습니다.<br><br>미리 덫을 설치해 처치하세요."
+        },
+        {
+          "key": "ENTITY DEATH",
+          "value": "존재에게 살해당했습니다.<br><br>불이 효과적입니다."
+        },
+        {
+          "key": "SHRIEKING DOLL DEATH",
+          "value": "비명 인형에게 꿰뚫렸습니다.<br><br>근접 무기가 효과적입니다."
+        },
+        {
+          "key": "PLAYER DEATH",
+          "value": "죽음은 내부에서 찾아온다.<br><br>당신은 달력 위의 또 다른 표시가 되었다."
+        },
+        {
+          "key": "FIRE DEATH",
+          "value": "불길에 휩싸였습니다."
+        },
+        {
+          "key": "EXPLOSION DEATH",
+          "value": "폭발에 휘말렸습니다."
+        },
+        {
+          "key": "BEAR TRAP DEATH",
+          "value": "곰덫에 걸렸습니다."
+        },
+        {
+          "key": "MARIONETTE DEATH",
+          "value": "마리오네트에게 죽었습니다.<br><br>피해를 많이 입을수록 더 빠르게 움직입니다."
+        },
+        {
+          "key": "Point device at customers to analyze their mood.",
+          "value": "기기를 손님에게 겨눠 기분을 분석하세요."
+        },
+        {
+          "key": "PERSON FOUND",
+          "value": "인물 발견"
+        },
+        {
+          "key": "HOLD TO SCAN",
+          "value": "[<SECONDARY INTERACT>] 길게 눌러 스캔"
+        },
+        {
+          "key": "This person is feeling:",
+          "value": "이 사람의 감정:"
+        },
+        {
+          "key": "Unable to Read Emotion",
+          "value": "감정을 읽을 수 없음"
+        },
+        {
+          "key": "ASK WHY",
+          "value": "이유 묻기"
+        },
+        {
+          "key": "Deceased",
+          "value": "사망"
+        },
+        {
+          "key": "REVIEW",
+          "value": "후기"
+        },
+        {
+          "key": "FAQ",
+          "value": "자주 묻는 질문"
+        },
+        {
+          "key": "CAUSE OF DEATH: Unknown",
+          "value": "사인: 불명"
+        },
+        {
+          "key": "You have:",
+          "value": "보유:"
+        },
+        {
+          "key": "BUY 2",
+          "value": "1개 구매"
+        },
+        {
+          "key": "HOLD (LMB)",
+          "value": "(<LMB>) 길게 누르기"
+        },
+        {
+          "key": "(LMB)",
+          "value": "(<LMB>)"
+        },
+        {
+          "key": "LMB",
+          "value": "좌클릭"
+        },
+        {
+          "key": "HOLD (RMB)",
+          "value": "(<RMB>) 길게 누르기"
+        },
+        {
+          "key": "RMB",
+          "value": "우클릭"
+        },
+        {
+          "_COMMENT_": "instruction for the player to use the item they're holding",
+          "key": "Use",
+          "value": "사용"
+        },
+        {
+          "key": "Search Name...",
+          "value": "이름 검색..."
+        },
+        {
+          "key": "You",
+          "value": "당신"
+        },
+        {
+          "key": "What the hell was that?",
+          "value": "방금 그거 대체 뭐였지?"
+        },
+        {
+          "key": "OUT OF ORDER",
+          "value": "고장"
+        },
+        {
+          "key": "Drag Products onto the shelf",
+          "value": "상품을 진열대로 끌어다 놓으세요"
+        },
+        {
+          "_COMMENT_": "Tooltip for shelf restocking with controller. On controller, instead of dragging, players must select the spot where the item must be placed",
+          "key": "Select the spot where this item goes",
+          "value": "이 상품을 놓을 자리를 선택하세요"
+        },
+        {
+          "key": "FILL TO",
+          "value": "채울 수량"
+        },
+        {
+          "key": "CAUGHT STEALING",
+          "value": "절도 적발"
+        },
+        {
+          "key": "YOU MAY LEAVE",
+          "value": "가셔도 됩니다"
+        },
+        {
+          "key": "YOU MAY LEAVE CAR",
+          "value": "가셔도 됩니다"
+        },
+        {
+          "key": "GIVE BACK THE ITEMS",
+          "value": "물건을 돌려주세요"
+        },
+        {
+          "key": "WHICH TOY SHOULD I GET FOR MY KID?",
+          "value": "우리 애한테 어떤 장난감을 사 줘야 할까?"
+        },
+        {
+          "key": "MONSTER TRUCK",
+          "value": "장난감 기차"
+        },
+        {
+          "key": "TRADING CARDS",
+          "value": "트레이딩 카드"
+        },
+        {
+          "key": "END OF NIGHT REPORT",
+          "value": "근무 종료 보고서"
+        },
+        {
+          "key": "Waiting...",
+          "value": "기다리는 중..."
+        },
+        {
+          "key": "MANDATORY REVENUE:",
+          "value": "할당량:"
+        },
+        {
+          "key": "Human Killed Penalty",
+          "value": "사람 살해 벌금"
+        },
+        {
+          "key": "No Humans Killed!",
+          "value": "사람을 죽이지 않았습니다!"
+        },
+        {
+          "key": "SURPASSED MANDATORY REVENUE!",
+          "value": "할당량 초과 달성!"
+        },
+        {
+          "key": "MANDATORY REVENUE MISSED",
+          "value": "할당량 미달"
+        },
+        {
+          "key": "REVENUE:",
+          "value": "가게 매출:"
+        },
+        {
+          "key": "EXIT",
+          "value": "나가기"
+        },
+        {
+          "key": "HOW MAY I HELP YOU?",
+          "value": "무엇을 도와드릴까요?"
+        },
+        {
+          "key": "CLOTHES",
+          "value": "옷"
+        },
+        {
+          "key": "LICENSE PLATE",
+          "value": "번호판"
+        },
+        {
+          "key": "CAR DESCRIPTION",
+          "value": "차량 설명"
+        },
+        {
+          "key": "PILE OF GUNS",
+          "value": "총 더미"
+        },
+        {
+          "key": "BOARDING PASS",
+          "value": "탑승권"
+        },
+        {
+          "key": "THANK YOU LETTER",
+          "value": "감사 편지"
+        },
+        {
+          "key": "NOTICE OF TERMINATION",
+          "value": "해고 통지서"
+        },
+        {
+          "key": "PHOTOGRAPH",
+          "value": "사진"
+        },
+        {
+          "key": "PASSPORT",
+          "value": "여권"
+        },
+        {
+          "key": "WEDDING INVITE",
+          "value": "청첩장"
+        },
+        {
+          "key": "OFFICE ITEMS",
+          "value": "사무용품"
+        },
+        {
+          "key": "LETTER",
+          "value": "편지"
+        },
+        {
+          "key": "CLIENT FILE",
+          "value": "고객 파일"
+        },
+        {
+          "key": "LICENSE",
+          "value": "면허증"
+        },
+        {
+          "key": "FUNERAL INVITE",
+          "value": "부고장"
+        },
+        {
+          "key": "CASH",
+          "value": "현금"
+        },
+        {
+          "key": "TOOLS",
+          "value": "공구"
+        },
+        {
+          "key": "PADLOCK",
+          "value": "자물쇠"
+        },
+        {
+          "key": "LUGGAGE",
+          "value": "짐"
+        },
+        {
+          "key": "BOXES",
+          "value": "상자"
+        },
+        {
+          "key": "FILING CABINETS",
+          "value": "서류 캐비닛"
+        },
+        {
+          "key": "TOYS",
+          "value": "장난감"
+        },
+        {
+          "key": "SCOOTER",
+          "value": "스쿠터"
+        },
+        {
+          "key": "BADMINTON GEAR",
+          "value": "배드민턴 용품"
+        },
+        {
+          "key": "SUITCASES",
+          "value": "여행 가방"
+        },
+        {
+          "key": "CAMERA GEAR",
+          "value": "카메라 장비"
+        },
+        {
+          "key": "CAKE",
+          "value": "케이크"
+        },
+        {
+          "key": "ASSORTED FOODS",
+          "value": "각종 음식"
+        },
+        {
+          "key": "GUITAR",
+          "value": "기타"
+        },
+        {
+          "key": "CIGARETTES",
+          "value": "담배"
+        },
+        {
+          "key": "NEWSPAPER",
+          "value": "신문"
+        },
+        {
+          "key": "Question:",
+          "value": "질문:"
+        },
+        {
+          "key": "CLOTHES",
+          "value": "옷"
+        },
+        {
+          "key": "JUNK FOOD",
+          "value": "정크 푸드"
+        },
+        {
+          "key": "DOG BED",
+          "value": "개 침대"
+        },
+        {
+          "key": "NO ENGINE",
+          "value": "엔진 없음"
+        },
+        {
+          "key": "HEAD",
+          "value": "머리"
+        },
+        {
+          "key": "LIMBS",
+          "value": "팔다리"
+        },
+        {
+          "key": "MOVEMENTS",
+          "value": "움직임"
+        },
+        {
+          "key": "Verify:",
+          "value": "확인:"
+        },
+        {
+          "key": "DETONATE",
+          "value": "기폭"
+        },
+        {
+          "key": "Heal",
+          "value": "치료"
+        },
+        {
+          "key": "Healing...",
+          "value": "치료 중..."
+        },
+        {
+          "key": "NEXT SHIFT",
+          "value": "다음 근무"
+        },
+        {
+          "key": "FINISH DEMO",
+          "value": "데모 종료"
+        },
+        {
+          "key": "RETRY SHIFT",
+          "value": "다시 시작"
+        },
+        {
+          "key": "EQUIPPED",
+          "value": "장착됨"
+        },
+        {
+          "key": "EQUIP",
+          "value": "장착"
+        },
+        {
+          "key": "HATS LOCKER",
+          "value": "모자 보관함"
+        },
+        {
+          "key": "DELETE SAVE FILE?",
+          "value": "저장 파일을 삭제할까요?"
+        },
+        {
+          "key": "You will never be able to recover it.",
+          "value": "다시는 복구할 수 없습니다."
+        },
+        {
+          "key": "DELETE IT",
+          "value": "삭제"
+        },
+        {
+          "key": "Nevermind.",
+          "value": "취소."
+        },
+        {
+          "key": "LEFT SERVER",
+          "value": "서버에서 나감"
+        },
+        {
+          "key": "Lost connection to the host.",
+          "value": "호스트와의 연결이 끊어졌습니다."
+        },
+        {
+          "key": "Lost connection to the server.",
+          "value": "서버와의 연결이 끊어졌습니다."
+        },
+        {
+          "key": "OKAY",
+          "value": "확인"
+        },
+        {
+          "key": "Details Updated Weekly",
+          "value": "정보는 매주 갱신됩니다"
+        },
+        {
+          "key": "WHITE POWDER",
+          "value": "흰 가루"
+        },
+        {
+          "key": "BOTTLES",
+          "value": "병"
+        },
+        {
+          "key": "When will the full game be out?",
+          "value": "정식 버전은 언제 나오나요?"
+        },
+        {
+          "key": "Q2 2026.",
+          "value": "2026년 2분기."
+        },
+        {
+          "key": "What will be different about the full game?",
+          "value": "정식 버전은 무엇이 다른가요?"
+        },
+        {
+          "key": "faq 2",
+          "value": "더 긴 게임, 더 많은 콘텐츠.<br>엄청나게 많은 손님과 무작위 이벤트.<br>가게 매출로 구매할 수 있는 새로운 무기와 덫."
+        },
+        {
+          "key": "How much will it cost?",
+          "value": "가격은 얼마인가요?"
+        },
+        {
+          "key": "Exact figure is unknown. But it will cost money.",
+          "value": "정확한 금액은 미정입니다. 하지만 돈은 듭니다."
+        },
+        {
+          "key": "Translations?",
+          "value": "번역은요?"
+        },
+        {
+          "key": "End Text",
+          "value": "플레이해 주셔서 감사합니다!<br><br>데모가 재미있으셨다면 Steam에서 게임을 찜해 주세요.<br><br>완전히 무료이며, 게임이 더 많은 플레이어에게 닿는 데 큰 도움이 됩니다."
+        },
+        {
+          "key": "End Title",
+          "value": "SHIFT AT MIDNIGHT 데모 완료"
+        },
+        {
+          "key": "STRING LIGHTS",
+          "value": "줄 조명"
+        },
+        {
+          "key": "Nathan Calloway",
+          "value": "네이선 캘러웨이"
+        },
+        {
+          "key": "Call Me",
+          "value": "전화 주세요"
+        },
+        {
+          "key": "Clyde Speech Text 1",
+          "value": "클라이드: 이봐! 당신 누구야?"
+        },
+        {
+          "key": "Clyde Speech Text 2",
+          "value": "클라이드: 물러서!"
+        },
+        {
+          "key": "Antler Text 1",
+          "value": "???: 죄책감...태어난... 고마워..."
+        },
+        {
+          "key": "Restarting your computer and disabling any VPNs should fix this.",
+          "value": "이 문제가 계속되면 컴퓨터를 재시작하고 VPN을 끄면 해결될 것입니다."
+        },
+        {
+          "key": "Unable to Join Lobby?",
+          "value": "로비 참가 실패"
+        },
+        {
+          "key": "Unable to Enter Game",
+          "value": "게임에 들어갈 수 없음"
+        },
+        {
+          "key": "HOLD (<RMB>)",
+          "value": "(<RMB>) 길게 누르기"
+        },
+        {
+          "key": "Melee",
+          "value": "근접 공격"
+        },
+        {
+          "key": "System Default",
+          "value": "시스템 기본값"
+        },
+        {
+          "key": "Fullscreen",
+          "value": "전체 화면"
+        },
+        {
+          "key": "Windowed",
+          "value": "창 모드"
+        },
+        {
+          "key": "Windowed Borderless",
+          "value": "테두리 없는 창 모드"
+        },
+        {
+          "key": "<FPS> FPS",
+          "value": "<FPS> FPS"
+        },
+        {
+          "key": "Unlimited",
+          "value": "무제한"
+        },
+        {
+          "key": "DESCRIPTION:",
+          "value": "설명:"
+        },
+        {
+          "key": "Date of Birth",
+          "value": "생년월일"
+        },
+        {
+          "key": "A friend needs to help you up.",
+          "value": "친구가 일으켜 줘야 합니다."
+        },
+        {
+          "key": "Rat Info Note",
+          "value": "추가: 가게 주변에 쥐가 나타나기 시작했습니다.<br><br>쥐를 보면 잡아서 대형 쓰레기통에 버리세요."
+        },
+        {
+          "key": "EDIT POSTER TEXT",
+          "value": "포스터 문구 편집"
+        },
+        {
+          "key": "CHANGE POSTER STYLE",
+          "value": "포스터 스타일 변경"
+        },
+        {
+          "key": "Enter text...",
+          "value": "문구 입력..."
+        },
+        {
+          "key": "CONFIRM POSTER",
+          "value": "포스터 확정"
+        },
+        {
+          "key": "Name",
+          "value": "이름"
+        },
+        {
+          "key": "JACK",
+          "value": "잭"
+        },
+        {
+          "key": "FULL!",
+          "value": "가득 참!"
+        },
+        {
+          "key": "KILLED",
+          "value": "사망"
+        },
+        {
+          "key": "Automatic",
+          "value": "음성 활성화"
+        },
+        {
+          "key": "Push To Talk",
+          "value": "눌러서 말하기"
+        },
+        {
+          "key": "Off",
+          "value": "끔"
+        },
+        {
+          "key": "Open Mic",
+          "value": "상시 마이크"
+        },
+        {
+          "key": "GIFT BOX",
+          "value": "선물 상자"
+        },
+        {
+          "key": "FLOWERS",
+          "value": "꽃"
+        },
+        {
+          "key": "CASSETTES",
+          "value": "카세트테이프"
+        },
+        {
+          "key": "LOVE LETTER",
+          "value": "연애편지"
+        },
+        {
+          "key": "BIRTHDAY INVITE",
+          "value": "생일 초대장"
+        },
+        {
+          "key": "EMPTY BOXES",
+          "value": "빈 상자"
+        },
+        {
+          "key": "DIVORCE PAPERS",
+          "value": "이혼 서류"
+        },
+        {
+          "key": "TRASH",
+          "value": "쓰레기"
+        },
+        {
+          "key": "RESUMES",
+          "value": "이력서"
+        },
+        {
+          "key": "REJECTION LETTER",
+          "value": "불합격 통지서"
+        },
+        {
+          "key": "DOG",
+          "value": "개"
+        },
+        {
+          "key": "POSTCARD",
+          "value": "엽서"
+        },
+        {
+          "key": "BROCHURE",
+          "value": "안내 책자"
+        },
+        {
+          "key": "SHOPPING LIST",
+          "value": "장보기 목록"
+        },
+        {
+          "key": "DRY CLEANING TICKET",
+          "value": "세탁소 영수증"
+        },
+        {
+          "key": "REPORT CARD",
+          "value": "성적표"
+        },
+        {
+          "key": "TRAFFIC CITATION",
+          "value": "교통 위반 딱지"
+        },
+        {
+          "key": "SHOPPING BAGS",
+          "value": "쇼핑백"
+        },
+        {
+          "key": "PARKING FINE",
+          "value": "주차 위반 과태료"
+        },
+        {
+          "key": "PERSON",
+          "value": "사람"
+        },
+        {
+          "key": "TOILET",
+          "value": "변기"
+        },
+        {
+          "key": "Mounting Cannon...",
+          "value": "대포 설치 중..."
+        },
+        {
+          "key": "You have failed to hit quota. Your progress has been reset.",
+          "value": "할당량을 채우지 못했습니다. 진행 상황이 초기화되었습니다."
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "UI Text 5",
+      "values": [
+        {
+          "key": "MIDNIGHT MART COUPON",
+          "value": "미드나이트 마트 쿠폰"
+        },
+        {
+          "key": "MIDNIGHT MART COUPON 2",
+          "value": "주문 1건 전체 15% 할인"
+        },
+        {
+          "key": "MIDNIGHT MART COUPON 3",
+          "value": "기본 주문 최소 $5, 최대 $50"
+        },
+        {
+          "key": "MIDNIGHT MART COUPON 4",
+          "value": "유효기간: 05/03/1991"
+        },
+        {
+          "key": "E-Mail",
+          "value": "이메일"
+        },
+        {
+          "key": "Inbox",
+          "value": "받은 편지함"
+        },
+        {
+          "key": "Store Manager",
+          "value": "점장"
+        },
+        {
+          "key": "FROM: Store Manager",
+          "value": "보낸 사람: 점장"
+        },
+        {
+          "key": "Rats",
+          "value": "쥐"
+        },
+        {
+          "key": "SUBJECT: Rats",
+          "value": "제목: 쥐"
+        },
+        {
+          "key": "Thieves",
+          "value": "도둑"
+        },
+        {
+          "key": "SUBJECT: Thieves",
+          "value": "제목: 도둑"
+        },
+        {
+          "key": "N.E.T.",
+          "value": "N.E.T."
+        },
+        {
+          "key": "New Creature Spotted around the Entity",
+          "value": "존재 주변에서 새로운 생명체 발견"
+        },
+        {
+          "key": "The Entity",
+          "value": "존재"
+        },
+        {
+          "key": "SUBJECT: The Entity",
+          "value": "제목: 존재"
+        },
+        {
+          "key": "SUBJECT: New Creature Spotted around the Entity",
+          "value": "제목: 존재 주변에서 새로운 생명체 발견"
+        },
+        {
+          "key": "FROM: N.E.T.",
+          "value": "보낸 사람: N.E.T."
+        },
+        {
+          "key": "Demented Warning",
+          "value": "-= N.E.T.의 공식 경고입니다 =-<br><br>존재 주변에서 키가 크고 검은 생명체가 목격되었습니다. <br><br>이 생명체는 극도로 빠르고 강하지만, 정면으로 바라보면 그 자리에 얼어붙습니다.<br>얼어붙은 동안에는 모든 피해에 완전히 무적입니다.<br><br>이 생명체에 대처하려면 반드시 미리 덫을 설치해야 합니다."
+        },
+        {
+          "key": "Demented Warning 2",
+          "value": "이 생명체들은 누군가 지켜보고 있지 않을 때만 피해를 입습니다."
+        },
+        {
+          "key": "EntityWarning",
+          "value": "-= N.E.T.의 공식 경고입니다 =-<br><br>도플갱어를 제대로 식별하지 못한 업소를 노리는, 다리가 여덟 개 달린 적대적 괴물이 관찰되었습니다.<br><br>그 방법과 이유는 현재 밝혀지지 않았습니다. <br><br>전문가들은 존재가 앞을 볼 수 없지만, 소리는 들을 수 있다고 확인했습니다. 또한 불에 매우 취약한 모습을 보입니다."
+        },
+        {
+          "key": "Shrieking Doll Warning",
+          "value": "-= N.E.T.의 공식 경고입니다 =-<br><br>존재 주변에서 아이들의 인형과 매우 닮은, 작고 뛰어다니는 생명체가 목격되었습니다.<br><br>현장 보고에 따르면 둔기 공격에 극도로 취약하다고 합니다."
+        },
+        {
+          "key": "URGENT! BLOOD MOON TONIGHT",
+          "value": "긴급! 오늘 밤 핏빛 달"
+        },
+        {
+          "key": "SUBJECT: URGENT! BLOOD MOON TONIGHT",
+          "value": "제목: 긴급! 오늘 밤 핏빛 달"
+        },
+        {
+          "key": "Blood Moon Warning",
+          "value": "-= N.E.T.의 공식 경고입니다 =-<br><br>비가 내리는 걸 보고 눈치채셨겠지만, 오늘 밤 핏빛 달이 뜹니다.<br><br>모르는 분들을 위해 말씀드리면, 핏빛 달은 오늘 밤 존재의 습격이 확실하다는 뜻입니다.<br><br>참고: 도플갱어와 거래를 완료하면 훨씬 더 강력한 습격이 일어납니다."
+        },
+        {
+          "key": "Roaches",
+          "value": "바퀴벌레"
+        },
+        {
+          "key": "SUBJECT: Roaches",
+          "value": "제목: 바퀴벌레"
+        },
+        {
+          "key": "Roach Info",
+          "value": "가게 곳곳의 환기구에서 바퀴벌레가 기어 나오는 것이 목격되었습니다.<br><br>바퀴벌레는 가게 평점에 악영향을 줍니다.<br><br>보이면 걸레로 짓눌러 잡으세요."
+        },
+        {
+          "key": "Troublemakers",
+          "value": "말썽꾼"
+        },
+        {
+          "key": "SUBJECT: Troublemakers",
+          "value": "제목: 말썽꾼"
+        },
+        {
+          "key": "Troublemakers Info",
+          "value": "이 지역에서 말썽꾼들의 활동이 늘어나고 있습니다.<br><br>이들은 가게에 들어와 어떻게든 다른 손님을 짜증 나게 만드는 사람들입니다.<br><br>안타깝게도 이들은 사람이기 때문에 치명적이지 않은 피해만 줄 수 있습니다. 예: 휴지를 던지거나 다리를 쏘기.<br><br>말썽꾼은 가게 평점에 악영향을 줍니다. 머리 위에 이 아이콘이 표시됩니다."
+        },
+        {
+          "key": "Customer Patience",
+          "value": "손님 인내심"
+        },
+        {
+          "key": "SUBJECT: Customer Patience",
+          "value": "제목: 손님 인내심"
+        },
+        {
+          "key": "Customer Patience Info",
+          "value": "손님들이 응대를 너무 오래 기다리면 계산하지 않고 떠나기 시작했습니다.<br><br>가게 평점이 높을수록 손님의 인내심도 높아집니다.<br><br>도플갱어의 인내심이 바닥나면 존재에게 알려집니다."
+        },
+        {
+          "key": "JackInTheBox Info",
+          "value": "-= N.E.T.의 공식 경고입니다 =-<br><br>최근 존재 근처에서 깜짝 상자 오르골이 목격되었습니다.<br><br>발견하면 즉시 오르골의 태엽을 감으세요.<br><br>노래가 세 번 끝나도록 내버려 두지 마십시오."
+        },
+        {
+          "key": "ENTITY'S PATIENCE",
+          "value": "존재의 인내심"
+        },
+        {
+          "key": "Restore Default Video Settings",
+          "value": "비디오 설정 기본값 복원"
+        },
+        {
+          "key": "Restore Default Audio Settings",
+          "value": "오디오 설정 기본값 복원"
+        },
+        {
+          "key": "Restore Default Keybinds",
+          "value": "키 설정 기본값 복원"
+        },
+        {
+          "key": "Restore Default Controls Settings",
+          "value": "조작 설정 기본값 복원"
+        },
+        {
+          "key": "Restore.",
+          "value": "복원."
+        },
+        {
+          "key": "10% of Store Revenue",
+          "value": "가게 매출의 10%"
+        },
+        {
+          "key": "Daily Wage",
+          "value": "일당"
+        },
+        {
+          "key": "PERSONAL EARNINGS",
+          "value": "개인 수입"
+        },
+        {
+          "key": "TOTAL PERSONAL EARNINGS",
+          "value": "총 개인 수입"
+        },
+        {
+          "key": "PERSONAL FUNDS",
+          "value": "개인 자금"
+        },
+        {
+          "key": "SHARED EMPLOYEE EARNINGS",
+          "value": "공동 개인 수입"
+        },
+        {
+          "key": "TOTAL SHARED EMPLOYEE EARNINGS",
+          "value": "총 공동 개인 수입"
+        },
+        {
+          "key": "SHARED PLAYER FUNDS",
+          "value": "공동 개인 자금"
+        },
+        {
+          "key": "DESPAIR POINTS",
+          "value": "절망 포인트"
+        },
+        {
+          "key": "CUSTOMER REPORT",
+          "value": "손님 보고서"
+        },
+        {
+          "key": "Not Saved Warning",
+          "value": "저장 파일에 다시 들어오면 손님 데이터가 저장되지 않음"
+        },
+        {
+          "key": "someone you killed",
+          "value": "당신이 죽인 누군가"
+        },
+        {
+          "key": "HIDE",
+          "value": "환기구는 안전한 은신처입니다."
+        },
+        {
+          "key": "MISSINGDOG1",
+          "value": "개를 찾습니다"
+        },
+        {
+          "key": "MISSINGDOG2",
+          "value": "정보가 있으면 연락 주세요: +555 983 233"
+        },
+        {
+          "key": "MISSINGDOG3",
+          "value": "사례금: $50"
+        },
+        {
+          "key": "MISSINGDOG4",
+          "value": "기예르모<br>갈색 래브라도<br>노란 목걸이"
+        },
+        {
+          "key": "POWEROUTAGE1",
+          "value": "동부 지역 정전 발생"
+        },
+        {
+          "key": "POWEROUTAGE2",
+          "value": "어둠에 잠긴 동네: 어젯밤 자정 직후 동부 지역에 정전이 발생했습니다. 작업반은 2일 안에 전력을 복구할 계획입니다."
+        },
+        {
+          "key": "PARKSIDEPLAZA1",
+          "value": "파크사이드 플라자 화재"
+        },
+        {
+          "key": "PARKSIDEPLAZA2",
+          "value": "오늘 일찍 파크사이드 플라자에서 화재가 발생해 건물이 크게 파손되었습니다. 소방대는 몇 시간 동안 사투를 벌인 끝에 불길을 잡았습니다."
+        },
+        {
+          "key": "LIBRARYCLOSED1",
+          "value": "미드나이트 타운 도서관 폐관"
+        },
+        {
+          "key": "LIBRARYCLOSED2",
+          "value": "공공 자금이 N.E.T. 업무로 전용되면서, 사랑받던 미드나이트 타운 도서관이 어젯밤부로 영구 폐관했습니다."
+        },
+        {
+          "key": "CALENDARKILLER1",
+          "value": "달력 살인마, 내일 범행 예고"
+        },
+        {
+          "key": "CALENDARKILLER2",
+          "value": "경고: 매달 8일 8명의 희생자를 노리는 것으로 알려진 달력 살인마로 인해, 8일이 다가오는 만큼 주민들은 실내에 머물 것을 당부받고 있습니다."
+        },
+        {
+          "key": "Pick New Pet?",
+          "value": "새 반려동물을 고를까요?"
+        },
+        {
+          "key": "Yes.",
+          "value": "네."
+        },
+        {
+          "key": "Are You Sure You Want To Quit?",
+          "value": "정말 종료하시겠습니까?"
+        },
+        {
+          "key": "Quit to Desktop.",
+          "value": "바탕화면으로 나가기."
+        },
+        {
+          "key": "<DATE NUMBER> DEC, 1993",
+          "value": "1993년 12월 <DATE NUMBER>일"
+        },
+        {
+          "key": "TODAY, 1993",
+          "value": "오늘, 1993"
+        },
+        {
+          "key": "(BETA)",
+          "value": "(베타)"
+        },
+        {
+          "key": "Unknown",
+          "value": "알 수 없음"
+        },
+        {
+          "key": "Do you want <PET NAME> to live?",
+          "value": "<PET NAME>이(가) 살기를 원하나?"
+        },
+        {
+          "key": "SUBJECT: Do you want <PET NAME> to live?",
+          "value": "제목: <PET NAME>이(가) 살기를 원하나?"
+        },
+        {
+          "key": "FROM: Unknown",
+          "value": "보낸 사람: 알 수 없음"
+        },
+        {
+          "key": "ClydeKillInfo",
+          "value": "수술비를 감당할 수 없지, 그렇지?<br><br><br>오늘 밤 보안관에게 전화해서,<br><br>내일 가게에 들르도록 설득해라,<br><br>그러면 <PET NAME>은(는) 오래오래 살 것이다."
+        },
+        {
+          "key": "Enjoy your shift!",
+          "value": "오늘은 딱히 전할 게 없네. 근무 잘하게.<br><br>-점장"
+        },
+        {
+          "key": "LEMONADE",
+          "value": "레모네이드"
+        },
+        {
+          "key": "Pubert",
+          "value": "노버트"
+        },
+        {
+          "key": "EARNING TOO MANY DESPAIR POINTS WILL RESULT IN THIS SAVE FILE BEING ERASED.",
+          "value": "절망 포인트를 너무 많이 얻으면 이 저장 파일이 삭제됩니다."
+        },
+        {
+          "key": "ANDAL",
+          "value": "안달"
+        },
+        {
+          "key": "ADNAL",
+          "value": "아드날"
+        },
+        {
+          "key": "THE BEARS 1993 DECEMBER LINE-UP",
+          "value": "주니어 베어스 1993년 12월 선발 명단"
+        },
+        {
+          "key": "LineUp",
+          "value": "1. 루시어스 블레빈스<br>2. 가브리엘 태너<br>3. 수제트 갈반<br>4. 마시 맥코넬<br>5. 레이 햄릿"
+        },
+        {
+          "key": "BLEVINS",
+          "value": "블레빈스"
+        },
+        {
+          "key": "TANNER",
+          "value": "태너"
+        },
+        {
+          "key": "GALVAN",
+          "value": "갈반"
+        },
+        {
+          "key": "MCCONNELL",
+          "value": "맥코넬"
+        },
+        {
+          "key": "HAMLET",
+          "value": "햄릿"
+        },
+        {
+          "key": "SPORTS JERSEYS",
+          "value": "스포츠 유니폼"
+        },
+        {
+          "key": "CLIPBOARD",
+          "value": "클립보드"
+        },
+        {
+          "key": "SOCCER BALLS",
+          "value": "축구공"
+        },
+        {
+          "key": "BIKES",
+          "value": "자전거"
+        },
+        {
+          "key": "AUTOSAVE_INSTRUCTION",
+          "value": "이 게임은 자동 저장 기능을 사용합니다. 이 아이콘이 표시되는 동안에는 게임을 종료하지 마십시오."
+        },
+        {
+          "key": "PhotosensitivityWarning",
+          "value": "광과민성 발작 경고<br><br>극소수의 사람들은 비디오 게임에 나타날 수 있는 번쩍이는 빛이나 패턴 등 특정 시각적 이미지에 노출될 때 발작을 일으킬 수 있습니다. 발작이나 간질 병력이 없는 사람이라도 비디오 게임을 하는 동안 이러한 \"광과민성 간질 발작\"을 일으킬 수 있는 진단되지 않은 질환이 있을 수 있습니다. 위와 같은 증상이 나타나면 즉시 플레이를 중단하고 의사와 상담하십시오. 이러한 발작에는 어지러움, 시각 변화, 눈이나 얼굴 경련, 팔다리의 경련이나 떨림, 방향 감각 상실, 혼란, 일시적인 의식 상실 등 다양한 증상이 있을 수 있습니다. 발작은 의식 상실이나 경련을 일으켜 넘어지거나 주변 물체에 부딪혀 부상을 입을 수도 있습니다. 부모는 자녀에게 위 증상이 있는지 지켜보거나 물어봐야 합니다. 어린이와 청소년은 성인보다 이러한 발작을 겪을 가능성이 더 높습니다. 밝은 방에서 플레이하고, 졸리거나 피곤할 때는 플레이를 피하는 등의 예방 조치를 통해 광과민성 간질 발작의 위험을 줄일 수 있습니다. 본인이나 친척 중에 발작이나 간질 병력이 있는 경우, 비디오 게임을 하기 전에 의사와 상담하십시오."
+        },
+        {
+          "key": "NetError_Title",
+          "value": "알림"
+        },
+        {
+          "key": "NetError_DisconnectedFromHost",
+          "value": "호스트와의 연결이 끊어졌습니다."
+        },
+        {
+          "key": "NetError_FailedToJoin",
+          "value": "세션 참가에 실패했습니다."
+        },
+        {
+          "key": "NetError_FailedToCreateLobby",
+          "value": "로비 생성에 실패했습니다."
+        },
+        {
+          "key": "NetError_GameInSession",
+          "value": "이미 게임이 진행 중입니다."
+        },
+        {
+          "key": "NetError_LobbyFull",
+          "value": "로비가 가득 찼습니다."
+        },
+        {
+          "key": "NetError_NoInternet",
+          "value": "인터넷 연결 없음."
+        },
+        {
+          "key": "NetError_NoSession",
+          "value": "세션을 찾을 수 없습니다."
+        },
+        {
+          "key": "StoryModeTooltip",
+          "value": "스토리 모드<br><br>고정된 스토리 이벤트와 무작위로 생성되는 밤이 섞인 13번의 근무."
+        },
+        {
+          "key": "EndlessModeTooltip",
+          "value": "무한 모드 (베타)<br><br>고정 이벤트 없이 완전히 무작위인 근무.<br><br>스토리 모드를 완료할 때까지 잠겨 있습니다.<br><br>2026년 4분기에 전용 손님, 무기, 덫, 몬스터 등을 담은 대규모 무료 무한 모드 업데이트가 예정되어 있습니다."
+        },
+        {
+          "key": "RelaxedEndlessTooltip",
+          "value": "느긋한 무한 모드<br><br>스토리 모드에는 없는 전용 손님, 이벤트, 업그레이드가 있는 끝없는 근무.<br><br>손님 인내심 비활성화.<br><br>사망하면 해당 근무를 다시 시작합니다."
+        },
+        {
+          "key": "HardcoreEndlessTooltip",
+          "value": "하드코어 무한 모드<br><br>스토리 모드에는 없는 전용 손님, 이벤트, 업그레이드가 있는 끝없는 근무.<br><br>손님 인내심 활성화.<br><br>사망하거나 할당량을 채우지 못하면 모든 진행 상황을 잃습니다."
+        }
+      ]
+    },
+    {
+      "name": "UI Text 6",
+      "values": [
+        {
+          "key": "FILTER LOBBIES",
+          "value": "로비 필터"
+        },
+        {
+          "key": "Show Password Protected",
+          "value": "비밀번호 로비 표시"
+        },
+        {
+          "key": "Show ENDLESS Mode",
+          "value": "무한 모드 표시"
+        },
+        {
+          "key": "Show STORY Mode",
+          "value": "스토리 모드 표시"
+        },
+        {
+          "key": "Show POST-STORY Mode",
+          "value": "포스트 스토리 모드 표시"
+        },
+        {
+          "key": "Show Full Lobbies",
+          "value": "꽉 찬 로비 표시"
+        },
+        {
+          "key": "Only Show NIGHT 1",
+          "value": "1일차 밤만 표시"
+        },
+        {
+          "key": "Enter Password...",
+          "value": "비밀번호 입력..."
+        },
+        {
+          "key": "Incorrect Password!",
+          "value": "비밀번호가 틀렸습니다!"
+        },
+        {
+          "key": "LOBBY SETTINGS",
+          "value": "로비 설정"
+        },
+        {
+          "key": "Lobby Type",
+          "value": "로비 유형"
+        },
+        {
+          "key": "Friends Only",
+          "value": "친구만"
+        },
+        {
+          "key": "Public",
+          "value": "공개"
+        },
+        {
+          "key": "Password",
+          "value": "비밀번호"
+        },
+        {
+          "key": "Create Password",
+          "value": "비밀번호 만들기"
+        },
+        {
+          "key": "Max Players",
+          "value": "최대 인원"
+        },
+        {
+          "key": "START LOBBY",
+          "value": "로비 시작"
+        },
+        {
+          "key": "JOIN <LOBBY NAME>?",
+          "value": "<LOBBY NAME>에 참가할까요?"
+        },
+        {
+          "key": "JOIN LOBBY",
+          "value": "로비 참가"
+        },
+        {
+          "key": "LOBBY FULL!",
+          "value": "로비가 가득 찼습니다!"
+        },
+        {
+          "key": "No input device detected, please connect an input device to continue",
+          "value": "입력 장치가 감지되지 않았습니다. 계속하려면 입력 장치를 연결하세요"
+        },
+        {
+          "key": "SPENDING DOES NOT AFFECT YOUR PERSONAL FUNDS.",
+          "value": "지출은 개인 자금에 영향을 주지 않습니다."
+        },
+        {
+          "key": "KICK PLAYERS",
+          "value": "플레이어 추방"
+        },
+        {
+          "key": "Kick <PLAYER NAME> from the lobby?",
+          "value": "<PLAYER NAME>을(를) 로비에서 추방할까요?"
+        },
+        {
+          "key": "KICK",
+          "value": "추방"
+        },
+        {
+          "key": "Kick Players",
+          "value": "플레이어 추방"
+        },
+        {
+          "key": "The Host has closed this lobby.",
+          "value": "호스트가 이 로비를 닫았습니다."
+        },
+        {
+          "key": "Lobby Name",
+          "value": "로비 이름"
+        },
+        {
+          "key": "Fill all fields to start a lobby!",
+          "value": "로비를 시작하려면 모든 항목을 채우세요!"
+        },
+        {
+          "key": "The host kicked you out of this lobby.",
+          "value": "호스트가 당신을 이 로비에서 추방했습니다."
+        },
+        {
+          "key": "EVERYTHING 100% OFF!!!!!!",
+          "value": "전 품목 100% 할인!!!!!!"
+        },
+        {
+          "key": "DON'T STARE.",
+          "value": "너무 오래 쳐다보지 마."
+        },
+        {
+          "key": "VISITORS'",
+          "value": "방문객을 위한"
+        },
+        {
+          "key": "GUIDE & MAPS<br>OF",
+          "value": "안내서 & 지도<br>"
+        },
+        {
+          "key": "MIDNIGHT TOWN",
+          "value": "미드나이트 타운"
+        },
+        {
+          "key": "TRAVEL BROCHURE",
+          "value": "여행 안내 책자"
+        },
+        {
+          "key": "INCLUDES 3 DETAILED AND ENLARGED MAPS OF",
+          "value": "상세 확대 지도 3종 수록"
+        },
+        {
+          "key": "Town Square<br>Parkside Plaza<br>Nature Reserve",
+          "value": "타운 광장<br>파크사이드 플라자<br>자연 보호구역"
+        },
+        {
+          "key": "TRAFFIC VIOLATION NOTICE",
+          "value": "교통 위반 통지서"
+        },
+        {
+          "key": "DATE AND TIME OF OFFENSE:<br>[TODAY], 8:19PM",
+          "value": "위반 일시:<br>[TODAY], 오후 8:19"
+        },
+        {
+          "key": "OFFENSE DESCRIPTION:<br>PARKING VIOLATION",
+          "value": "위반 내용:<br>주차 위반"
+        },
+        {
+          "key": "LOCATION OF OFFENSE:<br>NATURE RESERVE, MIDNIGHT TOWN",
+          "value": "위반 장소:<br>미드나이트 타운, 자연 보호구역"
+        },
+        {
+          "key": "CASE NUMBER:<br>4264RB",
+          "value": "사건 번호:<br>4264RB"
+        },
+        {
+          "key": "DRY CLEANING TICKET",
+          "value": "세탁소 영수증"
+        },
+        {
+          "key": "3 Shirts<br>1 Suit<br>1 Pant",
+          "value": "셔츠 3벌<br>정장 1벌<br>바지 1벌"
+        },
+        {
+          "key": "Collect [TOMORROW], 3PM",
+          "value": "수령: [TOMORROW], 오후 3시"
+        },
+        {
+          "key": "STUDENT REPORT CARD",
+          "value": "학생 성적표"
+        },
+        {
+          "key": "MIDNIGHT TOWN HIGH",
+          "value": "미드나이트 타운 고등학교"
+        },
+        {
+          "key": "NAME: Angus Dagney",
+          "value": "이름: 앵거스 대그니"
+        },
+        {
+          "key": "SIGNED BY: Mrs Calhoun",
+          "value": "서명: 캘훈 선생님"
+        },
+        {
+          "key": "DATED: 10/25/1993",
+          "value": "날짜: 10/25/1993"
+        },
+        {
+          "key": "English",
+          "value": "영어"
+        },
+        {
+          "key": "Math",
+          "value": "수학"
+        },
+        {
+          "key": "Art",
+          "value": "미술"
+        },
+        {
+          "key": "Physical Education",
+          "value": "체육"
+        },
+        {
+          "key": "Music",
+          "value": "음악"
+        },
+        {
+          "key": "Science",
+          "value": "과학"
+        },
+        {
+          "key": "History",
+          "value": "역사"
+        },
+        {
+          "key": "E+",
+          "value": "D+"
+        },
+        {
+          "key": "D",
+          "value": "D"
+        },
+        {
+          "key": "C-",
+          "value": "C-"
+        },
+        {
+          "key": "F",
+          "value": "F"
+        },
+        {
+          "key": "E",
+          "value": "D"
+        },
+        {
+          "key": "GRADE",
+          "value": "성적"
+        },
+        {
+          "key": "SUBJECT",
+          "value": "과목"
+        },
+        {
+          "key": "Eggs<br>Bread<br>Soap<br>Ketchup<br>Chocolate<br>Tissues<br>Floss",
+          "value": "달걀<br>빵<br>비누<br>케첩<br>초콜릿<br>휴지<br>치실"
+        },
+        {
+          "key": "OUTSTANDING PARKING FINE",
+          "value": "미납 주차 과태료"
+        },
+        {
+          "key": "Parking Fine",
+          "value": "후안 멘데스 님께,<br><br>1993년 9월 17일 미드나이트 타운 광장에서 발생한 미납 주차 위반 건에 대해 다시 알려 드립니다."
+        },
+        {
+          "key": "DIVORCE SETTLEMENT AGREEMENT",
+          "value": "이혼 합의서"
+        },
+        {
+          "key": "Divorce",
+          "value": "본 합의서는 1993년 11월 16일 린지 클레이와 할 클레이 사이에 작성 및 체결되었습니다.<br><br>양 당사자는 혼인 및 이혼으로 발생하는 모든 사안을 공정하고 원만하게 해결하기를 희망합니다.<br><br>양 당사자는 본 계약서의 지침에 따라 재산과 자산을 분할하는 데 동의합니다."
+        },
+        {
+          "key": "LoveLetter",
+          "value": "사랑하는 마르티나, 나의 아름다운 비둘기여,<br><br>매일 아침 8시 40분, 그대는 사랑을 안고 지나가네.<br>티 안 나게 한다지만, 신호는 분명하지,<br>내가 가까이 있는지 알고 싶어 우리 집 앞을 달려가잖아.<br><br>몇 주 동안 그대를 지켜봤고, 이제는 알 수 있어,<br>그대의 마음이 부르고 있어, 나를 부르고 있어.<br>그러니 이 게임은 끝내자, 내 사랑, 나의 진주여,<br>좋다고 말해 줘, 마르티나, 내 여자친구가 되어 줘.<br><br>영원히 그대의 것,<br>그대의 미래 남자친구가."
+        },
+        {
+          "key": "YOU'RE INVITED!",
+          "value": "초대합니다!"
+        },
+        {
+          "key": "Come celebrate my birthday with me!",
+          "value": "제 생일을 함께 축하해 주세요!"
+        },
+        {
+          "key": "Date: [TODAY]<br>Time: 5:00PM-11:00PM<br>Location: 2/37 Diana Avenue, Midnight Town",
+          "value": "날짜: [TODAY]<br>시간: 오후 1:00-오후 11:00<br>장소: 미드나이트 타운 다이애나 애비뉴 2/37"
+        },
+        {
+          "key": "Hope to see you there!",
+          "value": "꼭 와 주세요!"
+        },
+        {
+          "key": "Rejection Letter",
+          "value": "말리크 스톡스 님께,<br><br>저희 빵집에 관심을 가져 주셔서 감사합니다. 신중히 검토한 결과, 안타깝게도 귀하의 지원을 진행하지 않기로 결정했음을 알려 드립니다.<br><br>시간을 내 주셔서 감사드리며, 앞으로의 일에 행운이 있기를 바랍니다.<br><br>감사합니다.  <br>스벤 베이커리 경영진"
+        },
+        {
+          "key": "MALIK STOKES",
+          "value": "말리크 스톡스"
+        },
+        {
+          "key": "Resume",
+          "value": "경력 사항<br>프리렌서 사업까 (5년)<br>- 비싼 물건을 사고팔아 높은 수익성을 올림.<br>- 전문적인 협상 경엄을 쌓음.<br><br>특기<br>- 도우미 업이 100까지 셀 수 있음<br>- 눈 마주치기를 매우 잘 유지함<br>- 빠르면 오전 11시까지 출근 가능"
+        },
+        {
+          "key": "PETER SMIDGEN PASSES AWAY AT 67",
+          "value": "피터 스미전, 67세로 별세"
+        },
+        {
+          "key": "Pete Repair Para",
+          "value": "43년이라는 소중한 세월 동안 자동차 정비소를 운영하며 수리해 온 피터 스미전이 지난주 심장마비로 세상을 떠났습니다. 이에 따라 피트 자동차 정비소는 당분간 문을 닫습니다."
+        },
+        {
+          "key": "AIM FOR THE EYES",
+          "value": "눈을 노려라"
+        },
+        {
+          "key": "DON'T STARE TOO LONG",
+          "value": "너무 오래 쳐다보지 마"
+        },
+        {
+          "key": "COUPON",
+          "value": "쿠폰"
+        },
+        {
+          "key": "10% OFF",
+          "value": "10% 할인"
+        },
+        {
+          "key": "AT ANY MIDNIGHT MART<br>$10 MINIMUM PURCHASE",
+          "value": "전국 미드나이트 마트 어디서나<br>$10 이상 구매 시"
+        },
+        {
+          "key": "30 INSPIRATIONAL QUOTES TO DOMINATE YOUR OPPONENTS",
+          "value": "상대를 압도하는 30가지 영감의 명언"
+        },
+        {
+          "_COMMENT_": "must match the name of norbert in the dioalogue files",
+          "key": "Written by Norbert",
+          "value": "저자: 노버트"
+        },
+        {
+          "key": "There is a monster hiding somewhere in your store",
+          "value": "위장한 괴물이 가게 어딘가에 숨어 있습니다.<br><TIME LEFT>초 안에 찾아내서 쏘세요."
+        },
+        {
+          "key": "SURVIVE FOR SECONDS",
+          "value": "<TIME LEFT>초 동안 살아남으세요"
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Interact Prompts",
+      "values": [
+        {
+          "key": "Interact",
+          "value": "상호작용"
+        },
+        {
+          "key": "Open / Close",
+          "value": "열기 / 닫기"
+        },
+        {
+          "key": "Flush",
+          "value": "물 내리기"
+        },
+        {
+          "key": "Dry Hands",
+          "value": "손 말리기"
+        },
+        {
+          "key": "Inspect",
+          "value": "살펴보기"
+        },
+        {
+          "key": "Soccer Balls",
+          "value": "공"
+        },
+        {
+          "key": "Bikes",
+          "value": "자전거"
+        },
+        {
+          "key": "Purchase Cola",
+          "value": "콜라 구매"
+        },
+        {
+          "key": "Take EMPTY Trash Bag",
+          "value": "빈 쓰레기봉투 가져가기"
+        },
+        {
+          "key": "Reset Generator",
+          "value": "발전기 재가동"
+        },
+        {
+          "key": "Throw Out Trash",
+          "value": "쓰레기 버리기"
+        },
+        {
+          "key": "Toggle Gate",
+          "value": "게이트 열기/닫기"
+        },
+        {
+          "key": "Pick Up",
+          "value": "줍기"
+        },
+        {
+          "key": "Pick up",
+          "value": "줍기"
+        },
+        {
+          "key": "Accept Transaction",
+          "value": "거래 수락"
+        },
+        {
+          "key": "Grab",
+          "value": "잡기"
+        },
+        {
+          "key": "Restock",
+          "value": "진열하기"
+        },
+        {
+          "key": "Take Gun",
+          "value": "총 가져가기"
+        },
+        {
+          "key": "Talk",
+          "value": "대화하기"
+        },
+        {
+          "key": "Bag Item",
+          "value": "상품 담기"
+        },
+        {
+          "key": "Fill Bag (-$20)",
+          "value": "봉투 채우기 (-$20)"
+        },
+        {
+          "key": "Tear Down",
+          "value": "뜯어내기"
+        },
+        {
+          "key": "Board Up",
+          "value": "판자로 막기"
+        },
+        {
+          "key": "Ring Bell",
+          "value": "벨 울리기"
+        },
+        {
+          "key": "Answer Phone",
+          "value": "전화 받기"
+        },
+        {
+          "key": "Take EmotiScope",
+          "value": "이모티스코프 가져가기"
+        },
+        {
+          "key": "Take Pulse Scanner",
+          "value": "맥박 스캐너 가져가기"
+        },
+        {
+          "key": "Take Anomaly Lens",
+          "value": "이상 현상 렌즈 가져가기"
+        },
+        {
+          "key": "EXIT (ESC)",
+          "value": "나가기 (ESC)"
+        },
+        {
+          "key": "Head Home",
+          "value": "집으로 가기"
+        },
+        {
+          "key": "Revive",
+          "value": "부활시키기"
+        },
+        {
+          "key": "Catch",
+          "value": "잡기"
+        },
+        {
+          "key": "Pile of Guns",
+          "value": "총 더미"
+        },
+        {
+          "key": "Sports Jerseys",
+          "value": "스포츠 유니폼"
+        },
+        {
+          "key": "Junk Food",
+          "value": "정크 푸드"
+        },
+        {
+          "key": "Dog Bed",
+          "value": "개 침대"
+        },
+        {
+          "key": "No Engine",
+          "value": "엔진 없음"
+        },
+        {
+          "key": "White Powder",
+          "value": "흰 가루"
+        },
+        {
+          "key": "Bottles",
+          "value": "병"
+        },
+        {
+          "key": "Open First Aid Kit",
+          "value": "구급상자 열기 (토큰 3개)"
+        },
+        {
+          "key": "Heal 50 HP",
+          "value": "HP 50 회복"
+        },
+        {
+          "key": "Spin Wheel (3 Tokens)",
+          "value": "룰렛 돌리기 (토큰 5개)"
+        },
+        {
+          "key": "Open Hats Locker",
+          "value": "모자 보관함 열기"
+        },
+        {
+          "key": "Buy Bottle (1 Token)",
+          "value": "병 구매 (토큰 1개)"
+        },
+        {
+          "key": "Toggle Music",
+          "value": "음악 켜기/끄기"
+        },
+        {
+          "key": "Unwind Jack in the Box",
+          "value": "깜짝 상자 태엽 감기"
+        },
+        {
+          "key": "Drink Pubert's Lemonade",
+          "value": "노버트의 음료 마시기"
+        },
+        {
+          "key": "Cash",
+          "value": "현금"
+        },
+        {
+          "key": "Tools",
+          "value": "공구"
+        },
+        {
+          "key": "Padlock",
+          "value": "자물쇠"
+        },
+        {
+          "key": "Luggage",
+          "value": "짐"
+        },
+        {
+          "key": "Boxes",
+          "value": "상자"
+        },
+        {
+          "key": "Filing Cabinets",
+          "value": "서류 캐비닛"
+        },
+        {
+          "key": "Toys",
+          "value": "장난감"
+        },
+        {
+          "key": "Scooter",
+          "value": "스쿠터"
+        },
+        {
+          "key": "Badminton Gear",
+          "value": "배드민턴 용품"
+        },
+        {
+          "key": "Suitcases",
+          "value": "여행 가방"
+        },
+        {
+          "key": "Camera Gear",
+          "value": "카메라 장비"
+        },
+        {
+          "key": "Cake",
+          "value": "케이크"
+        },
+        {
+          "key": "Assorted Foods",
+          "value": "각종 음식"
+        },
+        {
+          "key": "Guitar",
+          "value": "기타"
+        },
+        {
+          "key": "Cigarettesd",
+          "value": "담배"
+        },
+        {
+          "key": "Office Items",
+          "value": "사무용품"
+        },
+        {
+          "key": "Fill Bucket",
+          "value": "양동이 채우기"
+        },
+        {
+          "key": "Pour Liquid",
+          "value": "액체 붓기"
+        },
+        {
+          "key": "Gift Box",
+          "value": "선물 상자"
+        },
+        {
+          "key": "Flowers",
+          "value": "꽃"
+        },
+        {
+          "key": "Cassettes",
+          "value": "카세트테이프"
+        },
+        {
+          "key": "Empty Boxes",
+          "value": "빈 상자"
+        },
+        {
+          "key": "Trash",
+          "value": "쓰레기"
+        },
+        {
+          "key": "Shopping Bags",
+          "value": "쇼핑백"
+        },
+        {
+          "key": "Person",
+          "value": "사람"
+        },
+        {
+          "key": "Toilet",
+          "value": "변기"
+        },
+        {
+          "key": "Store Item",
+          "value": "가게 상품"
+        },
+        {
+          "key": "Fire Laser",
+          "value": "레이저 발사"
+        },
+        {
+          "key": "Open Gift Box",
+          "value": "선물 상자 열기"
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        },
+        {
+          "key": "",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Diagetic Text",
+      "values": [
+        {
+          "key": "SCAN ITEMS",
+          "value": "상품 스캔"
+        },
+        {
+          "key": "CUSTOMER INTERROGATION PROTOCOL:",
+          "value": "손님 심문 절차:"
+        },
+        {
+          "key": "MULTIPLAYER Tutorial Note",
+          "value": "- 신분증을 스캔해 컴퓨터에서 실제 인물의 프로필을 여세요. 그 세부 정보에 대해 질문하세요.<br><br>- 의심 가는 점이 있으면 동료들과 의논하세요.<br><br>- 모두가 도플갱어일 가능성이 높다고 동의한다면: 계산대 아래에 있는 총을 찾아 쏘세요."
+        },
+        {
+          "key": "SINGLEPLAYER Tutorial Note",
+          "value": "- 신분증을 스캔해 컴퓨터에서 실제 인물의 프로필을 여세요. 그 세부 정보에 대해 질문하세요.<br><br>- 컴퓨터의 데이터베이스는 언제나 검증된 정보를 담고 있습니다. 믿으세요.<br><br>- 앞뒤가 안 맞거나 뻔한 거짓말을 발견하면: 계산대 아래에 있는 총을 찾아 쏘세요."
+        },
+        {
+          "key": "EMERGENCY WEAPONS ARSENAL",
+          "value": "비상 무기고"
+        },
+        {
+          "key": "EMPLOYEE TO DO:",
+          "value": "직원 할 일:"
+        },
+        {
+          "key": "InstructionsNote",
+          "value": "1. 쓰레기봉투로 창고에 있는 팔다리를 버리세요<br><br>2. 피를 걸레로 닦으세요.<br><br>3. 비어 있는 진열대를 상자로 채우세요"
+        },
+        {
+          "key": "THE MIDNIGHT NEWS",
+          "value": "미드나이트 뉴스"
+        },
+        {
+          "key": "YOUR TRUSTED SOURCE",
+          "value": "믿을 수 있는 소식통"
+        },
+        {
+          "key": "Doppelgangers Continue to Ravage America throughout the night.",
+          "value": "도플갱어들, 밤새 미국 전역을 계속 휩쓸어."
+        },
+        {
+          "key": "Doppelganger Newspaper Paragraph",
+          "value": "도플갱어 목격 증가. 전문가들은 낯선 사람과 접촉할 때 신분증과 개인 정보를 확인할 것을 권고."
+        },
+        {
+          "key": "REWARD TARGET",
+          "value": "할당량"
+        },
+        {
+          "key": "OBJECTIVE",
+          "value": "목표"
+        },
+        {
+          "key": "Use Trash bags to dispose limbs in the Storage Room",
+          "value": "쓰레기봉투로 창고에 있는 팔다리를 처리하세요"
+        },
+        {
+          "key": "Mop the Blood",
+          "value": "피를 걸레로 닦으세요"
+        },
+        {
+          "key": "Restock the incomplete Shelf with Boxes",
+          "value": "비어 있는 진열대를 상자로 채우세요"
+        },
+        {
+          "key": "GOOD NEWS!",
+          "value": "좋은 소식!"
+        },
+        {
+          "key": "Car Explanation Text 1",
+          "value": "업자들이 와서 드디어 주유기를 고쳤습니다!<br><br>이제 기존 업무와 함께 운전자들의 차에 주유하는 것도 도와야 합니다.<br><br>당연히 그들이나 그들의 차가 도플갱어인지도 가려내야 합니다.<br><br>자세한 안내는 주유기 옆의 메모를 읽으세요."
+        },
+        {
+          "key": "Note Title 2",
+          "value": "도플갱어 차량 식별법"
+        },
+        {
+          "key": "Car Explanation Text 2",
+          "value": "1) 운전자에게 무엇을 도와드릴지 물어보세요.<br><br>2) 이 손전등으로 차 안에 수상한 물건이 있는지 살펴보세요.<br><br>3) 오른쪽 기기에서 번호판을 조회하세요.<br><br>이 내용에 대해 운전자에게 질문하세요. 운전자의 말이 맞지 않으면 발포해도 좋습니다.<br><br>참고: 당신은 경찰이 아닙니다. 일반 범죄는 무시하세요. 도플갱어 위협에만 대응하세요."
+        },
+        {
+          "key": "Note Title 3",
+          "value": "도플 탐지 장비"
+        },
+        {
+          "key": "Emotiscope Explanation",
+          "value": "이것은 이모티스코프입니다.<br><br>손님의 감정을 읽어 내고, 그 감정에 대해 질문할 수 있게 해 줍니다.<br><br>100% 정확하지만, 주의하세요:<br><br>일부 도플갱어는 인간의 감정을 흉내 낼 수 있습니다. 못 하는 도플갱어도 있습니다."
+        },
+        {
+          "key": "Pulse Scanner Explanation",
+          "value": "이것은 맥박 스캐너입니다.<br><br>손님의 심장 박동을 감지해 스피커로 들려줍니다.<br><br>기억하세요: 정상적인 인간의 심박수는 40~200 BPM 사이입니다. 그보다 높거나 낮으면 인간이 아니라는 신호입니다."
+        },
+        {
+          "key": "POINT TOWARDS A HEART",
+          "value": "심장 쪽을 겨누세요"
+        },
+        {
+          "key": "<BPM NUMBER> BPM",
+          "value": "<BPM NUMBER> BPM"
+        },
+        {
+          "key": "BPM UNKNOWN.",
+          "value": "BPM 알 수 없음"
+        },
+        {
+          "key": "CALCULATING BPM...",
+          "value": "BPM 계산 중..."
+        },
+        {
+          "key": "PS Note",
+          "value": "추신: 이 장비는 대여료가 터무니없이 비쌉니다.<br><br>이 기기는 가끔씩만 지급됩니다."
+        },
+        {
+          "key": "Shop Tab Text",
+          "value": "컴퓨터에 새로운 상점 탭이 생겼습니다.<br><br>수입으로 물품을 구매하세요."
+        },
+        {
+          "key": "Joes Diner Title",
+          "value": "조의 식당 전소!"
+        },
+        {
+          "key": "Joes Diner Paragraph",
+          "value": "충격에 빠진 주민들: 한때 사랑받던 조의 식당이 어젯밤 방화로 보이는 사건으로 전소되었습니다."
+        },
+        {
+          "key": "Sex Offender Title",
+          "value": "도주 중인 범죄자"
+        },
+        {
+          "key": "Sex Offender Paragraph",
+          "value": "보안관 사무소는 상습범인 변태의 신병 확보에 대해 생사 불문 $20의 현상금을 걸었습니다."
+        },
+        {
+          "key": "Serial Killer Back Title",
+          "value": "연쇄살인마, 죽음에서 돌아오다?"
+        },
+        {
+          "key": "Serial Killer Back Paragraph",
+          "value": "40년 전, '치과의사'로 알려진 악명 높은 살인마는 바로 이곳 미드나이트 타운에 묻혔습니다. <br>그런데 지금, 그와 놀랍도록 닮은 생명체가 주민들을 공포에 떨게 하고 있다는 소식이 전해지고 있습니다."
+        },
+        {
+          "key": "Missing Person Title",
+          "value": "3주째 실종된 주민: 가족들 비탄에 빠져"
+        },
+        {
+          "key": "Missing Person Paragraph",
+          "value": "다른 소식: 미드나이트 타운의 시골 장터가 많은 인파와 지역 사회의 호평 속에 성황리에 마무리되었습니다."
+        },
+        {
+          "key": "Bridge Title",
+          "value": "서쪽 다리 폐쇄"
+        },
+        {
+          "key": "Bridge Paragraph",
+          "value": "최근 공사 문제로 인해 서쪽 다리가 전면 폐쇄되었습니다."
+        },
+        {
+          "key": "EMPLOYEES TAKE NOTE:",
+          "value": "직원 필독:"
+        },
+        {
+          "key": "Rats Info",
+          "value": "나쁜 소식입니다.<br><br>가게 곳곳에 쥐가 들끓기 시작했습니다.<br><br>쥐는 가게 평점에 악영향을 주니, 잡아서 대형 쓰레기통에 버려 주세요.<br><br>아니면 다른 방법으로든 처리해 주세요."
+        },
+        {
+          "key": "Thieves Info",
+          "value": "이 지역에서 절도 행위가 늘어나고 있습니다.<br><br>일부 손님은 들어와서 물건을 집어 들고 그냥 나가려고 할 수도 있습니다.<br><br>도망치기 전에 붙잡아 주세요.<br><br>도둑을 잡을 때마다 보상이 지급됩니다."
+        },
+        {
+          "key": "AL Title",
+          "value": "새로운 상설<br>도플 탐지 장비"
+        },
+        {
+          "key": "AL Info",
+          "value": "이것은 이상 현상 렌즈입니다.<br>손님을 살펴볼 때 사용하세요. 화면에 이상 현상이나 실제와 다른 점이 보이면, 그 손님은 도플갱어입니다.<br><br>모든 손님을 이상 현상 렌즈로 잠깐씩 스캔해 볼 것을 권장합니다."
+        },
+        {
+          "key": "ROADWORK DELAYS EXPECTED",
+          "value": "도로 공사로 인한 지연 예상"
+        },
+        {
+          "key": "Obituary Info",
+          "value": "부고란: 스테이시 케네디(24)가 이번 주 갑작스럽게 세상을 떠났습니다. 친절함과 밝은 성격으로 기억될 그녀를 모두가 깊이 그리워할 것입니다."
+        },
+        {
+          "key": "ALL EMPLOYEES INDIVIDUALLY",
+          "value": "모든 직원 각자"
+        },
+        {
+          "key": "Scan the ID card on the counter.",
+          "value": "계산대 위의 신분증을 스캔하세요."
+        },
+        {
+          "key": "Question his OCCUPATION.",
+          "value": "그의 직업에 대해 질문하세요."
+        },
+        {
+          "key": "Interact with him to Question his Appearance.",
+          "value": "그와 상호작용하여 외모에 대해 질문하세요."
+        },
+        {
+          "key": "Bag items and accept the Transaction with the Register.",
+          "value": "계산대에서 거래를 수락하세요."
+        },
+        {
+          "key": "TODAY'S REVENUE",
+          "value": "오늘의 매출"
+        },
+        {
+          "key": "HELLO LOVELY EMPLOYEES",
+          "value": "잘 들어라, 이 멍청이들아"
+        },
+        {
+          "key": "Corpse Night",
+          "value": "휴게실에 있는 그게 뭔지 궁금할 거야.<br><br>걱정 마! 그냥 시체일 뿐이야. 동네 점술가가 그걸 전시해 두면 도플갱어를 쫓는 데 도움이 된다더군.<br><br>그냥 거기 있다는 걸 잊도록 해!"
+        },
+        {
+          "key": "Corpse Night 2",
+          "value": "휴게실에 있는 그게 뭔지 궁금할 거야.<br><br>걱정 마! 동네 점술가가 그걸 전시해 두면 도플갱어를 쫓는 데 도움이 된다더군.<br><br>그냥 거기 있다는 걸 잊도록 해!"
+        },
+        {
+          "key": "Mayor Dawson Storm",
+          "value": "도슨 시장, 폭풍 속에서 밤새 고립된 가족들 구조"
+        },
+        {
+          "key": "Mayor Dawson Storm Info",
+          "value": "도슨 시장은 불어난 물을 헤치고 고립된 아이들을 안전한 곳으로 옮겼으며, 모든 가족의 안전이 확인될 때까지 현장을 지켰습니다. 그는 누구라도 그렇게 했을 것이라고 조용히 말했습니다."
+        },
+        {
+          "key": "8 Victims Calendar Killer",
+          "value": "달력 살인마의 희생자 8명 시신으로 발견"
+        },
+        {
+          "key": "8 Victims Calendar Killer Info",
+          "value": "대대적인 수색 끝에, 10월에 달력 살인마와 관련해 실종 신고된 8명의 시신이 서쪽 다리 아래에서 발견되었습니다. 당국은 11월에 실종된 이들에 대한 수색을 계속하고 있습니다."
+        },
+        {
+          "key": "Notice of Termination",
+          "value": "해고 통지서"
+        },
+        {
+          "key": "Termination Letter",
+          "value": "발레리 패럴 님께,<br><br>본 서신은 귀하의 미드나이트 그로브 초등학교 근무가 종료됨을 알려 드리기 위함입니다. 교실에서 개인 소지품을 챙기시고, 학교 기물은 행정실에 반납해 주십시오.<br><br>그동안 학교에서 애써 주셔서 감사드리며, 앞날에 행운이 가득하기를 바랍니다.<br><br>진심을 담아,<br><br>교장 용<br>미드나이트 그로브 초등학교"
+        },
+        {
+          "key": "THANK YOU MISS FARRELL!",
+          "value": "패럴 선생님 감사합니다!"
+        },
+        {
+          "key": "thank you for helping with my english work<br>-Damien",
+          "value": "영어 숙제 도와주셔서 감사해요<br>-데미안"
+        },
+        {
+          "key": "sorry I was so annoying<br>-gregory",
+          "value": "맨날 귀찮게 해서 죄송해요<br>-그레고리"
+        },
+        {
+          "key": "You were my favourite teacher!<br>- Daisy",
+          "value": "선생님이 제일 좋아하는 선생님이었어요!<br>- 데이지"
+        },
+        {
+          "key": "i will miss your jokes, miss.<br>-hermie",
+          "value": "선생님 농담 그리울 거예요.<br>-허미"
+        },
+        {
+          "key": "Thank You For Making Class Fun! - Engel",
+          "value": "수업을 재미있게 해 주셔서 감사해요! - 엥겔"
+        },
+        {
+          "key": "You are the best teacher ever! - Lucy",
+          "value": "최고의 선생님이에요! - 루시"
+        },
+        {
+          "key": "School won't be the same without you!<br> From, Darcy.",
+          "value": "선생님이 없으면 학교가 예전 같지 않을 거예요!<br> 다시가."
+        },
+        {
+          "key": "BOARDING PASS",
+          "value": "탑승권"
+        },
+        {
+          "key": "Name",
+          "value": "이름"
+        },
+        {
+          "key": "Craig Harrelson",
+          "value": "크레이그 해럴슨"
+        },
+        {
+          "key": "Sector",
+          "value": "구간"
+        },
+        {
+          "key": "FRANCE to USA",
+          "value": "프랑스 → 미국"
+        },
+        {
+          "key": "Seat",
+          "value": "좌석"
+        },
+        {
+          "key": "41H Economy",
+          "value": "41H 비즈니스"
+        },
+        {
+          "key": "Flight",
+          "value": "항공편"
+        },
+        {
+          "key": "BT1",
+          "value": "BT1"
+        },
+        {
+          "key": "Gate",
+          "value": "게이트"
+        },
+        {
+          "key": "5",
+          "value": "5"
+        },
+        {
+          "key": "Flight Date",
+          "value": "탑승일"
+        },
+        {
+          "key": "[TODAY]",
+          "value": "[TODAY]"
+        },
+        {
+          "key": "WE THE PEOPLE",
+          "value": "WE THE PEOPLE"
+        },
+        {
+          "key": "INTERNATIONAL PASSPORT",
+          "value": "국제 여권"
+        },
+        {
+          "key": "UNITED STATES OF AMERICA",
+          "value": "아메리카 합중국"
+        },
+        {
+          "key": "Name",
+          "value": "이름"
+        },
+        {
+          "key": "Madison Gray",
+          "value": "매디슨 그레이"
+        },
+        {
+          "key": "Date of Birth",
+          "value": "생년월일"
+        },
+        {
+          "key": "04/23/1962",
+          "value": "04/23/1962"
+        },
+        {
+          "key": "Expiry",
+          "value": "만료일"
+        },
+        {
+          "key": "01/17/1999",
+          "value": "01/17/1999"
+        },
+        {
+          "key": "mayor dawson death",
+          "value": "사랑받던 도슨 시장 서거 45주기"
+        },
+        {
+          "key": "mayor dawson death info",
+          "value": "오늘은 재임 기간 내내 보여 준 헌신과 사랑으로 기억되는, 큰 존경을 받던 빌 도슨 시장이 갑작스럽게 스스로 목숨을 끊은 지 45년이 되는 날입니다."
+        },
+        {
+          "key": "AMELIA<br>AND<br>WILLIAM",
+          "value": "어밀리아<br>그리고<br>윌리엄이"
+        },
+        {
+          "key": "REQUEST THE PLASURE OF THE COMPANY OF",
+          "value": "다음 분을 정중히 초대합니다"
+        },
+        {
+          "key": "GRETA DARLING",
+          "value": "그레타 달링"
+        },
+        {
+          "key": "TO CELEBRATE THEIR WEDDING ON",
+          "value": "결혼식 일시"
+        },
+        {
+          "key": "MONDAY 3RD DECEMBER 1984",
+          "value": "1984년 12월 3일 월요일"
+        },
+        {
+          "key": "CEREMONY COMMENCES 1PM<br><br>142 Willowbrook Lane, Midnight Town",
+          "value": "예식 시작 오후 1시<br><br>미드나이트 타운 윌로브룩 레인 142"
+        },
+        {
+          "key": "CLIENT FILE #829",
+          "value": "고객 파일 #829"
+        },
+        {
+          "key": "CLIENT FILE TEXT",
+          "value": "고객: R. 톰프슨 - 1992년 Form 1040<br><br><br>Schedule C - 사업 손익 (초안)<br><br><br>W-2 누락 - 고용주에게 확인 필요<br><br><br>1099 소득 미신고?<br><br><br>신고 유형 확인 - 부부 개별 신고?"
+        },
+        {
+          "key": "CLIENT LETTER",
+          "value": "콜린스 씨께,<br><br>1992년 세금 신고를 완료하려면 추가 서류가 필요합니다. W-2, 1099 양식 일체, 공제 신청 항목의 영수증을 제출해 주십시오.<br><br>진심을 담아,<br>크리스털 컴프턴"
+        },
+        {
+          "key": "Grace Wong",
+          "value": "그레이스 웡"
+        },
+        {
+          "key": "11/13/1966",
+          "value": "11/13/1966"
+        },
+        {
+          "key": "MIDNIGHT TOWN",
+          "value": "미드나이트 타운"
+        },
+        {
+          "key": "DRIVER'S LICENSE",
+          "value": "운전면허증"
+        },
+        {
+          "key": "JANET DAVIS",
+          "value": "재닛 데이비스"
+        },
+        {
+          "key": "1936 - 1993",
+          "value": "1936 - 1993"
+        },
+        {
+          "key": "The Davis Family invites you to join them in celebrating Janet's life at a memorial service at<br><br>255 Summerfield Drive, Midnight Town",
+          "value": "데이비스 가족은 재닛의 삶을 기리는 추도식에 귀하를 초대합니다. 장소:<br><br>미드나이트 타운 서머필드 드라이브 255"
+        },
+        {
+          "key": "RIOTS BEGIN AS TRAVEL BANS CONTINUE",
+          "value": "여행 금지 지속에 폭동 발생"
+        },
+        {
+          "key": "Travel Bans Info",
+          "value": "도플갱어 확산이 유럽을 휩쓸면서 미국과 유럽 간 여행 금지가 이어지자, 주요 도시 곳곳에서 폭동이 일어났습니다."
+        },
+        {
+          "key": "More weapons can be purchased in the shop on the computer",
+          "value": "컴퓨터 상점에서 더 많은 무기를 구매할 수 있습니다."
+        },
+        {
+          "key": "CAR INTERROGATION TUTORIAL",
+          "value": "차량 심문 튜토리얼"
+        },
+        {
+          "key": "Ask him how you may assist him.",
+          "value": "무엇을 도와드릴지 그에게 물어보세요."
+        },
+        {
+          "key": "Use a flashlight to search his car for items.",
+          "value": "손전등으로 그의 차 안에 있는 물건을 살펴보세요."
+        },
+        {
+          "key": "Search the license plate on the registry device.",
+          "value": "등록 조회 기기로 번호판을 검색하세요."
+        },
+        {
+          "key": "Pump the car's gas and tell him to leave.",
+          "value": "차에 주유한 뒤 떠나라고 말하세요."
+        },
+        {
+          "key": "County Fair Title",
+          "value": "금요일 군 축제 개막"
+        },
+        {
+          "key": "County Fair Paragraph",
+          "value": "미드나이트 타운의 연례 군 축제가 이번 금요일 돌아옵니다. 놀이기구, 게임, 먹거리 노점 등 온 가족이 즐길 거리가 가득합니다."
+        },
+        {
+          "key": "Lucky Penny Title",
+          "value": "'럭키 페니' 목요일 개막"
+        },
+        {
+          "key": "Lucky Penny Paragraph",
+          "value": "미드나이트 타운 지역 극단이 이번 목요일부터 '럭키 페니'를 6회 공연합니다. 티켓은 $10.99부터입니다."
+        },
+        {
+          "key": "Lake Midnight Title",
+          "value": "미드나이트 호수 완전히 말라붙어"
+        },
+        {
+          "key": "Lake Midnight Paragraph",
+          "value": "지난주 전문가들은 인간의 개입 없이는 호수가 예전 모습을 되찾을 가능성이 더 이상 없다고 확인했습니다."
+        },
+        {
+          "key": "Pet Shop Title",
+          "value": "애완동물 가게, 잔혹한 도플갱어 습격의 표적이 되다"
+        },
+        {
+          "key": "Pet Shop Paragraph",
+          "value": "포 팰리스는 끈질긴 도플갱어 습격으로 가게 안의 모든 동물과 직원이 사망하면서 결국 문을 닫았습니다."
+        },
+        {
+          "key": "Local Restaurant Title",
+          "value": "지역 식당, 주류 판매 금지"
+        },
+        {
+          "key": "Local Restaurant Paragraph",
+          "value": "레드 랜턴 레스토랑은 지난달 주류 판매 허가를 잃어 술 판매를 중단했습니다."
+        }
+      ]
+    },
+    {
+      "name": "Hints",
+      "values": [
+        {
+          "key": "MeleeDestroysLimbsHint",
+          "value": "팔다리는 상점에서 구매한 근접 무기로 파괴할 수 있습니다."
+        },
+        {
+          "key": "PurchaseTrapsHint",
+          "value": "다음 습격에서 살아남으려면 컴퓨터에서 덫을 구매하는 것을 잊지 마세요."
+        },
+        {
+          "key": "New topic unlocked. You can now ask the driver about this.",
+          "value": "새 화제가 해금되었습니다. 이제 운전자에게 이것에 대해 물어볼 수 있습니다."
+        },
+        {
+          "key": "Remember to clean your messes.",
+          "value": "어지른 건 꼭 치우세요."
+        },
+        {
+          "key": "Mopping blood and throwing trash will increase your revenue.",
+          "value": "가게가 깨끗하면 손님들이 물건을 더 많이 삽니다."
+        },
+        {
+          "key": "Use the Computer to SEARCH names.",
+          "value": "컴퓨터로 이름을 검색하세요."
+        },
+        {
+          "key": "Now check the computer.",
+          "value": "이제 컴퓨터를 확인하세요."
+        },
+        {
+          "key": "Pay attention to info you are given at the start of the day.",
+          "value": "근무 시작 시 받은 정보에 주의를 기울이세요."
+        },
+        {
+          "key": "Use this to buy cola at the VENDING MACHINE.",
+          "value": "이걸로 자판기에서 콜라를 사세요."
+        },
+        {
+          "key": "If the driver checks out as human, tell them to leave.",
+          "value": "운전자가 인간으로 확인되면 떠나라고 말하세요."
+        },
+        {
+          "key": "The Entity is irritated and will now SEARCH VENTS",
+          "value": "존재가 짜증이 났습니다. 이제 환기구를 수색합니다"
+        },
+        {
+          "key": "<CROUCH BIND> to crouch",
+          "value": "<CROUCH BIND> 키로 웅크리기"
+        },
+        {
+          "key": "They are gone. You are now safe.",
+          "value": "그것들은 떠났다. 이제 안전하다."
+        },
+        {
+          "key": "Each failed assault strengthens them. Next time, surviving won't be so easy.",
+          "value": "습격이 실패할 때마다 그것들은 더 강해진다. 다음번엔 살아남기가 그리 쉽지 않을 것이다."
+        },
+        {
+          "key": "Delivery has arrived. Open the Loading Bay Gate.",
+          "value": "배송이 도착했습니다. 하역장 게이트를 여세요."
+        },
+        {
+          "key": "<CROUCH BIND> to crouch and enter vents.",
+          "value": "<CROUCH BIND> 키로 웅크려 환기구에 들어가세요."
+        },
+        {
+          "key": "Use the traps if the store comes under attack.",
+          "value": "가게가 공격받으면 덫을 사용하세요."
+        },
+        {
+          "key": "Entity Left",
+          "value": "존재가 떠났습니다. 남은 생명체를 처치하고 안전을 확보하세요."
+        },
+        {
+          "key": "Low Review Score",
+          "value": "가게의 리뷰 점수가 낮습니다."
+        },
+        {
+          "key": "Low Review Score 2",
+          "value": "가게 평점이 높으면 손님들이 물건을 더 많이 삽니다."
+        },
+        {
+          "key": "Low Review Score First Time",
+          "value": "가게의 리뷰 점수가 떨어지고 있습니다."
+        },
+        {
+          "key": "Check the Reviews Tab",
+          "value": "이유를 알아보려면 컴퓨터의 '리뷰' 탭을 확인하세요."
+        },
+        {
+          "key": "WeaponsArsenalOpen",
+          "value": "비상 무기고가 열리고 있습니다."
+        },
+        {
+          "key": "StayingInVentTooLong",
+          "value": "환기구 안에 너무 오래 있으면 밖으로 튕겨 나옵니다."
+        },
+        {
+          "key": "Don't let them come out of the forest.",
+          "value": "그것들이 숲에서 나오게 두지 마라"
+        },
+        {
+          "key": "TempGuns",
+          "value": "선물에서 나온 무기는 다음 근무로 이어지지 않습니다."
+        }
+      ]
+    },
+    {
+      "name": "Shop Info",
+      "values": [
+        {
+          "key": "Backpack Info",
+          "value": "모든 직원의 인벤토리 칸 추가."
+        },
+        {
+          "key": "Poster Info",
+          "value": "어느 벽에나 붙일 수 있는 맞춤형 포스터. 장식 점수 +9."
+        },
+        {
+          "key": "Product Box Info",
+          "value": "진열대를 채울 수 있는 상자 3개를 배송합니다. 상자마다 상품이 15개 들어 있습니다."
+        },
+        {
+          "key": "Planks Info",
+          "value": "문을 판자로 막는 데 사용할 수 있습니다. 부서질 때 주변 적에게 일반 피해를 줍니다. 재사용 가능."
+        },
+        {
+          "key": "Bear Trap Info",
+          "value": "밟은 적에게 둔기 피해를 줍니다. 재사용 가능."
+        },
+        {
+          "key": "Explosive Info",
+          "value": "설치 후 원격으로 터뜨릴 수 있습니다. 주변 적에게 강력한 폭발 피해를 줍니다. 1회용."
+        },
+        {
+          "key": "Refreshes Info",
+          "value": "상점 새로고침 3회 추가."
+        },
+        {
+          "key": "ATM Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +30."
+        },
+        {
+          "key": "Banner Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +20."
+        },
+        {
+          "key": "Basket Rack Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +20."
+        },
+        {
+          "key": "Books Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +10."
+        },
+        {
+          "key": "Boombox Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +13."
+        },
+        {
+          "key": "Burger Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +8."
+        },
+        {
+          "key": "Clock Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +13."
+        },
+        {
+          "key": "Deer Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +16."
+        },
+        {
+          "key": "Fake Ivy Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +18."
+        },
+        {
+          "key": "Figurine Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +8."
+        },
+        {
+          "key": "Floor Mat Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +10."
+        },
+        {
+          "key": "Gumball Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +8."
+        },
+        {
+          "key": "Mailbox Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +22."
+        },
+        {
+          "key": "Painting 1 Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +13."
+        },
+        {
+          "key": "Painting 2 Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +11."
+        },
+        {
+          "key": "Painting 3 Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +12."
+        },
+        {
+          "key": "Plant 1 Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +6."
+        },
+        {
+          "key": "Plant 2 Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +11."
+        },
+        {
+          "key": "Plant 3 Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +8."
+        },
+        {
+          "key": "Plant 4 Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +7."
+        },
+        {
+          "key": "Potted Plant Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +15."
+        },
+        {
+          "key": "Robot Info",
+          "value": "어디에나 놓을 수 있습니다. 장식 점수 +5."
+        },
+        {
+          "key": "String Lights Info",
+          "value": "어느 벽에나 걸 수 있습니다. 장식 점수 +5."
+        },
+        {
+          "key": "Sunglasses Rack Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +22."
+        },
+        {
+          "key": "Trash Bin Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +18."
+        },
+        {
+          "key": "Water Cooler Info",
+          "value": "바닥 어디에나 놓을 수 있습니다. 장식 점수 +24."
+        },
+        {
+          "key": "Security Scanner Info",
+          "value": "가게 입구에 설치되며, 훔친 물건을 가진 사람이 지나가면 경보가 울립니다."
+        },
+        {
+          "key": "Ceiling Fans Info",
+          "value": "가게 천장에 선풍기 2대 설치. 장식 점수 총 +20."
+        },
+        {
+          "key": "Aisle Signs Info",
+          "value": "각 통로 위에 표지판 4개 설치. 장식 점수 총 +20."
+        },
+        {
+          "key": "Medkit Info",
+          "value": "HP 150을 회복할 수 있습니다. 1회용."
+        },
+        {
+          "key": "Pill Bottles Info",
+          "value": "각각 HP 30을 회복할 수 있는 붕대 2개. 각 1회용."
+        },
+        {
+          "key": "Flamethrower Info",
+          "value": "비상 무기고에 보관됩니다. 화염 피해를 줍니다. 탄약이 제한되어 있으며 근무마다 보충됩니다."
+        },
+        {
+          "key": "Molotovs Info",
+          "value": "화염병 2개. 각 1회용. 던지면 일정 구역에 오랫동안 불이 붙습니다."
+        },
+        {
+          "key": "Stun Mine Info",
+          "value": "밟으면 범위 내의 적을 잠시 기절시키는 재사용 가능한 지뢰."
+        },
+        {
+          "key": "Landmine Info",
+          "value": "밟으면 폭발하는 1회용 지뢰."
+        },
+        {
+          "key": "Brick Info",
+          "value": "살점을 파괴하고 약한 둔기 피해를 주는 근접 무기."
+        },
+        {
+          "key": "Baseball Bat Info",
+          "value": "살점을 파괴하고 중간 수준의 둔기 피해를 주는 근접 무기."
+        },
+        {
+          "key": "Sledgehammer Info",
+          "value": "살점을 파괴하고 엄청난 둔기 피해를 주는 근접 무기."
+        },
+        {
+          "key": "Extra HP Info",
+          "value": "모든 직원의 최대 HP가 영구적으로 +25 증가합니다."
+        },
+        {
+          "key": "Shotgun Info",
+          "value": "비상 무기고에 보관됩니다. 근거리에서 엄청난 피해를 줍니다. 탄약이 제한되어 있으며 근무마다 보충됩니다."
+        },
+        {
+          "key": "SMG Info",
+          "value": "비상 무기고에 보관됩니다. 빠른 연사력으로 낮은 피해를 줍니다. 탄약이 제한되어 있으며 근무마다 보충됩니다."
+        },
+        {
+          "key": "Impact Nades Info",
+          "value": "충격 수류탄 3개. 각 1회용. 던지면 부딪히는 순간 작은 폭발을 일으킵니다."
+        },
+        {
+          "key": "Water Hose Info",
+          "value": "계산대 뒤에 호스를 영구 설치합니다. 멀리서도 쏟아진 얼룩에 물을 뿌려 즉시 제거할 수 있습니다."
+        },
+        {
+          "key": "Revolver Info",
+          "value": "일반 영업시간에 사용할 두 번째 총을 얻습니다."
+        },
+        {
+          "key": "Pet Info",
+          "value": "반려동물이 영원히 가게에서 함께합니다."
+        },
+        {
+          "key": "Security Cams Info",
+          "value": "컴퓨터로 볼 수 있는 카메라로, 숲에서 나타나는 모든 괴물을 감시할 수 있습니다."
+        },
+        {
+          "key": "Chainsaw Info",
+          "value": "살점을 파괴하고 엄청난 둔기 피해를 연속으로 주는 근접 무기."
+        },
+        {
+          "key": "Storage Room Info",
+          "value": "하역장에 창고를 개방합니다. 특정 아이템을 보관할 수 있는 선반이 있습니다."
+        },
+        {
+          "key": "Laser Cannon Info",
+          "value": "거치형 무기. 엄청난 화염 피해를 줍니다. 일반 영업시간에도 사용할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "name": "Shop Titles",
+      "values": [
+        {
+          "key": "Backpack",
+          "value": "배낭"
+        },
+        {
+          "key": "Poster",
+          "value": "포스터"
+        },
+        {
+          "key": "Product Box",
+          "value": "상품 상자 x3"
+        },
+        {
+          "key": "Planks",
+          "value": "판자"
+        },
+        {
+          "key": "Bear Trap",
+          "value": "곰덫"
+        },
+        {
+          "key": "Explosive",
+          "value": "폭발물"
+        },
+        {
+          "key": "Refreshes",
+          "value": "새로고침 x3"
+        },
+        {
+          "key": "ATM",
+          "value": "ATM"
+        },
+        {
+          "key": "Banner",
+          "value": "현수막"
+        },
+        {
+          "key": "Basket Rack",
+          "value": "바구니 거치대"
+        },
+        {
+          "key": "Books",
+          "value": "책"
+        },
+        {
+          "key": "Boombox",
+          "value": "붐박스"
+        },
+        {
+          "key": "Burger",
+          "value": "햄버거"
+        },
+        {
+          "key": "Clock",
+          "value": "시계"
+        },
+        {
+          "key": "Deer",
+          "value": "사슴 머리"
+        },
+        {
+          "key": "Fake Ivy",
+          "value": "가짜 아이비"
+        },
+        {
+          "key": "Figurine",
+          "value": "피규어"
+        },
+        {
+          "key": "Floor Mat",
+          "value": "바닥 매트"
+        },
+        {
+          "key": "Gumball",
+          "value": "껌볼 기계"
+        },
+        {
+          "key": "Mailbox",
+          "value": "우편함"
+        },
+        {
+          "key": "Painting",
+          "value": "그림"
+        },
+        {
+          "key": "Small Plant",
+          "value": "작은 화분"
+        },
+        {
+          "key": "Potted Plant",
+          "value": "화분"
+        },
+        {
+          "key": "Toy Robot",
+          "value": "장난감 로봇"
+        },
+        {
+          "key": "String Lights",
+          "value": "줄 조명 x2"
+        },
+        {
+          "key": "Sunglasses Rack",
+          "value": "선글라스 진열대"
+        },
+        {
+          "key": "Trash Bin",
+          "value": "쓰레기통"
+        },
+        {
+          "key": "Water Cooler",
+          "value": "정수기"
+        },
+        {
+          "key": "Security Scanner",
+          "value": "보안 스캐너"
+        },
+        {
+          "key": "Ceiling Fans",
+          "value": "천장 선풍기"
+        },
+        {
+          "key": "Aisle Signs",
+          "value": "통로 표지판"
+        },
+        {
+          "key": "Medkit",
+          "value": "구급상자"
+        },
+        {
+          "key": "Pill Bottles",
+          "value": "붕대 x2"
+        },
+        {
+          "key": "Flamethrower",
+          "value": "화염방사기"
+        },
+        {
+          "key": "Molotovs",
+          "value": "화염병 x2"
+        },
+        {
+          "key": "Stun Mine",
+          "value": "기절 지뢰"
+        },
+        {
+          "key": "Landmine",
+          "value": "지뢰"
+        },
+        {
+          "key": "Brick",
+          "value": "벽돌"
+        },
+        {
+          "key": "Baseball Bat",
+          "value": "야구 방망이"
+        },
+        {
+          "key": "Sledgehammer",
+          "value": "해머"
+        },
+        {
+          "key": "Extra HP",
+          "value": "추가 HP"
+        },
+        {
+          "key": "Shotgun",
+          "value": "산탄총"
+        },
+        {
+          "key": "SMG",
+          "value": "기관단총"
+        },
+        {
+          "key": "Impact Nades",
+          "value": "충격 수류탄 x3"
+        },
+        {
+          "key": "Water Hose",
+          "value": "물 호스"
+        },
+        {
+          "key": "Revolver",
+          "value": "두 번째 권총"
+        },
+        {
+          "key": "Pet",
+          "value": "반려동물"
+        },
+        {
+          "key": "Security Cams",
+          "value": "보안 카메라"
+        },
+        {
+          "key": "Chainsaw",
+          "value": "전기톱"
+        },
+        {
+          "key": "Storage Room",
+          "value": "창고"
+        },
+        {
+          "key": "Laser Cannon",
+          "value": "레이저 캐논"
+        }
+      ]
+    },
+    {
+      "name": "UI Text 2",
+      "values": [
+        {
+          "key": "PURCHASED",
+          "value": "구매 완료"
+        },
+        {
+          "key": "NO MORE DECOR AVAILABLE",
+          "value": "더 이상 구매 가능한 장식이 없습니다"
+        },
+        {
+          "key": "NO MORE UPGRADES AVAILABLE",
+          "value": "더 이상 구매 가능한 업그레이드가 없습니다"
+        },
+        {
+          "key": "NO MORE WEAPONS AVAILABLE",
+          "value": "더 이상 구매 가능한 무기가 없습니다"
+        },
+        {
+          "key": "REFRESH SHOP",
+          "value": "상점 새로고침"
+        },
+        {
+          "key": "TODAY, 1993",
+          "value": "오늘, 1993"
+        },
+        {
+          "key": "STORE BALANCE",
+          "value": "가게 잔고"
+        },
+        {
+          "key": "SHOP ITEMS REFRESH DAILY",
+          "value": "다른 상품을 보려면 '상점 새로고침'을 선택하세요."
+        },
+        {
+          "key": "STORE SUPPLIES",
+          "value": "가게 물품"
+        },
+        {
+          "key": "Shop",
+          "value": "상점"
+        },
+        {
+          "key": "Reviews",
+          "value": "리뷰"
+        },
+        {
+          "key": "NET Database",
+          "value": "NET 데이터베이스"
+        },
+        {
+          "key": "REFRESHES TITLE",
+          "value": "새로고침"
+        },
+        {
+          "key": "REFRESHES DESCRIPTION",
+          "value": "상점의 모든 상품을 무작위의 새로운 상품으로 교체할 수 있습니다.<br><br>근무마다 새로고침 2회를 얻습니다."
+        },
+        {
+          "key": "DECOR TITLE",
+          "value": "장식 점수"
+        },
+        {
+          "key": "DECOR DESCRIPTION",
+          "value": "상점에서 구매한 장식을 배치하면 올라갑니다.<br><br>손님을 만족시키려면 날마다 더 많은 장식 점수가 필요합니다."
+        },
+        {
+          "key": "HYGIENE TITLE",
+          "value": "위생"
+        },
+        {
+          "key": "HYGIENE DESCRIPTION",
+          "value": "쏟아진 얼룩을 걸레로 닦고 쓰레기를 버리면 올라갑니다."
+        },
+        {
+          "key": "STOCK TITLE",
+          "value": "재고"
+        },
+        {
+          "key": "STOCK DESCRIPTION",
+          "value": "모든 진열대를 가득 채워 두면 올라갑니다."
+        },
+        {
+          "key": "STORE NAME",
+          "value": "미드나이트 마트"
+        },
+        {
+          "key": "RECOMMENDED DECOR:",
+          "value": "권장 장식:"
+        },
+        {
+          "key": "SEARCH TIP",
+          "value": "주민 이름을 검색하세요."
+        },
+        {
+          "key": "NO RESULTS TIP",
+          "value": "결과 없음."
+        }
+      ]
+    },
+    {
+      "name": "Notifications",
+      "values": [
+        {
+          "key": "Discount Coupon Expired!",
+          "value": "할인 쿠폰이 만료되었습니다!"
+        },
+        {
+          "key": "There is no one at the counter.",
+          "value": "계산대에 아무도 없습니다."
+        },
+        {
+          "key": "Scanned successfully.",
+          "value": "스캔에 성공했습니다."
+        },
+        {
+          "key": "Gun Unlocked!",
+          "value": "총 해금!"
+        },
+        {
+          "key": "Not enough funds.",
+          "value": "자금이 부족합니다."
+        },
+        {
+          "key": "All hands are needed to pull this switch.",
+          "value": "이 스위치를 당기려면 모두의 손이 필요합니다."
+        },
+        {
+          "key": "No need to reset the generator.",
+          "value": "발전기를 재가동할 필요가 없습니다."
+        },
+        {
+          "key": "ALL players must complete the tutorial first.",
+          "value": "튜토리얼을 아직 끝내지 못한 플레이어가 있습니다!"
+        },
+        {
+          "key": "Complete other parts of the tutorial first!",
+          "value": "튜토리얼의 다른 부분을 먼저 완료하세요!"
+        },
+        {
+          "key": "This person is busy right now.",
+          "value": "이 사람은 지금 바쁩니다."
+        },
+        {
+          "key": "No response.",
+          "value": "응답 없음."
+        },
+        {
+          "key": "OBJECTIVE COMPLETE",
+          "value": "목표 완료"
+        },
+        {
+          "key": "OBJECTIVE FAILED",
+          "value": "목표 실패"
+        },
+        {
+          "key": "Too many items already coming in the next delivery!",
+          "value": "다음 배송에 이미 너무 많은 물품이 들어올 예정입니다!"
+        },
+        {
+          "key": "Can't purchase items at the end of the day.",
+          "value": "하루가 끝날 때는 물품을 구매할 수 없습니다."
+        },
+        {
+          "key": "[ GUN JAMMED ]",
+          "value": "[ 총이 걸렸다 ]"
+        },
+        {
+          "key": "Shelf already full!",
+          "value": "진열대가 이미 가득 찼습니다!"
+        },
+        {
+          "key": "Shelf Stocked!",
+          "value": "진열 완료!"
+        },
+        {
+          "key": "Must take trash out back to the dumpster!",
+          "value": "쓰레기는 뒤쪽 대형 쓰레기통에 버려야 합니다!"
+        },
+        {
+          "key": "Trash thrown out!",
+          "value": "쓰레기를 버렸습니다!"
+        },
+        {
+          "key": "Complete the tutorial first",
+          "value": "먼저 튜토리얼을 완료하세요"
+        },
+        {
+          "key": "Someone is already holding this.",
+          "value": "이미 누군가 들고 있습니다."
+        },
+        {
+          "key": "Token Found!",
+          "value": "토큰 발견!"
+        },
+        {
+          "key": "No refreshes remaining!",
+          "value": "남은 새로고침이 없습니다!"
+        },
+        {
+          "key": "Your inventory is full!",
+          "value": "인벤토리가 가득 찼습니다!"
+        },
+        {
+          "key": "No one is calling",
+          "value": "걸려 온 전화가 없습니다"
+        },
+        {
+          "key": "Bag all items first!",
+          "value": "먼저 모든 상품을 봉투에 담으세요!"
+        },
+        {
+          "key": "Extra inventory slot acquired!",
+          "value": "인벤토리 칸 추가 획득!"
+        },
+        {
+          "key": "There is no one at the counter.",
+          "value": "계산대에 아무도 없습니다."
+        },
+        {
+          "key": "This person is busy.",
+          "value": "이 사람은 바쁩니다."
+        },
+        {
+          "key": "No more hats to unlock",
+          "value": "더 이상 해금할 모자가 없습니다"
+        },
+        {
+          "key": "Can't refresh at end of day!",
+          "value": "하루가 끝날 때는 새로고침할 수 없습니다!"
+        },
+        {
+          "key": "Trap picked up, detonator lost.",
+          "value": "덫을 주웠습니다. 기폭 장치를 잃어버렸습니다."
+        },
+        {
+          "key": "Scan Unsuccessful. Fake ID.",
+          "value": "스캔 실패. 위조 신분증입니다."
+        },
+        {
+          "key": "Coupon Expired.",
+          "value": "쿠폰이 만료되었습니다."
+        }
+      ]
+    },
+    {
+      "name": "Objectives",
+      "values": [
+        {
+          "key": "Answer the Phone",
+          "value": "전화 받기"
+        },
+        {
+          "key": "Head to the Forest",
+          "value": "가게 뒤편의 숲으로 가세요."
+        },
+        {
+          "key": "Explore the Forest",
+          "value": "숲을 탐색하세요."
+        },
+        {
+          "key": "EOD Bus",
+          "value": "근무가 끝났습니다. 어지른 것을 치우고 버스로 가세요."
+        },
+        {
+          "key": "Real EOD Bus",
+          "value": "진짜 버스를 찾아라"
+        },
+        {
+          "key": "It's Gone.",
+          "value": "사라졌다."
+        },
+        {
+          "key": "Help Him",
+          "value": "길을 따라 내려가 그를 도와주세요."
+        },
+        {
+          "key": "Store Generator Tampered",
+          "value": "누군가 가게 발전기를 건드렸습니다. 뒤쪽으로 나가서 재가동하세요."
+        },
+        {
+          "key": "Hunt Objective",
+          "value": "덫을 놓고, 문을 막고, 창고에서 무기를 챙기세요."
+        },
+        {
+          "key": "Blood Moon Hunt Objective",
+          "value": "무기고는 나중에 열립니다. 덫을 놓고 숨으세요."
+        },
+        {
+          "key": "Read Note on Counter",
+          "value": "새로운 밤입니다. 계산대 위의 메모를 읽으세요."
+        },
+        {
+          "key": "Read Note Behind Counter",
+          "value": "새로운 밤입니다. 계산대 뒤의 메모를 읽으세요."
+        },
+        {
+          "key": "Read Note on Notice Board",
+          "value": "새로운 밤입니다. 게시판을 확인하세요."
+        },
+        {
+          "key": "Read Note on Gas Pump",
+          "value": "이제 주유기 옆의 메모를 확인하세요."
+        }
+      ]
+    },
+    {
+      "name": "Reviewer Names",
+      "values": [
+        {
+          "key": "[NUMBER] reviews",
+          "value": "리뷰 <REVIEW NUMBER>개"
+        },
+        {
+          "key": "Name1",
+          "value": "익명"
+        },
+        {
+          "key": "Name2",
+          "value": "roadtripguy87"
+        },
+        {
+          "key": "Name3",
+          "value": "midnightcoffee"
+        },
+        {
+          "key": "Name4",
+          "value": "snackhunter22"
+        },
+        {
+          "key": "Name5",
+          "value": "tired traveler"
+        },
+        {
+          "key": "Name6",
+          "value": "Late Night Larry"
+        },
+        {
+          "key": "Name7",
+          "value": "caffeine_needed"
+        },
+        {
+          "key": "Name8",
+          "value": "DefinitelyHuman"
+        },
+        {
+          "key": "Name9",
+          "value": "ChipsBeforeSleep"
+        },
+        {
+          "key": "Name10",
+          "value": "CornfieldDan"
+        },
+        {
+          "key": "Name11",
+          "value": "WatchingQuietly"
+        },
+        {
+          "key": "Name12",
+          "value": "beef"
+        },
+        {
+          "key": "Name13",
+          "value": "kwaky"
+        },
+        {
+          "key": "Name14",
+          "value": "sloshie"
+        },
+        {
+          "key": "Name15",
+          "value": "Mezzy"
+        },
+        {
+          "key": "Name16",
+          "value": "HonestReviewer99"
+        },
+        {
+          "key": "Name17",
+          "value": "UrStoreSucks44"
+        },
+        {
+          "key": "Name18",
+          "value": "coolguy77"
+        },
+        {
+          "key": "Name19",
+          "value": "paperplanes"
+        },
+        {
+          "key": "Name20",
+          "value": "defaultname7"
+        },
+        {
+          "key": "Name21",
+          "value": "need coffee"
+        },
+        {
+          "key": "Name22",
+          "value": "slowinternet"
+        },
+        {
+          "key": "Name23",
+          "value": "username1958"
+        },
+        {
+          "key": "Name24",
+          "value": "SupimX"
+        },
+        {
+          "key": "Name25",
+          "value": "aaaa"
+        },
+        {
+          "key": "Name26",
+          "value": "Nacho"
+        },
+        {
+          "key": "Name27",
+          "value": "tired girl 54"
+        },
+        {
+          "key": "Name28",
+          "value": "American Patriot"
+        },
+        {
+          "key": "Name29",
+          "value": "owl47"
+        },
+        {
+          "key": "Name30",
+          "value": "ToeChlorine"
+        },
+        {
+          "key": "Name31",
+          "value": "Ghostly"
+        },
+        {
+          "key": "Name32",
+          "value": "Grimgar"
+        },
+        {
+          "key": "Name33",
+          "value": "List"
+        },
+        {
+          "key": "Name34",
+          "value": "Jakers"
+        },
+        {
+          "key": "Name35",
+          "value": "Creed"
+        },
+        {
+          "key": "Name36",
+          "value": "That Guy"
+        },
+        {
+          "key": "Name37",
+          "value": "BootnShlanks"
+        },
+        {
+          "key": "Name38",
+          "value": "Fake Namington"
+        },
+        {
+          "key": "Name39",
+          "value": "Iguana"
+        },
+        {
+          "key": "Name40",
+          "value": "Lunar Knight"
+        },
+        {
+          "key": "Name41",
+          "value": "Yui"
+        },
+        {
+          "key": "Name42",
+          "value": "CactusMan"
+        },
+        {
+          "key": "Name43",
+          "value": "link030"
+        },
+        {
+          "key": "Name44",
+          "value": "Melon"
+        },
+        {
+          "key": "Name45",
+          "value": "The Execrator"
+        },
+        {
+          "key": "Name46",
+          "value": "The Chaplain"
+        },
+        {
+          "key": "Name47",
+          "value": "Case"
+        },
+        {
+          "key": "Name48",
+          "value": "Keem"
+        },
+        {
+          "key": "Name49",
+          "value": "Yewyuh"
+        },
+        {
+          "key": "Name50",
+          "value": "nv5tn"
+        }
+      ]
+    },
+    {
+      "name": "Reviews",
+      "values": [
+        {
+          "key": "Perfect Review 1",
+          "value": "깨끗하고 들르기 편한 곳."
+        },
+        {
+          "key": "Perfect Review 2",
+          "value": "작은 가게치고 꽤 괜찮아요."
+        },
+        {
+          "key": "Perfect Review 3",
+          "value": "깨끗하고, 물건도 잘 갖춰져 있고, 직원들이 눈이 즐거울 만큼 훈훈했어요."
+        },
+        {
+          "key": "Perfect Review 4",
+          "value": "밤늦게 운전하다 들렀는데 기분 좋게 놀랐어요. 가게가 깨끗하고 조명도 밝고 드나들기도 편했어요. 필요한 건 다 있었어요."
+        },
+        {
+          "key": "Perfect Review 5",
+          "value": "지금까지 들러 본 주유소들보다 나아요. 안이 깔끔하고 전혀 수상한 느낌이 없었어요. 직원도 친절하고 빨랐어요."
+        },
+        {
+          "key": "Perfect Review 6",
+          "value": "관리가 잘 되어 있어요."
+        },
+        {
+          "key": "Perfect Review 7",
+          "value": "가격이 괜찮아요."
+        },
+        {
+          "key": "Perfect Review 8",
+          "value": "전반적으로 좋았어요. 재촉받는 느낌도 없고 분위기가 편안했어요."
+        },
+        {
+          "key": "Perfect Review 9",
+          "value": "내부가 생각보다 밝아서 밤에도 더 안전하게 느껴졌어요. 직원들도 그럭저럭 친절해 보였고요."
+        },
+        {
+          "key": "Perfect Review 10",
+          "value": "근처 다른 주유소들보다 확실히 나아요."
+        },
+        {
+          "key": "Perfect Review 11",
+          "value": "직원들 냄새가 썩 좋진 않았지만 가게 자체는 훌륭했어요."
+        },
+        {
+          "key": "Perfect Review 12",
+          "value": "지나가는 길이면 추천해요. 화려하진 않지만 관리가 잘 된 쉬어 가기 좋은 곳이에요."
+        },
+        {
+          "key": "Perfect Review 13",
+          "value": "가게가 깔끔하고 정리가 잘 되어 있었어요. 꾸준히 관리되는 곳 같아서 좋았어요."
+        },
+        {
+          "key": "Perfect Review 14",
+          "value": "직원 서비스가 훌륭했어요. 불만 없어요."
+        },
+        {
+          "key": "Perfect Review 15",
+          "value": "가격 좋고, 관리 잘 되어 있고, 직원들이 엄청 매력적이었어요. 그 사람들이랑 더 있고 싶어서 오래 머물걸 그랬어요."
+        },
+        {
+          "key": "Perfect Review 16",
+          "value": "깨끗한 가게. 친절한 직원."
+        },
+        {
+          "key": "Perfect Review 17",
+          "value": "장식이 마음에 들었어요."
+        },
+        {
+          "key": "Perfect Review 18",
+          "value": "물건 많고, 깨끗하고, 분위기 좋은 가게."
+        },
+        {
+          "key": "Perfect Review 19",
+          "value": "좋은 가게. 추천합니다."
+        },
+        {
+          "key": "Perfect Review 20",
+          "value": "직원들이 날 뚫어지게 쳐다본 것 같지만 그래도 괜찮은 작은 가게예요."
+        },
+        {
+          "key": "Perfect Review 21",
+          "value": "최고의 가게!!"
+        },
+        {
+          "key": "Perfect Review 22",
+          "value": "필요한 거 다 있었음. 굿"
+        },
+        {
+          "key": "Perfect Review 23",
+          "value": "아주 예쁜 가게. 불만 없음"
+        },
+        {
+          "key": "Perfect Review 24",
+          "value": "괜찮은 작은 주유소. 물건도 많고 깨끗하고 직원도 친절해요. 질문을 백만 개쯤 하긴 했는데 이해해요."
+        },
+        {
+          "key": "Perfect Review 25",
+          "value": "이 가게 아주 잘하고 있네요! 계속 힘내세요!"
+        },
+        {
+          "key": "Perfect Review 26",
+          "value": "분위기 최고."
+        },
+        {
+          "key": "Perfect Review 27",
+          "value": "대체로 관리가 잘 된 가게"
+        },
+        {
+          "key": "Perfect Review 28",
+          "value": "사러 온 물건 있음 + 깨끗한 가게 + 친절한 직원"
+        },
+        {
+          "key": "Perfect Review 29",
+          "value": "여기 가는 거 추천"
+        },
+        {
+          "key": "Perfect Review 30",
+          "value": "멋진 가게"
+        },
+        {
+          "key": "Perfect Review 31",
+          "value": "가게에서 정말 좋은 경험을 했어요!!!!!"
+        },
+        {
+          "key": "Perfect Review 32",
+          "value": "다들 잘했어요!"
+        },
+        {
+          "key": "Perfect Review 33",
+          "value": "장식 좋고, 물건 많고, 직원 친절함."
+        },
+        {
+          "key": "Perfect Review 34",
+          "value": "직원 월급 올려 주세요"
+        },
+        {
+          "key": "Perfect Review 35",
+          "value": "직원들 월급 올려 줘야 해요! 가게를 엄청 깔끔하게 유지하고 친절했어요."
+        },
+        {
+          "key": "Perfect Review 36",
+          "value": "직원이 질문을 엄청 많이 했는데 괜찮아요 이해함 내가 잘생겼으니까"
+        },
+        {
+          "key": "Perfect Review 37",
+          "value": "와! 가게 상태 최고."
+        },
+        {
+          "key": "Perfect Review 38",
+          "value": "당신들도 숲에서 뭔가 봤어요?"
+        },
+        {
+          "key": "Perfect Review 39",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Perfect Review 40",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Decor Review 1",
+          "value": "깨끗하고 들르기 편한 곳. 안이 좀 휑한 느낌이에요."
+        },
+        {
+          "key": "Mid Decor Review 2",
+          "value": "다 괜찮았지만 인테리어에 개성이 좀 더 있으면 좋겠어요."
+        },
+        {
+          "key": "Mid Decor Review 3",
+          "value": "기름 넣고 간식 사기엔 괜찮은 곳. 딱히 문제는 없는데 다른 곳들에 비해 좀 밋밋해요."
+        },
+        {
+          "key": "Mid Decor Review 4",
+          "value": "가게는 깨끗하고 정리도 잘 되어 있었는데, 별로 반겨 주는 느낌은 아니었어요. 장식이나 개성을 좀 더하면 좋겠어요."
+        },
+        {
+          "key": "Mid Decor Review 5",
+          "value": "밤늦게 들렀는데 아무 문제 없었어요. 장식을 별로 안 한 것처럼 좀 삭막한 느낌이었어요."
+        },
+        {
+          "key": "Mid Decor Review 6",
+          "value": "전반적으로 좋았지만 벽이 휑하고 개성이 좀 부족했어요."
+        },
+        {
+          "key": "Mid Decor Review 7",
+          "value": "무난한 주유소인데 기억에 잘 안 남아요. 장식을 좀 더하면 더 눈에 띌 거예요."
+        },
+        {
+          "key": "Mid Decor Review 8",
+          "value": "좋은 가게, 좀 밋밋함."
+        },
+        {
+          "key": "Mid Decor Review 9",
+          "value": "문제는 없는데 인테리어가 휑해요."
+        },
+        {
+          "key": "Mid Decor Review 10",
+          "value": "할 일은 다 하는 곳이에요. 깨끗하고 조용하고 편리하고요. 그냥 누가 아직 꾸미다 만 것처럼 사람 사는 느낌이 별로 안 나요."
+        },
+        {
+          "key": "Mid Decor Review 11",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Decor Review 12",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Decor Review 13",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Decor Review 14",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Decor Review 15",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Hygiene Review 1",
+          "value": "괜찮은 곳인데 바닥 청소를 좀 해야 할 듯."
+        },
+        {
+          "key": "Mid Hygiene Review 2",
+          "value": "큰 문제는 없어요. 들르기엔 괜찮은데 관리가 좀 더 잘 되면 좋겠어요."
+        },
+        {
+          "key": "Mid Hygiene Review 3",
+          "value": "할 일은 하는 주유소인데, 청소에 좀 더 신경 써야 할 것 같아요. 나쁘진 않은데 좋지도 않아요."
+        },
+        {
+          "key": "Mid Hygiene Review 4",
+          "value": "전반적으로 괜찮은데 군데군데 좀 지저분해요.."
+        },
+        {
+          "key": "Mid Hygiene Review 5",
+          "value": "몇 번 와 봤는데 늘 그럭저럭이에요. 청결 상태가 아슬아슬해요. 좀 더 자주 치우면 괜찮은 곳이 될 텐데."
+        },
+        {
+          "key": "Mid Hygiene Review 6",
+          "value": "청소 좀 해야 함"
+        },
+        {
+          "key": "Mid Hygiene Review 7",
+          "value": "괜찮은 곳인데, 청소부들 휴가 갔나요?"
+        },
+        {
+          "key": "Mid Hygiene Review 8",
+          "value": "좀 더럽지만 괜찮음."
+        },
+        {
+          "key": "Mid Hygiene Review 9",
+          "value": "문제는 없는데 내부가 더러워요."
+        },
+        {
+          "key": "Mid Hygiene Review 10",
+          "value": "더 깨끗할 수 있을 텐데."
+        },
+        {
+          "key": "Mid Hygiene Review 11",
+          "value": "청소 좀 해 주세요"
+        },
+        {
+          "key": "Mid Hygiene Review 12",
+          "value": "걸레질 좀 해야 함"
+        },
+        {
+          "key": "Mid Hygiene Review 13",
+          "value": "대체로 좋은 가게. 냄새가 좀 나긴 하지만."
+        },
+        {
+          "key": "Mid Hygiene Review 14",
+          "value": "더러운 부분만 빼면 정말 좋은 가게."
+        },
+        {
+          "key": "Mid Hygiene Review 15",
+          "value": "좀 더 깨끗하면 좋겠지만 그래도 괜찮은 곳."
+        },
+        {
+          "key": "Mid Stock Review 1",
+          "value": "괜찮은 곳인데 물건 종류가 별로 없어요."
+        },
+        {
+          "key": "Mid Stock Review 2",
+          "value": "가게는 괜찮았는데 사려던 물건이 많이 품절이었어요. 결국 다른 걸로 샀어요."
+        },
+        {
+          "key": "Mid Stock Review 3",
+          "value": "청결은 괜찮았는데 상품이 많이 빠진 느낌이었어요."
+        },
+        {
+          "key": "Mid Stock Review 4",
+          "value": "급할 땐 쓸 만한데, 제가 갔을 땐 물건 종류가 꽤 적었어요."
+        },
+        {
+          "key": "Mid Stock Review 5",
+          "value": "전반적으로 괜찮은 곳인데 선택지가 더 많았으면 좋겠어요."
+        },
+        {
+          "key": "Mid Stock Review 6",
+          "value": "가게 자체는 괜찮았는데 물건이 다 채워져 있지 않은 느낌이었어요. 브랜드랑 상품이 여러 개 빠져 있었어요."
+        },
+        {
+          "key": "Mid Stock Review 7",
+          "value": "물건 좀 더 자주 채워 놔라 진짜"
+        },
+        {
+          "key": "Mid Stock Review 8",
+          "value": "몇 번 와 봤는데 재고가 자주 부족한 것 같아요. 그래도 쓸 만은 한데 가끔 답답해요."
+        },
+        {
+          "key": "Mid Stock Review 9",
+          "value": "끔찍하진 않았는데 진열대가 반쯤 비어 있는 데가 많았어요. 재고 보충이 밀린 것 같았어요."
+        },
+        {
+          "key": "Mid Stock Review 10",
+          "value": "다 정상적으로 돌아가긴 했는데 재고 부족이 눈에 띄었어요. 찾던 물건이 없었어요."
+        },
+        {
+          "key": "Mid Stock Review 11",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Stock Review 12",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Stock Review 13",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Stock Review 14",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Mid Stock Review 15",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Decor Review 1",
+          "value": "분위기가 전혀 없어요."
+        },
+        {
+          "key": "Bad Decor Review 2",
+          "value": "안이 정말 휑했어요."
+        },
+        {
+          "key": "Bad Decor Review 3",
+          "value": "가게 기능은 하는데 텅 비고 불편한 느낌이에요. 장식도 온기도 없어요."
+        },
+        {
+          "key": "Bad Decor Review 4",
+          "value": "다 제대로 돌아가긴 했는데 차갑고 덜 완성된 느낌이었어요. 아무도 손님 맞을 준비를 안 한 것처럼요."
+        },
+        {
+          "key": "Bad Decor Review 5",
+          "value": "가게에 개성이라곤 하나도 없어요. 밝은 조명이랑 휑한 벽뿐이에요. 오래 있고 싶은 곳은 아니었어요."
+        },
+        {
+          "key": "Bad Decor Review 6",
+          "value": "괜찮을 수도 있는 곳인데 장식이 없어서 방치된 느낌이에요. 전혀 들어가고 싶지 않아요."
+        },
+        {
+          "key": "Bad Decor Review 7",
+          "value": "솔직히 안이 우울했어요. 포스터도, 간판도, 장식도 없어요."
+        },
+        {
+          "key": "Bad Decor Review 8",
+          "value": "우울한 가게"
+        },
+        {
+          "key": "Bad Decor Review 9",
+          "value": "분위기 어디 갔냐"
+        },
+        {
+          "key": "Bad Decor Review 10",
+          "value": "포스터라도 좀 붙여라 진짜!!!"
+        },
+        {
+          "key": "Bad Decor Review 11",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Decor Review 12",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Decor Review 13",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Decor Review 14",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Decor Review 15",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Hygiene Review 1",
+          "value": "냄새 진짜 심했음"
+        },
+        {
+          "key": "Bad Hygiene Review 2",
+          "value": "안이 진짜 더러움"
+        },
+        {
+          "key": "Bad Hygiene Review 3",
+          "value": "전부 다 꼬질꼬질했어요, 특히 계산대 근처가."
+        },
+        {
+          "key": "Bad Hygiene Review 4",
+          "value": "가게가 지저분하고 이상한 냄새가 났어요. 오래 안 있었어요."
+        },
+        {
+          "key": "Bad Hygiene Review 5",
+          "value": "잠깐 들렀는데 들어가자마자 심한 냄새가 났어요. 바닥이랑 진열대도 한동안 청소 안 한 것 같았어요."
+        },
+        {
+          "key": "Bad Hygiene Review 6",
+          "value": "청소부 어디 갔냐???"
+        },
+        {
+          "key": "Bad Hygiene Review 7",
+          "value": "냄새 최악. 이런 데서 어떻게 일함"
+        },
+        {
+          "key": "Bad Hygiene Review 8",
+          "value": "더러운 가게 더러운 가게"
+        },
+        {
+          "key": "Bad Hygiene Review 9",
+          "value": "걸레 좀 들어라 제발"
+        },
+        {
+          "key": "Bad Hygiene Review 10",
+          "value": "몇 개만 사면 됐는데, 냄새 때문에 바로 나가고 싶었어요."
+        },
+        {
+          "key": "Bad Hygiene Review 11",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Hygiene Review 12",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Hygiene Review 13",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Hygiene Review 14",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Hygiene Review 15",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Stock Review 1",
+          "value": "거의 다 품절이었음"
+        },
+        {
+          "key": "Bad Stock Review 2",
+          "value": "진열대엔 아무것도 없는데 직원들은 하고 싶은 거 하고 있더라. 정신 좀 차려라."
+        },
+        {
+          "key": "Bad Stock Review 3",
+          "value": "고를 게 거의 없었어요. 진열대가 대부분 비어 있는 느낌이었어요."
+        },
+        {
+          "key": "Bad Stock Review 4",
+          "value": "가게 자체는 괜찮았는데 남은 재고가 거의 없었어요. 정말 답답했어요."
+        },
+        {
+          "key": "Bad Stock Review 5",
+          "value": "멍청한 직원들아 진열대 좀 채워라"
+        },
+        {
+          "key": "Bad Stock Review 6",
+          "value": "재고 부족이 정말 눈에 띄었어요. 거의 모든 통로에 텅 빈 곳이 크게 있었어요."
+        },
+        {
+          "key": "Bad Stock Review 7",
+          "value": "재고가 부족하다는 건 알았는데 생각보다 더 심했어요. 원하지도 않는 걸로 사야 했어요."
+        },
+        {
+          "key": "Bad Stock Review 8",
+          "value": "위치는 편한데 재고 상황이 엉망이에요. 물건을 자주 안 채우는 것 같아요."
+        },
+        {
+          "key": "Bad Stock Review 9",
+          "value": "진짜 물건 좀 채워라"
+        },
+        {
+          "key": "Bad Stock Review 10",
+          "value": "진열대가 전부 텅 비었음. 멍청한 직원들은 앉아서 질문만 백만 개 함"
+        },
+        {
+          "key": "Bad Stock Review 11",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Stock Review 12",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Stock Review 13",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Stock Review 14",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        },
+        {
+          "key": "Bad Stock Review 15",
+          "value": "[이 사용자는 설명을 남기지 않았습니다]"
+        }
+      ]
+    },
+    {
+      "name": "EOD Report Names",
+      "values": [
+        {
+          "key": "0",
+          "value": "클라이드 도슨"
+        },
+        {
+          "key": "1",
+          "value": "줄리에타 그레인저"
+        },
+        {
+          "key": "2",
+          "value": "로저 콘로이"
+        },
+        {
+          "key": "3",
+          "value": "보니 맥크리"
+        },
+        {
+          "key": "4",
+          "value": "토미 델가도"
+        },
+        {
+          "key": "5",
+          "value": "토미 델가도"
+        },
+        {
+          "key": "6",
+          "value": "케빈 라슨"
+        },
+        {
+          "key": "7",
+          "value": "라이언 홀트"
+        },
+        {
+          "key": "8",
+          "value": "라이언 홀트"
+        },
+        {
+          "key": "9",
+          "value": "제이드 싱클레어"
+        },
+        {
+          "key": "10",
+          "value": "네이선 캘러웨이"
+        },
+        {
+          "key": "11",
+          "value": ""
+        },
+        {
+          "key": "12",
+          "value": "클라이드 도슨"
+        },
+        {
+          "key": "13",
+          "value": "주디스 캘훈"
+        },
+        {
+          "key": "14",
+          "value": "브랜던 켈러"
+        },
+        {
+          "key": "15",
+          "value": "하워드 엘킨스"
+        },
+        {
+          "key": "16",
+          "value": "카라 헤이스팅스"
+        },
+        {
+          "key": "17",
+          "value": "주디스 캘훈"
+        },
+        {
+          "key": "18",
+          "value": "라모나 델가도"
+        },
+        {
+          "key": "19",
+          "value": ""
+        },
+        {
+          "key": "20",
+          "value": "에스테반 모랄레스"
+        },
+        {
+          "key": "21",
+          "value": "리키 로슨"
+        },
+        {
+          "key": "22",
+          "value": "리키 로슨"
+        },
+        {
+          "key": "23",
+          "value": "리키 로슨"
+        },
+        {
+          "key": "24",
+          "value": "토푸"
+        },
+        {
+          "key": "25",
+          "value": "마저리 콜"
+        },
+        {
+          "key": "26",
+          "value": "마저리 콜"
+        },
+        {
+          "key": "27",
+          "value": "다이애나 볼코프"
+        },
+        {
+          "key": "28",
+          "value": "다이애나 볼코프"
+        },
+        {
+          "key": "29",
+          "value": "캐런 휫필드"
+        },
+        {
+          "key": "30",
+          "value": "캐런 휫필드"
+        },
+        {
+          "key": "31",
+          "value": "캐런 휫필드"
+        },
+        {
+          "key": "32",
+          "value": "레나 로"
+        },
+        {
+          "key": "33",
+          "value": "마사 콜린스"
+        },
+        {
+          "key": "34",
+          "value": "마사 콜린스"
+        },
+        {
+          "key": "35",
+          "value": "린다 카버"
+        },
+        {
+          "key": "36",
+          "value": "린다 카버"
+        },
+        {
+          "key": "37",
+          "value": "아니타 바르마"
+        },
+        {
+          "key": "38",
+          "value": "아니타 바르마"
+        },
+        {
+          "key": "39",
+          "value": ""
+        },
+        {
+          "key": "40",
+          "value": ""
+        },
+        {
+          "key": "41",
+          "value": ""
+        },
+        {
+          "key": "42",
+          "value": ""
+        },
+        {
+          "key": "43",
+          "value": ""
+        },
+        {
+          "key": "44",
+          "value": "대니얼 플로레스"
+        },
+        {
+          "key": "45",
+          "value": "대니얼 플로레스"
+        },
+        {
+          "key": "46",
+          "value": "베스 캘러핸"
+        },
+        {
+          "key": "47",
+          "value": "베스 캘러핸"
+        },
+        {
+          "key": "48",
+          "value": "어밀리아 크레이머"
+        },
+        {
+          "key": "49",
+          "value": "어밀리아 크레이머"
+        },
+        {
+          "key": "50",
+          "value": "더그 크레이머"
+        },
+        {
+          "key": "51",
+          "value": "데릭 본"
+        },
+        {
+          "key": "52",
+          "value": "데릭 본"
+        },
+        {
+          "key": "53",
+          "value": "운전자"
+        },
+        {
+          "key": "54",
+          "value": "해럴드 브랜트"
+        },
+        {
+          "key": "55",
+          "value": "해럴드 브랜트"
+        },
+        {
+          "key": "56",
+          "value": "해럴드 브랜트"
+        },
+        {
+          "key": "57",
+          "value": "해럴드 브랜트"
+        },
+        {
+          "key": "58",
+          "value": "아이작 워런"
+        },
+        {
+          "key": "59",
+          "value": "아이작 워런"
+        },
+        {
+          "key": "60",
+          "value": ""
+        },
+        {
+          "key": "61",
+          "value": "트래비스 던"
+        },
+        {
+          "key": "62",
+          "value": "트래비스 던"
+        },
+        {
+          "key": "63",
+          "value": "운전자"
+        },
+        {
+          "key": "64",
+          "value": "운전자"
+        },
+        {
+          "key": "65",
+          "value": "운전자"
+        },
+        {
+          "key": "66",
+          "value": "나타샤 린"
+        },
+        {
+          "key": "67",
+          "value": "나타샤 린"
+        },
+        {
+          "key": "68",
+          "value": "루드닉 웩스"
+        },
+        {
+          "key": "69",
+          "value": "배리 아오키"
+        },
+        {
+          "key": "70",
+          "value": "배리 아오키"
+        },
+        {
+          "key": "71",
+          "value": "운전자"
+        },
+        {
+          "key": "72",
+          "value": "데이비드 케네디"
+        },
+        {
+          "key": "73",
+          "value": "판 위"
+        },
+        {
+          "key": "74",
+          "value": "판 위"
+        },
+        {
+          "key": "75",
+          "value": "판 위"
+        },
+        {
+          "key": "76",
+          "value": "드미트리 볼코프"
+        },
+        {
+          "key": "77",
+          "value": "드미트리 볼코프"
+        },
+        {
+          "key": "78",
+          "value": "달라 그로브스"
+        },
+        {
+          "key": "79",
+          "value": "달라 그로브스"
+        },
+        {
+          "key": "80",
+          "value": "애그니스 웰스"
+        },
+        {
+          "key": "81",
+          "value": "레이 롤런드"
+        },
+        {
+          "key": "82",
+          "value": "레이 롤런드"
+        },
+        {
+          "key": "83",
+          "value": "레이 롤런드"
+        },
+        {
+          "key": "84",
+          "value": "대니얼 플로레스"
+        },
+        {
+          "key": "85",
+          "value": "미아 캐넌"
+        },
+        {
+          "key": "86",
+          "value": "미아 캐넌"
+        },
+        {
+          "key": "87",
+          "value": "엘레나 박"
+        },
+        {
+          "key": "88",
+          "value": "엘레나 박"
+        },
+        {
+          "key": "89",
+          "value": "리사 캐넌"
+        },
+        {
+          "key": "90",
+          "value": "리사 캐넌"
+        },
+        {
+          "key": "91",
+          "value": "리처드 맥크리"
+        },
+        {
+          "key": "92",
+          "value": "리처드 맥크리"
+        },
+        {
+          "key": "93",
+          "value": "레이먼드 케슬러"
+        },
+        {
+          "key": "94",
+          "value": "마야 다빌라"
+        },
+        {
+          "key": "95",
+          "value": "림플 어클"
+        },
+        {
+          "key": "96",
+          "value": "데이브 버스터"
+        },
+        {
+          "key": "97",
+          "value": "그레이스 하퍼"
+        },
+        {
+          "key": "98",
+          "value": "에반 워커"
+        },
+        {
+          "key": "99",
+          "value": "마크 엘리슨"
+        },
+        {
+          "key": "100",
+          "value": "아리아 로메로"
+        },
+        {
+          "key": "101",
+          "value": "아마이아 구티에레스"
+        },
+        {
+          "key": "102",
+          "value": "이선 보스"
+        },
+        {
+          "key": "103",
+          "value": "타일러 브래킷"
+        },
+        {
+          "key": "104",
+          "value": "타일러 브래킷"
+        },
+        {
+          "key": "105",
+          "value": "바르톨로뮤 케슬러"
+        },
+        {
+          "key": "106",
+          "value": "모리스 시그레이브"
+        },
+        {
+          "key": "107",
+          "value": "에밀리아 카터"
+        },
+        {
+          "key": "108",
+          "value": "루이자 마리"
+        },
+        {
+          "key": "109",
+          "value": "루이자 마리"
+        },
+        {
+          "key": "110",
+          "value": "클라이드 도슨"
+        },
+        {
+          "key": "111",
+          "value": "노버트"
+        },
+        {
+          "key": "112",
+          "value": ""
+        },
+        {
+          "key": "113",
+          "value": ""
+        },
+        {
+          "key": "114",
+          "value": ""
+        },
+        {
+          "key": "115",
+          "value": "딜버트 히크먼"
+        },
+        {
+          "key": "116",
+          "value": "알리야 존슨"
+        },
+        {
+          "key": "117",
+          "value": "엘리스 하트"
+        },
+        {
+          "key": "118",
+          "value": "키스 하그리브스"
+        },
+        {
+          "key": "119",
+          "value": "키스 하그리브스"
+        },
+        {
+          "key": "120",
+          "value": "클라이드 도슨"
+        },
+        {
+          "key": "121",
+          "value": "배런 딘"
+        },
+        {
+          "key": "122",
+          "value": "넷 퐁삭"
+        },
+        {
+          "key": "123",
+          "value": "안달 칸"
+        },
+        {
+          "key": "124",
+          "value": "안달 칸"
+        },
+        {
+          "key": "125",
+          "value": "안달 칸"
+        },
+        {
+          "key": "126",
+          "value": "롤프 부시"
+        },
+        {
+          "key": "127",
+          "value": "다이앤 헤이스"
+        },
+        {
+          "key": "128",
+          "value": "빅터 헤일"
+        },
+        {
+          "key": "129",
+          "value": "빅터 헤일"
+        },
+        {
+          "key": "130",
+          "value": "콜린 셜리"
+        },
+        {
+          "key": "131",
+          "value": "하오 천"
+        },
+        {
+          "key": "132",
+          "value": "딜런 파이크"
+        },
+        {
+          "key": "133",
+          "value": "버네사 맥크리"
+        },
+        {
+          "key": "134",
+          "value": "운전자"
+        },
+        {
+          "key": "135",
+          "value": "운전자"
+        },
+        {
+          "key": "136",
+          "value": "운전자"
+        },
+        {
+          "key": "137",
+          "value": "운전자"
+        },
+        {
+          "key": "138",
+          "value": "운전자"
+        },
+        {
+          "key": "139",
+          "value": "운전자"
+        },
+        {
+          "key": "140",
+          "value": "운전자"
+        },
+        {
+          "key": "141",
+          "value": "운전자"
+        },
+        {
+          "key": "142",
+          "value": "운전자"
+        },
+        {
+          "key": "143",
+          "value": "운전자"
+        },
+        {
+          "key": "144",
+          "value": "운전자"
+        },
+        {
+          "key": "145",
+          "value": "운전자"
+        },
+        {
+          "key": "146",
+          "value": "빅터 헤일"
+        },
+        {
+          "key": "147",
+          "value": "클라이드 도슨"
+        },
+        {
+          "key": "148",
+          "value": "랜디 파텔"
+        },
+        {
+          "key": "149",
+          "value": "어밀리아 크레이머"
+        },
+        {
+          "key": "150",
+          "value": "안달 칸"
+        },
+        {
+          "key": "151",
+          "value": "아리아 로메로"
+        },
+        {
+          "key": "152",
+          "value": "다이애나 볼코프"
+        },
+        {
+          "key": "153",
+          "value": "에반 워커"
+        },
+        {
+          "key": "154",
+          "value": "케빈 라슨"
+        },
+        {
+          "key": "155",
+          "value": "비비언 매로"
+        },
+        {
+          "key": "156",
+          "value": "허버트"
+        },
+        {
+          "key": "157",
+          "value": "웨이드 캘러핸"
+        },
+        {
+          "key": "158",
+          "value": "러셀 크레인"
+        },
+        {
+          "key": "159",
+          "value": "야스민 카르발류"
+        },
+        {
+          "key": "160",
+          "value": "렌 다카하시"
+        },
+        {
+          "key": "161",
+          "value": "코리 비숍"
+        },
+        {
+          "key": "162",
+          "value": "코리 비숍"
+        },
+        {
+          "key": "163",
+          "value": "대니엘 베넷"
+        },
+        {
+          "key": "164",
+          "value": "대니엘 베넷"
+        },
+        {
+          "key": "165",
+          "value": "디미트리 마르쿠"
+        },
+        {
+          "key": "166",
+          "value": "디미트리 마르쿠"
+        },
+        {
+          "key": "167",
+          "value": "켈레치 오카포"
+        },
+        {
+          "key": "168",
+          "value": "마고 보몽"
+        },
+        {
+          "key": "169",
+          "value": "마테오 베니테스"
+        },
+        {
+          "key": "170",
+          "value": "마테오 베니테스"
+        },
+        {
+          "key": "171",
+          "value": "오스왈드 스누트"
+        },
+        {
+          "key": "172",
+          "value": "토비 핀치"
+        },
+        {
+          "key": "173",
+          "value": "토비 핀치"
+        },
+        {
+          "key": "174",
+          "value": "유세프 모라드"
+        },
+        {
+          "key": "175",
+          "value": "유세프 모라드"
+        },
+        {
+          "key": "176",
+          "value": "브론테 펠프스"
+        },
+        {
+          "key": "177",
+          "value": "디아 누르"
+        },
+        {
+          "key": "178",
+          "value": "프랭크 박"
+        },
+        {
+          "key": "179",
+          "value": "프랭키 벨"
+        },
+        {
+          "key": "180",
+          "value": "이마니 그린"
+        },
+        {
+          "key": "181",
+          "value": "서진"
+        },
+        {
+          "key": "182",
+          "value": "존 스미스"
+        },
+        {
+          "key": "183",
+          "value": "라브론 나이트"
+        },
+        {
+          "key": "184",
+          "value": "오노 미사키"
+        },
+        {
+          "key": "185",
+          "value": "몰리 포스터"
+        },
+        {
+          "key": "186",
+          "value": "니코 세티"
+        },
+        {
+          "key": "187",
+          "value": "놀런 스털링"
+        },
+        {
+          "key": "188",
+          "value": "오데사 모요"
+        },
+        {
+          "key": "189",
+          "value": "사미르 하다드"
+        },
+        {
+          "key": "190",
+          "value": "티아나 킹"
+        },
+        {
+          "key": "191",
+          "value": "토마스 베가"
+        },
+        {
+          "key": "192",
+          "value": "토니 마르코니"
+        },
+        {
+          "key": "193",
+          "value": "트레이 뱅크스"
+        },
+        {
+          "key": "194",
+          "value": "트로이 하우스"
+        },
+        {
+          "key": "195",
+          "value": "이본 존슨"
+        },
+        {
+          "key": "196",
+          "value": "디아 누르"
+        },
+        {
+          "key": "197",
+          "value": "오데사 모요"
+        },
+        {
+          "key": "198",
+          "value": "토마스 베가"
+        },
+        {
+          "key": "199",
+          "value": "트레이 뱅크스"
+        },
+        {
+          "key": "200",
+          "value": "트로이 하우스"
+        },
+        {
+          "key": "201",
+          "value": "이마니 그린"
+        },
+        {
+          "key": "202",
+          "value": "브론테 펠프스"
+        },
+        {
+          "key": "203",
+          "value": "프랭크 박"
+        },
+        {
+          "key": "204",
+          "value": "오노 미사키"
+        },
+        {
+          "key": "205",
+          "value": "토니 마르코니"
+        },
+        {
+          "key": "206",
+          "value": "운전자"
+        },
+        {
+          "key": "207",
+          "value": "운전자"
+        },
+        {
+          "key": "208",
+          "value": "운전자"
+        },
+        {
+          "key": "209",
+          "value": "운전자"
+        },
+        {
+          "key": "210",
+          "value": "운전자"
+        },
+        {
+          "key": "211",
+          "value": "운전자"
+        },
+        {
+          "key": "212",
+          "value": "운전자"
+        },
+        {
+          "key": "213",
+          "value": "운전자"
+        },
+        {
+          "key": "214",
+          "value": "운전자"
+        },
+        {
+          "key": "215",
+          "value": "운전자"
+        },
+        {
+          "key": "216",
+          "value": "운전자"
+        },
+        {
+          "key": "217",
+          "value": "운전자"
+        },
+        {
+          "key": "218",
+          "value": "운전자"
+        },
+        {
+          "key": "219",
+          "value": "운전자"
+        },
+        {
+          "key": "220",
+          "value": "운전자"
+        },
+        {
+          "key": "221",
+          "value": "도둑"
+        },
+        {
+          "key": "222",
+          "value": "빙키 페블스"
+        },
+        {
+          "key": "223",
+          "value": "존슨 잘루디"
+        },
+        {
+          "key": "224",
+          "value": "존슨 잘루디"
+        },
+        {
+          "key": "225",
+          "value": "달린 메이"
+        },
+        {
+          "key": "226",
+          "value": "달린 메이"
+        },
+        {
+          "key": "227",
+          "value": "휴이 릭스"
+        },
+        {
+          "key": "228",
+          "value": "휴이 릭스"
+        },
+        {
+          "key": "229",
+          "value": "더들리 체이니"
+        },
+        {
+          "key": "230",
+          "value": "더들리 체이니"
+        },
+        {
+          "key": "231",
+          "value": "권석진"
+        },
+        {
+          "key": "232",
+          "value": "클라리스 오즈번"
+        },
+        {
+          "key": "233",
+          "value": "마르티나 비예가스"
+        },
+        {
+          "key": "234",
+          "value": "마르티나 비예가스"
+        },
+        {
+          "key": "235",
+          "value": "로드 메인"
+        },
+        {
+          "key": "236",
+          "value": "매튜 양"
+        },
+        {
+          "key": "237",
+          "value": "제이크 헌츠먼"
+        },
+        {
+          "key": "238",
+          "value": "잭 헤이스팅스"
+        },
+        {
+          "key": "239",
+          "value": "제임스 천"
+        },
+        {
+          "key": "240",
+          "value": "제시 헤이스팅스"
+        },
+        {
+          "key": "241",
+          "value": "안토니아 오즈번"
+        },
+        {
+          "key": "242",
+          "value": "노엘 브랜트"
+        },
+        {
+          "key": "243",
+          "value": "카라 헤이스팅스"
+        },
+        {
+          "key": "244",
+          "value": "데이비드 케네디"
+        },
+        {
+          "key": "245",
+          "value": "달라 그로브스"
+        },
+        {
+          "key": "246",
+          "value": "데이브 버스터"
+        },
+        {
+          "key": "247",
+          "value": "아마이아 구티에레스"
+        },
+        {
+          "key": "248",
+          "value": "코리 비숍"
+        },
+        {
+          "key": "249",
+          "value": "노엘 브랜트"
+        },
+        {
+          "key": "250",
+          "value": "매튜 양"
+        },
+        {
+          "key": "251",
+          "value": "권석진"
+        },
+        {
+          "key": "252",
+          "value": "휴이 릭스"
+        },
+        {
+          "key": "253",
+          "value": ""
+        },
+        {
+          "key": "254",
+          "value": "이선 보스"
+        },
+        {
+          "key": "255",
+          "value": "안토니아 오즈번"
+        },
+        {
+          "key": "256",
+          "value": "마테오 베니테스"
+        },
+        {
+          "key": "257",
+          "value": "이마니 그린"
+        },
+        {
+          "key": "258",
+          "value": "라브론 나이트"
+        },
+        {
+          "key": "259",
+          "value": "아리아 로메로"
+        },
+        {
+          "key": "260",
+          "value": "달라 그로브스"
+        },
+        {
+          "key": "261",
+          "value": "비비언 매로"
+        },
+        {
+          "key": "262",
+          "value": "제시 헤이스팅스"
+        },
+        {
+          "key": "263",
+          "value": "제시 헤이스팅스"
+        },
+        {
+          "key": "264",
+          "value": "안토니아 오즈번"
+        },
+        {
+          "key": "265",
+          "value": "노엘 브랜트"
+        },
+        {
+          "key": "266",
+          "value": "제이크 헌츠먼"
+        },
+        {
+          "key": "267",
+          "value": "아마이아 구티에레스"
+        },
+        {
+          "key": "268",
+          "value": "클라리스 오즈번"
+        },
+        {
+          "key": "269",
+          "value": "트로이 하우스"
+        },
+        {
+          "key": "270",
+          "value": "토미 델가도"
+        },
+        {
+          "key": "271",
+          "value": "바르톨로뮤 케슬러"
+        },
+        {
+          "key": "272",
+          "value": "대니엘 베넷"
+        },
+        {
+          "key": "273",
+          "value": "서진"
+        },
+        {
+          "key": "274",
+          "value": "주디스 캘훈"
+        },
+        {
+          "key": "275",
+          "value": "에반 워커"
+        },
+        {
+          "key": "276",
+          "value": "아니타 바르마"
+        },
+        {
+          "key": "277",
+          "value": "에밀리아 카터"
+        },
+        {
+          "key": "278",
+          "value": "다이앤 헤이스"
+        },
+        {
+          "key": "279",
+          "value": "알리야 존슨"
+        },
+        {
+          "key": "280",
+          "value": "데릭 본"
+        },
+        {
+          "key": "281",
+          "value": "토니 마르코니"
+        },
+        {
+          "key": "282",
+          "value": "매튜 양"
+        },
+        {
+          "key": "283",
+          "value": "레나 로"
+        },
+        {
+          "key": "284",
+          "value": ""
+        },
+        {
+          "key": "285",
+          "value": ""
+        },
+        {
+          "key": "286",
+          "value": "펭귄"
+        },
+        {
+          "key": "287",
+          "value": ""
+        },
+        {
+          "key": "288",
+          "value": ""
+        },
+        {
+          "key": "289",
+          "value": ""
+        },
+        {
+          "key": "290",
+          "value": ""
+        },
+        {
+          "key": "291",
+          "value": ""
+        },
+        {
+          "key": "292",
+          "value": ""
+        },
+        {
+          "key": "293",
+          "value": ""
+        },
+        {
+          "key": "294",
+          "value": ""
+        },
+        {
+          "key": "295",
+          "value": ""
+        },
+        {
+          "key": "296",
+          "value": ""
+        },
+        {
+          "key": "297",
+          "value": ""
+        },
+        {
+          "key": "298",
+          "value": ""
+        },
+        {
+          "key": "299",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "EOD Report Descs",
+      "values": [
+        {
+          "key": "0",
+          "value": "인간."
+        },
+        {
+          "key": "1",
+          "value": "도플갱어 - 진짜는 배관공인데, 이 녀석은 승무원 유니폼을 입고 있었다."
+        },
+        {
+          "key": "2",
+          "value": "인간 - 그냥 술에 취해 있었을 뿐이다."
+        },
+        {
+          "key": "3",
+          "value": "인간 - 돋보기안경에 대해 물어보면 들어오기 전에 벗었다고 말한다."
+        },
+        {
+          "key": "4",
+          "value": "도플갱어 - 여동생 물건을 사러 왔다고 했다. 데이터베이스를 검색하면 여동생이 사망했다는 걸 알 수 있다."
+        },
+        {
+          "key": "5",
+          "value": "인간."
+        },
+        {
+          "key": "6",
+          "value": "인간."
+        },
+        {
+          "key": "7",
+          "value": "인간."
+        },
+        {
+          "key": "8",
+          "value": "인간."
+        },
+        {
+          "key": "9",
+          "value": "도플갱어 - 신분증 사진과 완전히 다르게 생겼다."
+        },
+        {
+          "key": "10",
+          "value": "도플갱어 - 컴퓨터 데이터베이스에 따르면 진짜는 사망했다."
+        },
+        {
+          "key": "11",
+          "value": ""
+        },
+        {
+          "key": "12",
+          "value": "인간."
+        },
+        {
+          "key": "13",
+          "value": "도플갱어 - 진짜는 과부다. 이 녀석은 집에 있는 남편 이야기를 했다."
+        },
+        {
+          "key": "14",
+          "value": "도플갱어 - 신문에 따르면 어제 전소된 식당에서 근무하고 왔다고 주장했다."
+        },
+        {
+          "key": "15",
+          "value": "도플갱어 - 명찰에 '이름: 잭'이라고 적혀 있었고, 실수로 자신을 잭이라고 부른다."
+        },
+        {
+          "key": "16",
+          "value": "도플갱어 - 진짜는 23살이다. 이 녀석은 30번째 생일 파티를 준비 중이라고 주장했다."
+        },
+        {
+          "key": "17",
+          "value": "인간."
+        },
+        {
+          "key": "18",
+          "value": "도플갱어 - 이모티스코프로 보니 '인육을 갈망함' 상태였다."
+        },
+        {
+          "key": "19",
+          "value": ""
+        },
+        {
+          "key": "20",
+          "value": "인간."
+        },
+        {
+          "key": "21",
+          "value": "인간."
+        },
+        {
+          "key": "22",
+          "value": "도플갱어 - 데이터베이스에 따르면 사시가 있다. 그것에 대해 물어보면 무슨 말인지 모른다."
+        },
+        {
+          "key": "23",
+          "value": "도플갱어 - 데이터베이스에 따르면 사시가 있다. 그것에 대해 물어보면 무슨 말인지 모른다."
+        },
+        {
+          "key": "24",
+          "value": "개."
+        },
+        {
+          "key": "25",
+          "value": "인간."
+        },
+        {
+          "key": "26",
+          "value": "인간."
+        },
+        {
+          "key": "27",
+          "value": "인간."
+        },
+        {
+          "key": "28",
+          "value": "인간."
+        },
+        {
+          "key": "29",
+          "value": "인간."
+        },
+        {
+          "key": "30",
+          "value": "인간 - 그냥 술에 취해 있었을 뿐이다."
+        },
+        {
+          "key": "31",
+          "value": "도플갱어 - 손이 피범벅이다. 그것에 대해 물어보면 궁색한 변명을 늘어놓는다."
+        },
+        {
+          "key": "32",
+          "value": "인간."
+        },
+        {
+          "key": "33",
+          "value": "인간."
+        },
+        {
+          "key": "34",
+          "value": "도플갱어 - 아이들에 대해 물으면 '리와 켄'이라고 부르지만, 데이터베이스에는 레오와 벤으로 나와 있다."
+        },
+        {
+          "key": "35",
+          "value": "인간."
+        },
+        {
+          "key": "36",
+          "value": "도플갱어 - 데이터베이스에 따르면 문신은 왼손에 있다. 이 녀석은 오른손에 있다."
+        },
+        {
+          "key": "37",
+          "value": "인간."
+        },
+        {
+          "key": "38",
+          "value": "도플갱어 - 한쪽 손이 없다. 태어날 때부터 그랬다고 하지만, 계속 피가 흐르고 있다."
+        },
+        {
+          "key": "39",
+          "value": ""
+        },
+        {
+          "key": "40",
+          "value": ""
+        },
+        {
+          "key": "41",
+          "value": ""
+        },
+        {
+          "key": "42",
+          "value": ""
+        },
+        {
+          "key": "43",
+          "value": ""
+        },
+        {
+          "key": "44",
+          "value": "인간."
+        },
+        {
+          "key": "45",
+          "value": "도플갱어 - 설명에는 '왼쪽 눈 실명'이라고 되어 있다. 이 녀석은 양쪽 눈 다 안 보인다고 주장했다."
+        },
+        {
+          "key": "46",
+          "value": "인간."
+        },
+        {
+          "key": "47",
+          "value": "도플갱어 - 얼굴이 심하게 뭉개져 있었다."
+        },
+        {
+          "key": "48",
+          "value": "인간."
+        },
+        {
+          "key": "49",
+          "value": "인간 - 실수로 쌍둥이 자매의 신분증을 가져왔다."
+        },
+        {
+          "key": "50",
+          "value": "인간."
+        },
+        {
+          "key": "51",
+          "value": "인간."
+        },
+        {
+          "key": "52",
+          "value": "도플갱어 - 항상 재킷 하나만 입는다고 주장하지만, 이 재킷은 신분증 사진 속 재킷과 다르다."
+        },
+        {
+          "key": "53",
+          "value": "인간."
+        },
+        {
+          "key": "54",
+          "value": "인간."
+        },
+        {
+          "key": "55",
+          "value": "인간."
+        },
+        {
+          "key": "56",
+          "value": "도플갱어 - 지금 직장에서 40년째 일하고 있다고 한다. 그는 39살이다."
+        },
+        {
+          "key": "57",
+          "value": "도플갱어 - 지금 직장에서 40년째 일하고 있다고 한다. 그는 39살이다."
+        },
+        {
+          "key": "58",
+          "value": "인간."
+        },
+        {
+          "key": "59",
+          "value": "도플갱어 - 목사인데도 거꾸로 된 십자가 목걸이를 하고 있고, 눈이 없다."
+        },
+        {
+          "key": "60",
+          "value": ""
+        },
+        {
+          "key": "61",
+          "value": "인간."
+        },
+        {
+          "key": "62",
+          "value": "도플갱어 - 설명에는 '혀 짧은 소리를 낸다'고 되어 있지만, 이 녀석은 완벽하게 말했다."
+        },
+        {
+          "key": "63",
+          "value": "인간."
+        },
+        {
+          "key": "64",
+          "value": "도플갱어 - 차에 엔진이 없었다."
+        },
+        {
+          "key": "65",
+          "value": "인간."
+        },
+        {
+          "key": "66",
+          "value": "인간."
+        },
+        {
+          "key": "67",
+          "value": "도플갱어 - 아침부터 일했다고 주장하지만, '밤에만 여는' 바의 바텐더로 일한다."
+        },
+        {
+          "key": "68",
+          "value": "도플갱어 - 가게에 들어올 때 불가능한 방식으로 몸을 비틀었다. 게다가 진짜는 사망했다."
+        },
+        {
+          "key": "69",
+          "value": "인간 - 직업에 대해 물어보면 하루 종일 집 울타리 작업을 했다고 설명한다."
+        },
+        {
+          "key": "70",
+          "value": "도플갱어 - 진짜는 키가 작은데, 이 녀석은 컸다. 물어보면 마법 콩 덕분에 갑자기 컸다고 한다."
+        },
+        {
+          "key": "71",
+          "value": "도플갱어 - 손전등을 비추자 차가 뒤틀리는 살덩이로 만들어져 있다는 게 드러났다."
+        },
+        {
+          "key": "72",
+          "value": "도플갱어 - 쌍둥이 여동생이 집에 있다고 주장한다. 게시판의 신문에는 그녀의 부고가 실려 있다."
+        },
+        {
+          "key": "73",
+          "value": "인간."
+        },
+        {
+          "key": "74",
+          "value": "도플갱어 - 이마의 흉터가 신분증 사진 속 흉터와 다르다."
+        },
+        {
+          "key": "75",
+          "value": "도플갱어 - 한쪽 손이 없다."
+        },
+        {
+          "key": "76",
+          "value": "인간."
+        },
+        {
+          "key": "77",
+          "value": "도플갱어 - 모반이 신분증 사진에 나온 것과 다르다."
+        },
+        {
+          "key": "78",
+          "value": "인간."
+        },
+        {
+          "key": "79",
+          "value": "도플갱어 - 백반증 무늬가 신분증 사진에 나온 것과 다르다."
+        },
+        {
+          "key": "80",
+          "value": "도플갱어 - 진짜는 3살인데, 이건 할머니였다."
+        },
+        {
+          "key": "81",
+          "value": "인간."
+        },
+        {
+          "key": "82",
+          "value": "도플갱어 - 목이 비정상적으로 길었다. 본인은 부인한다."
+        },
+        {
+          "key": "83",
+          "value": "도플갱어 - 몸이 뒤쪽을 향하고 있었다."
+        },
+        {
+          "key": "84",
+          "value": "도플갱어 - 팔다리 길이가 극단적으로 달랐다. 본인은 이해하지 못한다."
+        },
+        {
+          "key": "85",
+          "value": "인간."
+        },
+        {
+          "key": "86",
+          "value": "도플갱어 - 문신 무늬가 신분증 사진에 나온 것과 다르다."
+        },
+        {
+          "key": "87",
+          "value": "인간."
+        },
+        {
+          "key": "88",
+          "value": "도플갱어 - 자동차 부품 작업 근무를 했다고 하지만, 그녀는 컴퓨터 엔지니어다."
+        },
+        {
+          "key": "89",
+          "value": "인간."
+        },
+        {
+          "key": "90",
+          "value": "도플갱어 - 미아 캐넌을 쌍둥이라고 부르지만, 검색해 보면 미아가 더 어리다."
+        },
+        {
+          "key": "91",
+          "value": "인간."
+        },
+        {
+          "key": "92",
+          "value": "도플갱어 - 아내에게 줄 헤어 제품을 찾는다. 아내를 검색해 보면 대머리다."
+        },
+        {
+          "key": "93",
+          "value": "인간 - 신문에 따르면 현상금이 걸려 있다."
+        },
+        {
+          "key": "94",
+          "value": "도플갱어 - 남편과 데이트하고 돌아왔다고 한다. 신문을 보면 남편은 실종 상태다."
+        },
+        {
+          "key": "95",
+          "value": "도플갱어 - 누군가의 죽음을 애도하고 있었지만, 이모티스코프로 보니 즐거움과 재미를 느끼고 있었다."
+        },
+        {
+          "key": "96",
+          "value": "도플갱어 - 아직 일어나지 않은 9.11 테러를 언급한다. 이모티스코프로 보니 '시간 이탈성 두통'을 겪고 있었다."
+        },
+        {
+          "key": "97",
+          "value": "도플갱어 - 오늘 서쪽 다리에 엄청난 속도 제한이 있었다고 말한다. 신문을 보면 다리는 완전히 폐쇄되어 있다."
+        },
+        {
+          "key": "98",
+          "value": "인간."
+        },
+        {
+          "key": "99",
+          "value": "인간."
+        },
+        {
+          "key": "100",
+          "value": "인간."
+        },
+        {
+          "key": "101",
+          "value": "인간."
+        },
+        {
+          "key": "102",
+          "value": "도플갱어 - 신문에는 동부 지역 정전으로 영업이 중단되었다고 나온다. 이선은 오늘 동부에 있는 자기 빨래방에서 바빴다고 주장한다."
+        },
+        {
+          "key": "103",
+          "value": "인간."
+        },
+        {
+          "key": "104",
+          "value": "도플갱어 - 그냥 순순히 인정한다. 살려 두면 존재를 부르지 않는다."
+        },
+        {
+          "key": "105",
+          "value": "인간."
+        },
+        {
+          "key": "106",
+          "value": "인간."
+        },
+        {
+          "key": "107",
+          "value": "도플갱어 - 신문에는 미드나이트 타운 도서관이 어젯밤 폐관했다고 나오지만, 그녀는 오늘 거기서 공부했다고 주장한다."
+        },
+        {
+          "key": "108",
+          "value": "도플갱어 - 왼쪽 다리가 인간의 범위를 넘어설 만큼 극도로 길었다."
+        },
+        {
+          "key": "109",
+          "value": "인간 - 점장이 미리 전화했다는 걸 알고 있었으므로 진짜 루이자였다."
+        },
+        {
+          "key": "110",
+          "value": "인간."
+        },
+        {
+          "key": "111",
+          "value": "도플갱어 - 위조 신분증을 냈고, 검색해 봐도 결과가 나오지 않았다."
+        },
+        {
+          "key": "112",
+          "value": ""
+        },
+        {
+          "key": "113",
+          "value": ""
+        },
+        {
+          "key": "114",
+          "value": ""
+        },
+        {
+          "key": "115",
+          "value": "인간."
+        },
+        {
+          "key": "116",
+          "value": "인간."
+        },
+        {
+          "key": "117",
+          "value": "도플갱어 - 이렇게 화창한 날 해변에 간다고 주장하지만, 지금은 밤이다."
+        },
+        {
+          "key": "118",
+          "value": "인간."
+        },
+        {
+          "key": "119",
+          "value": "도플갱어 - 진짜는 기차 차장인데, 이 녀석은 자기가 버스 기사라고 믿는다."
+        },
+        {
+          "key": "120",
+          "value": "도플갱어 - 튜토리얼 캐릭터인 클라이드인데, 당신을 처음 만나는 것처럼 행동한다."
+        },
+        {
+          "key": "121",
+          "value": "도플갱어 - '인간 광합성'으로 머리카락이 기적적으로 자라났다고 주장한다."
+        },
+        {
+          "key": "122",
+          "value": "도플갱어 - 공중에 떠 있으며, 깨달음에 이르면 모든 인간이 이렇게 할 수 있다고 믿는다."
+        },
+        {
+          "key": "123",
+          "value": "인간."
+        },
+        {
+          "key": "124",
+          "value": "도플갱어 - 이름은 안달인데 명찰에는 아드날이라고 적혀 있다. 본인은 이 오류를 깨닫지 못한다."
+        },
+        {
+          "key": "125",
+          "value": "도플갱어 - 직업은 피자 요리사인데, 공사장 작업복을 입고서 일하던 옷차림 그대로라고 주장한다."
+        },
+        {
+          "key": "126",
+          "value": "인간."
+        },
+        {
+          "key": "127",
+          "value": "인간."
+        },
+        {
+          "key": "128",
+          "value": "인간."
+        },
+        {
+          "key": "129",
+          "value": "인간."
+        },
+        {
+          "key": "130",
+          "value": "인간."
+        },
+        {
+          "key": "131",
+          "value": "인간 - 위조 신분증을 쓰지만, 데이터베이스에서 검색해 보면 미성년자가 술을 사려는 것일 뿐이다."
+        },
+        {
+          "key": "132",
+          "value": "도플갱어 - 진짜는 반바지만 입는다. 이 녀석은 그걸 부인한다."
+        },
+        {
+          "key": "133",
+          "value": "인간."
+        },
+        {
+          "key": "134",
+          "value": "도플갱어 - 방금 주니어 베어스 팀을 집에 데려다줬다고 주장하지만, 데이터베이스에서 검색해 보면 팀원 모두 사망했다."
+        },
+        {
+          "key": "135",
+          "value": "인간."
+        },
+        {
+          "key": "136",
+          "value": "인간."
+        },
+        {
+          "key": "137",
+          "value": "인간."
+        },
+        {
+          "key": "138",
+          "value": "도플갱어 - 근무 시작 시 신문을 보면 유럽 여행 금지 조치가 있다. 이 사람은 방금 프랑스에서 도착했다고 주장한다."
+        },
+        {
+          "key": "139",
+          "value": "도플갱어 - 밴에서 찾은 쪽지를 보면 운전자의 이름은 발레리 패럴이다. 검색해 보면 그녀는 사망했다."
+        },
+        {
+          "key": "140",
+          "value": "도플갱어 - 숨겨진 액자 속 가족사진이 있다. 운전자는 자신이 사진 속 아버지라고 주장하지만, 분명히 다른 사람이다."
+        },
+        {
+          "key": "141",
+          "value": "도플갱어 - 숨겨진 여권을 보면 운전자의 이름은 매디슨 그레이다. 검색해 보면 그녀는 사망했다."
+        },
+        {
+          "key": "142",
+          "value": "도플갱어 - 10년 전의 청첩장이 숨겨져 있다. 운전자는 이 결혼식에서 집으로 돌아가는 길이라고 주장한다."
+        },
+        {
+          "key": "143",
+          "value": "인간."
+        },
+        {
+          "key": "144",
+          "value": "인간."
+        },
+        {
+          "key": "145",
+          "value": "도플갱어 - 재닛 데이비스가 죽을 때 그 자리에 있었으며 그녀가 심장마비로 죽었다고 주장한다. 검색해 보면 그녀의 사인은 신체 훼손이다."
+        },
+        {
+          "key": "146",
+          "value": "인간."
+        },
+        {
+          "key": "147",
+          "value": "인간."
+        },
+        {
+          "key": "148",
+          "value": "인간."
+        },
+        {
+          "key": "149",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 보이지 않는다."
+        },
+        {
+          "key": "150",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그에게 얼굴이 없다."
+        },
+        {
+          "key": "151",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "152",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀는 사실 변장한 노버트다."
+        },
+        {
+          "key": "153",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "154",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그는 그루비한 도플갱어다."
+        },
+        {
+          "key": "155",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "156",
+          "value": "도플갱어 - 말하는 곰이다."
+        },
+        {
+          "key": "157",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그의 얼굴 전체에 살덩이 기생충이 붙어 있다."
+        },
+        {
+          "key": "158",
+          "value": "인간 - 그를 죽여도 벌금을 받지 않는다."
+        },
+        {
+          "key": "159",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀의 금 장신구가 사라져 있다"
+        },
+        {
+          "key": "160",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "161",
+          "value": "인간."
+        },
+        {
+          "key": "162",
+          "value": "도플갱어 - 다른 사람의 얼굴이 있는 목걸이 명찰을 걸고 있다. 물어보면 부인한다."
+        },
+        {
+          "key": "163",
+          "value": "인간."
+        },
+        {
+          "key": "164",
+          "value": "도플갱어 - 데이터베이스에는 말을 못 한다고 되어 있지만, 이모티스코프로 질문하면 대답한다."
+        },
+        {
+          "key": "165",
+          "value": "인간."
+        },
+        {
+          "key": "166",
+          "value": "도플갱어 - 피어싱이 왼쪽 귀가 아니라 오른쪽 귀에 있다."
+        },
+        {
+          "key": "167",
+          "value": "인간."
+        },
+        {
+          "key": "168",
+          "value": "인간."
+        },
+        {
+          "key": "169",
+          "value": "인간."
+        },
+        {
+          "key": "170",
+          "value": "도플갱어 - 항상 입에 이쑤시개를 물고 있어야 한다. 이 녀석은 이쑤시개가 뭔지도 모른다."
+        },
+        {
+          "key": "171",
+          "value": "인간."
+        },
+        {
+          "key": "172",
+          "value": "인간."
+        },
+        {
+          "key": "173",
+          "value": "도플갱어 - '비니를 자주 쓴다'고 되어 있는데, 물어보면 비니가 없다고 주장한다."
+        },
+        {
+          "key": "174",
+          "value": "인간."
+        },
+        {
+          "key": "175",
+          "value": "도플갱어 - 머리 모양이 전혀 다르다. 본인은 깨닫지 못한다."
+        },
+        {
+          "key": "176",
+          "value": "인간."
+        },
+        {
+          "key": "177",
+          "value": "인간."
+        },
+        {
+          "key": "178",
+          "value": "인간."
+        },
+        {
+          "key": "179",
+          "value": "인간."
+        },
+        {
+          "key": "180",
+          "value": "인간."
+        },
+        {
+          "key": "181",
+          "value": "인간."
+        },
+        {
+          "key": "182",
+          "value": "인간."
+        },
+        {
+          "key": "183",
+          "value": "도플갱어 - 자기가 자기 사장이라고 주장하면서 동시에 사장이 짜증 나게 한다고 불평한다."
+        },
+        {
+          "key": "184",
+          "value": "인간."
+        },
+        {
+          "key": "185",
+          "value": "인간."
+        },
+        {
+          "key": "186",
+          "value": "인간."
+        },
+        {
+          "key": "187",
+          "value": "인간."
+        },
+        {
+          "key": "188",
+          "value": "인간."
+        },
+        {
+          "key": "189",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그의 등에 도끼가 박혀 있다."
+        },
+        {
+          "key": "190",
+          "value": "도플갱어 - 머리 모양이 신분증 사진과 완전히 다르다."
+        },
+        {
+          "key": "191",
+          "value": "인간."
+        },
+        {
+          "key": "192",
+          "value": "인간."
+        },
+        {
+          "key": "193",
+          "value": "인간."
+        },
+        {
+          "key": "194",
+          "value": "인간."
+        },
+        {
+          "key": "195",
+          "value": "인간 - '우리 아기들'이라고 하는 게 사실 인형들을 말하는 것이었다."
+        },
+        {
+          "key": "196",
+          "value": "도플갱어 - 데이터베이스에 따르면 지출 금액이 '항상' 짝수인데, 이 녀석은 그렇지 않다."
+        },
+        {
+          "key": "197",
+          "value": "도플갱어 - 뱀 문신의 위치가 신분증 사진과 다르다."
+        },
+        {
+          "key": "198",
+          "value": "도플갱어 - 화상 흉터가 없다."
+        },
+        {
+          "key": "199",
+          "value": "도플갱어 - 여자친구 이름을 리사 카버라고 하지만, 진짜 이름은 린다 카버다."
+        },
+        {
+          "key": "200",
+          "value": "도플갱어 - 여동생 '서맨사 하우스'를 누나라고 부른다."
+        },
+        {
+          "key": "201",
+          "value": "도플갱어 - 룸메이트가 있다고 하면서 동시에 혼자 산다고 주장한다."
+        },
+        {
+          "key": "202",
+          "value": "도플갱어 - 데이터베이스에 따르면 써니는 그녀의 애완 앵무새인데, 그녀는 비둘기 써니에게 줄 간식을 사러 왔다고 주장한다."
+        },
+        {
+          "key": "203",
+          "value": "도플갱어 - 가게에서 냄새가 난다고 하면서 동시에 자기는 후각이 없다고 주장한다."
+        },
+        {
+          "key": "204",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "205",
+          "value": "도플갱어 - 딸이 이제 막 유치원에 들어간다고 하지만 딸은 14살이다. 물어보면 말실수였다고 주장한다."
+        },
+        {
+          "key": "206",
+          "value": "인간."
+        },
+        {
+          "key": "207",
+          "value": "인간."
+        },
+        {
+          "key": "208",
+          "value": "인간."
+        },
+        {
+          "key": "209",
+          "value": "인간."
+        },
+        {
+          "key": "210",
+          "value": "인간."
+        },
+        {
+          "key": "211",
+          "value": "인간."
+        },
+        {
+          "key": "212",
+          "value": "인간."
+        },
+        {
+          "key": "213",
+          "value": "도플갱어 - 자물쇠를 부수면 트렁크에서 운전자와 똑같은 사람이 죽은 채 발견된다. 데이터베이스에 따르면 죽은 쪽이 인간이었다."
+        },
+        {
+          "key": "214",
+          "value": "인간."
+        },
+        {
+          "key": "215",
+          "value": "인간."
+        },
+        {
+          "key": "216",
+          "value": "도플갱어 - 말하는 개가 차를 운전하고 있다."
+        },
+        {
+          "key": "217",
+          "value": "도플갱어 - 피트 자동차 정비소에 다녀왔다고 주장한다. 신문을 보면 피트 자동차 정비소는 문을 닫았다."
+        },
+        {
+          "key": "218",
+          "value": "도플갱어 - 차량 데이터베이스에는 왼쪽 뒷창문에 금이 갔다고 되어 있는데, 이 차는 오른쪽 뒷창문에 금이 가 있다."
+        },
+        {
+          "key": "219",
+          "value": "도플갱어 - 이력서의 이름을 검색해 보면 말리크 스톡스는 다른 사람이다."
+        },
+        {
+          "key": "220",
+          "value": "도플갱어 - 차량 데이터베이스에는 오른쪽 문 색이 다르다고 되어 있다. 이 차는 왼쪽 문 색이 다르다."
+        },
+        {
+          "key": "221",
+          "value": "도둑"
+        },
+        {
+          "key": "222",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "223",
+          "value": "인간."
+        },
+        {
+          "key": "224",
+          "value": "도플갱어 - 직업은 치과의사인데 심장외과 의사라고 주장한다."
+        },
+        {
+          "key": "225",
+          "value": "인간."
+        },
+        {
+          "key": "226",
+          "value": "도플갱어 - 데이터베이스에 따르면 대부분의 문장을 '있잖아'로 끝낸다. 이 녀석은 그런 걸 모른다고 주장한다."
+        },
+        {
+          "key": "227",
+          "value": "인간."
+        },
+        {
+          "key": "228",
+          "value": "도플갱어 - 얼굴이 신분증 사진과 완전히 다르다."
+        },
+        {
+          "key": "229",
+          "value": "인간."
+        },
+        {
+          "key": "230",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 붕대가 반대쪽에 감겨 있다."
+        },
+        {
+          "key": "231",
+          "value": "인간."
+        },
+        {
+          "key": "232",
+          "value": "인간."
+        },
+        {
+          "key": "233",
+          "value": "인간."
+        },
+        {
+          "key": "234",
+          "value": "도플갱어 - 친구 제이슨 V와 만났다고 말하는데, 그는 사망했다."
+        },
+        {
+          "key": "235",
+          "value": "인간."
+        },
+        {
+          "key": "236",
+          "value": "인간."
+        },
+        {
+          "key": "237",
+          "value": "인간."
+        },
+        {
+          "key": "238",
+          "value": "인간."
+        },
+        {
+          "key": "239",
+          "value": "도플갱어 - 어머니 데이지가 아직 살아 있는 것처럼 말한다. 데이터베이스에 따르면 그녀는 사망했다."
+        },
+        {
+          "key": "240",
+          "value": "인간."
+        },
+        {
+          "key": "241",
+          "value": "인간."
+        },
+        {
+          "key": "242",
+          "value": "인간."
+        },
+        {
+          "key": "243",
+          "value": "인간."
+        },
+        {
+          "key": "244",
+          "value": "인간."
+        },
+        {
+          "key": "245",
+          "value": "인간."
+        },
+        {
+          "key": "246",
+          "value": "인간."
+        },
+        {
+          "key": "247",
+          "value": "인간."
+        },
+        {
+          "key": "248",
+          "value": "도플갱어 - 켈레치 오카포를 키 작은 여자라고 말한다. 데이터베이스에 따르면 그는 키 큰 남자다. 물어봐도 코리는 자기 실수를 이해하지 못한다."
+        },
+        {
+          "key": "249",
+          "value": "인간."
+        },
+        {
+          "key": "250",
+          "value": "인간."
+        },
+        {
+          "key": "251",
+          "value": "도플갱어 - 학교 동창을 만나러 간다고 주장한다. 그 동창을 검색해 보면 3살이다."
+        },
+        {
+          "key": "252",
+          "value": "인간."
+        },
+        {
+          "key": "253",
+          "value": ""
+        },
+        {
+          "key": "254",
+          "value": "인간."
+        },
+        {
+          "key": "255",
+          "value": "인간."
+        },
+        {
+          "key": "256",
+          "value": "인간."
+        },
+        {
+          "key": "257",
+          "value": "인간."
+        },
+        {
+          "key": "258",
+          "value": "인간."
+        },
+        {
+          "key": "259",
+          "value": "도플갱어 - 주디스와 남편이 '또 한바탕 말다툼을 했다'고 주장한다. 데이터베이스에 따르면 주디스는 외로운 과부다."
+        },
+        {
+          "key": "260",
+          "value": "도플갱어 - 휴이가 또 자기 집에서 그 유명한 바비큐 파티를 연다고 주장한다. 데이터베이스에 따르면 휴이는 노숙자다."
+        },
+        {
+          "key": "261",
+          "value": "인간."
+        },
+        {
+          "key": "262",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 보이지 않는다."
+        },
+        {
+          "key": "263",
+          "value": "도플갱어 - 오른손에 별 3개 문신이 있어야 한다. 이 녀석은 별이 2개뿐이다."
+        },
+        {
+          "key": "264",
+          "value": "도플갱어 - 데이터베이스에 따르면 항상 금목걸이를 한다. 이 녀석의 목걸이는 은이다."
+        },
+        {
+          "key": "265",
+          "value": "도플갱어 - 왼쪽 허벅지 뒤에 13이라는 문신이 있어야 한다. 이 녀석의 문신은 31이다."
+        },
+        {
+          "key": "266",
+          "value": "도플갱어 - 데이터베이스에 따르면 물건을 항상 두 개씩만 산다. 이 녀석은 그렇지 않다."
+        },
+        {
+          "key": "267",
+          "value": "도플갱어 - 이모티스코프로 보니 '집단의 명령을 기다리는 중' 상태다"
+        },
+        {
+          "key": "268",
+          "value": "도플갱어 - 이모티스코프로 보니 '인간 먹잇감을 분석하는 중' 상태다"
+        },
+        {
+          "key": "269",
+          "value": "인간."
+        },
+        {
+          "key": "270",
+          "value": "도플갱어 - 맥박 스캐너로 보니 심박수가 비정상적으로 낮다."
+        },
+        {
+          "key": "271",
+          "value": "도플갱어 - 맥박 스캐너로 보니 심박수가 비정상적으로 높다."
+        },
+        {
+          "key": "272",
+          "value": "도플갱어 - 맥박 스캐너로 보니 그녀의 심박수가 비정상적으로 낮다."
+        },
+        {
+          "key": "273",
+          "value": "도플갱어 - 맥박 스캐너로 보니 그의 심장 박동이 초자연적이다."
+        },
+        {
+          "key": "274",
+          "value": "도플갱어 - 맥박 스캐너로 보니 그녀의 심장 박동이 초자연적이다."
+        },
+        {
+          "key": "275",
+          "value": "도플갱어 - 맥박 스캐너로 보니 그의 심장 박동이 초자연적이다."
+        },
+        {
+          "key": "276",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "277",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "278",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "279",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그녀가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "280",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 그가 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "281",
+          "value": "도플갱어 - 신문에 따르면 한 식당이 술 판매를 중단했다. 그는 오늘 그 식당에서 술을 마셨다고 주장한다."
+        },
+        {
+          "key": "282",
+          "value": "도플갱어 - 신문에 따르면 미드나이트 호수가 완전히 말라붙었다. 그는 오늘 호수에서 물수제비를 떴다고 주장한다."
+        },
+        {
+          "key": "283",
+          "value": "도플갱어 - 신문에 따르면 포 팰리스가 문을 닫았다. 그녀는 오늘 거기서 강아지를 샀다고 주장한다."
+        },
+        {
+          "key": "284",
+          "value": ""
+        },
+        {
+          "key": "285",
+          "value": ""
+        },
+        {
+          "key": "286",
+          "value": "도플갱어 - 이상 현상 렌즈로 보면 도플갱어라는 게 드러난다."
+        },
+        {
+          "key": "287",
+          "value": ""
+        },
+        {
+          "key": "288",
+          "value": ""
+        },
+        {
+          "key": "289",
+          "value": ""
+        },
+        {
+          "key": "290",
+          "value": ""
+        },
+        {
+          "key": "291",
+          "value": ""
+        },
+        {
+          "key": "292",
+          "value": ""
+        },
+        {
+          "key": "293",
+          "value": ""
+        },
+        {
+          "key": "294",
+          "value": ""
+        },
+        {
+          "key": "295",
+          "value": ""
+        },
+        {
+          "key": "296",
+          "value": ""
+        },
+        {
+          "key": "297",
+          "value": ""
+        },
+        {
+          "key": "298",
+          "value": ""
+        },
+        {
+          "key": "299",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}
